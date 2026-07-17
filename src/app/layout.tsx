@@ -70,7 +70,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/images/logos/favicon.png",
+    icon: [{ url: "/icon.png", type: "image/png" }],
+    shortcut: "/icon.png",
+    apple: "/apple-icon.png",
   },
 };
 
@@ -80,7 +82,7 @@ const organizationSchema = {
   name: "Dayıoğlu Petrol",
   legalName: "Dayıoğlu Petrol Ürünleri San. Dağ. Paz. Tic. Ltd. Şti.",
   url: "https://dayioglupetrol.com.tr",
-  logo: "https://dayioglupetrol.com.tr/images/logos/dayioglu-mark.svg",
+  logo: "https://dayioglupetrol.com.tr/images/logos/dayioglu-logo-original.png",
   image: "https://dayioglupetrol.com.tr/images/hero/texol-2.png",
   foundingDate: "1990",
   telephone: "+90 216 488 70 66",

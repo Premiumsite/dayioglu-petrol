@@ -16,10 +16,10 @@ export default function ServicesPage() {
         <div className="container">
           <Reveal>
             <p className="eyebrow">Hizmetler</p>
-            <h1 className="display mt-4 max-w-3xl text-5xl font-semibold">
+            <h1 className="display mt-4 max-w-3xl text-3xl font-semibold md:text-4xl">
               Ürünün yanında saha desteği.
             </h1>
-            <p className="mt-5 max-w-2xl text-lg text-[var(--muted)]">
+            <p className="mt-4 max-w-2xl text-[0.98rem] text-[var(--muted)] md:text-base">
               Analiz, mühendislik tavsiyesi, yerinde ölçüm, eğitim ve sevkiyat. Dayıoğlu’nda satış
               sonrası sessizlik yoktur; süreç birlikte yönetilir.
             </p>
@@ -37,7 +37,7 @@ export default function ServicesPage() {
                   i % 2 === 1 ? "lg:[&>div:first-child]:order-2" : ""
                 }`}
               >
-                <div className="relative min-h-[260px] bg-[var(--surface-2)]">
+                <div className="relative min-h-[200px] bg-[var(--surface-2)] md:min-h-[240px]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={service.image}
@@ -45,11 +45,13 @@ export default function ServicesPage() {
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                 </div>
-                <div className="flex flex-col justify-center p-7 md:p-10">
-                  <h2 className="display text-3xl font-semibold text-[var(--text)]">
+                <div className="flex flex-col justify-center p-5 md:p-8">
+                  <h2 className="display text-2xl font-semibold text-[var(--text)] md:text-[1.65rem]">
                     {service.title}
                   </h2>
-                  <p className="mt-4 leading-relaxed text-[var(--muted)]">{service.summary}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--muted)] md:text-[0.98rem]">
+                    {service.summary}
+                  </p>
                   <ul className="mt-6 space-y-2">
                     {service.points.map((p) => (
                       <li key={p} className="flex gap-2 text-sm text-[var(--muted)]">

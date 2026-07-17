@@ -27,31 +27,15 @@ function Logo({ onNavigate }: { onNavigate?: () => void }) {
         onNavigate?.();
         goHomeTop();
       }}
-      className="flex min-w-0 items-center gap-2.5 group sm:gap-3"
+      className="group inline-flex min-w-0 items-center"
       aria-label="Dayıoğlu"
     >
-      <span className="logo-mark relative grid h-10 w-10 shrink-0 place-items-center sm:h-11 sm:w-11">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/logos/dayioglu-mark.svg"
-          alt=""
-          className="h-9 w-9 transition-transform duration-500 group-hover:scale-105 sm:h-10 sm:w-10"
-        />
-      </span>
-      <span
-        className="display block truncate text-[1.3rem] font-semibold tracking-tight text-[var(--text)] sm:text-[1.45rem]"
-        style={{ fontFamily: "var(--font-display), system-ui" }}
-      >
-        Dayıo
-        <span className="relative inline-block">
-          ğ
-          <span
-            aria-hidden
-            className="absolute left-1/2 top-[-0.18em] h-[2px] w-[0.55em] -translate-x-1/2 rounded-full bg-[var(--red)]"
-          />
-        </span>
-        lu
-      </span>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/logos/dayioglu-logo-original.png"
+        alt="Dayıoğlu"
+        className="brand-logo transition-opacity duration-300 group-hover:opacity-90"
+      />
     </Link>
   );
 }
@@ -307,7 +291,7 @@ export function Header() {
                   >
                     <Link
                       href="/urunler"
-                      className="rounded-full px-3.5 py-2 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--text)]"
+                      className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                       aria-expanded={productsOpen}
                     >
                       Ürünler
@@ -333,7 +317,7 @@ export function Header() {
                   >
                     <button
                       type="button"
-                      className="rounded-full px-3.5 py-2 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--text)]"
+                      className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                       aria-expanded={brandsOpen}
                     >
                       Markalar
@@ -365,7 +349,7 @@ export function Header() {
                   key={item.href}
                   href={item.href}
                   onClick={item.href === "/" ? goHomeTop : undefined}
-                  className="rounded-full px-3.5 py-2 text-sm font-medium text-[var(--muted)] transition hover:text-[var(--text)]"
+                  className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                 >
                   {item.label}
                 </Link>
@@ -373,14 +357,19 @@ export function Header() {
             })}
           </nav>
 
-          <div className="hidden items-center gap-3 lg:flex">
+          <div className="hidden items-center gap-3 xl:flex">
             <a
               href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`}
-              className="text-sm text-[var(--muted)] hover:text-[var(--text)]"
+              className="whitespace-nowrap text-sm text-[var(--muted)] hover:text-[var(--text)]"
             >
               {company.phone}
             </a>
-            <Link href="/teklif" className="btn btn-primary">
+            <Link href="/teklif" className="btn btn-primary !min-h-10 !px-4 !text-sm">
+              Teklif Al
+            </Link>
+          </div>
+          <div className="hidden items-center lg:flex xl:hidden">
+            <Link href="/teklif" className="btn btn-primary !min-h-10 !px-4 !text-sm">
               Teklif Al
             </Link>
           </div>

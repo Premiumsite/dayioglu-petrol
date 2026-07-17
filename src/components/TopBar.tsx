@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { company } from "@/lib/content";
-import { socials } from "@/lib/social";
-import { SocialIcon } from "@/components/SocialIcon";
+import { SocialLinks } from "@/components/SocialLinks";
 
 export function TopBar() {
   return (
@@ -38,18 +37,7 @@ export function TopBar() {
         </div>
 
         <div className="flex items-center gap-1.5">
-          {socials.map((s) => (
-            <a
-              key={s.id}
-              href={s.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={s.label}
-              className="social-chip hidden h-8 w-8 place-items-center rounded-full border border-[var(--line)] text-[var(--muted)] transition hover:-translate-y-0.5 hover:border-[var(--red)]/50 hover:bg-[var(--red-soft)] hover:text-[var(--red)] sm:grid"
-            >
-              <SocialIcon id={s.id} />
-            </a>
-          ))}
+          <SocialLinks className="hidden sm:flex" />
           <Link
             href="/teklif"
             className="ml-2 hidden rounded-full border border-[var(--red)]/25 bg-[var(--red-soft)] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--red-deep)] transition hover:border-[var(--red)] hover:bg-[var(--red)] hover:text-white sm:inline-flex"

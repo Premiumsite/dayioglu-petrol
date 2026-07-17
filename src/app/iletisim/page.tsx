@@ -3,9 +3,11 @@
 import { FormEvent, Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Reveal } from "@/components/Reveal";
-import { SocialIcon } from "@/components/SocialIcon";
+import { SocialLinks } from "@/components/SocialLinks";
 import { company } from "@/lib/content";
-import { socials } from "@/lib/social";
+
+const MAP_EMBED =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3015.199026803596!2d29.193096699999998!3d40.9113818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac55a6bcde5df%3A0x67b9b85404cd2b38!2zRGF5xLFvxJ9sdSBQZXRyb2wgw5xyw7xubGVyaSBTYW4uIERhxJ8uIFBhei4gdmUgVGljLiBMdGQuIMWedGk!5e0!3m2!1str!2str!4v1784267033743!5m2!1str!2str";
 
 function ContactForm() {
   const params = useSearchParams();
@@ -20,12 +22,12 @@ function ContactForm() {
   return (
     <form
       onSubmit={onSubmit}
-      className="rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface)] p-6 md:p-8"
+      className="rounded-[1.35rem] border border-[var(--line)] bg-[var(--surface)] p-5 shadow-[var(--shadow-soft)] md:p-7"
     >
       {sent ? (
         <div className="py-10 text-center">
-          <p className="display text-3xl font-semibold">Talebiniz alındı.</p>
-          <p className="mt-3 text-[var(--muted)]">
+          <p className="display text-2xl font-semibold md:text-3xl">Talebiniz alındı.</p>
+          <p className="mt-3 text-sm text-[var(--muted)] md:text-base">
             Demo ortamında form gönderimi simüle edilir. Canlıya alınca e-posta veya CRM entegrasyonu
             bağlanır.
           </p>
@@ -105,100 +107,113 @@ function ContactForm() {
 export default function ContactPage() {
   return (
     <section className="section">
-      <div className="container grid gap-12 lg:grid-cols-[0.95fr_1.05fr]">
-        <Reveal>
-          <p className="eyebrow">İletişim</p>
-          <h1 className="display mt-4 text-5xl font-semibold">Konuşalım.</h1>
-          <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
-            Ürün seçimi, stok, katalog veya teknik destek için formu doldurun, arayın veya sosyal
-            medyadan yazın.
-          </p>
+      <div className="container">
+        <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12">
+          <Reveal>
+            <p className="eyebrow">İletişim</p>
+            <h1 className="display mt-3 text-3xl font-semibold md:text-4xl">Konuşalım.</h1>
+            <p className="mt-4 max-w-md text-[0.98rem] leading-relaxed text-[var(--muted)]">
+              Ürün seçimi, stok, katalog veya teknik destek için formu doldurun, arayın veya sosyal
+              medyadan yazın.
+            </p>
 
-          <div className="mt-8 space-y-5 text-sm">
-            <div>
-              <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Telefon</p>
-              <a
-                href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`}
-                className="mt-1 block text-lg font-semibold hover:text-[var(--red)]"
-              >
-                {company.phone}
-              </a>
-              <a
-                href={`tel:${company.phoneAlt.replace(/\s|\(|\)/g, "")}`}
-                className="mt-1 block text-lg font-semibold hover:text-[var(--red)]"
-              >
-                {company.phoneAlt} <span className="text-sm font-normal text-[var(--muted)]">(PBX)</span>
-              </a>
-            </div>
-            <div>
-              <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">WhatsApp</p>
-              <a
-                href={`https://wa.me/${company.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Merhaba, ")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 block text-lg font-semibold hover:text-[var(--red)]"
-              >
-                {company.whatsappDisplay}
-              </a>
-            </div>
-            <div>
-              <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">E-posta</p>
-              <a
-                href={`mailto:${company.email}`}
-                className="mt-1 block text-lg font-semibold hover:text-[var(--red)]"
-              >
-                {company.email}
-              </a>
-            </div>
-            <div>
-              <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Adres</p>
-              <p className="mt-1 max-w-sm leading-relaxed text-[var(--muted)]">{company.address}</p>
-              <p className="mt-2 max-w-sm text-sm leading-relaxed text-[var(--muted-2)]">
-                {company.warehouse}
-              </p>
-              <a
-                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-flex text-sm font-semibold text-[var(--red)] hover:text-[var(--red-deep)]"
-              >
-                Haritada aç →
-              </a>
-            </div>
-            <div className="overflow-hidden rounded-2xl border border-[var(--line)] shadow-[var(--shadow-soft)]">
-              <iframe
-                title="Dayıoğlu konum haritası"
-                src="https://www.google.com/maps?q=Esentepe+Mh.+E5+G%C3%BCney+Yan+Yol+Lapis+Han+Kartal+%C4%B0stanbul&output=embed"
-                className="h-52 w-full border-0 grayscale-[20%]"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
-            </div>
-            <div>
-              <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Sosyal</p>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {socials.map((s) => (
-                  <a
-                    key={s.id}
-                    href={s.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={s.label}
-                    className="social-chip grid h-11 w-11 place-items-center rounded-full border border-[var(--line)] text-[var(--muted)] hover:border-[var(--red)]/50 hover:bg-[var(--red-soft)] hover:text-[var(--red)]"
-                  >
-                    <SocialIcon id={s.id} />
-                  </a>
-                ))}
+            <div className="mt-7 space-y-5 text-sm">
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Telefon</p>
+                <a
+                  href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`}
+                  className="mt-1 block text-base font-semibold hover:text-[var(--red)] md:text-lg"
+                >
+                  {company.phone}
+                </a>
+                <a
+                  href={`tel:${company.phoneAlt.replace(/\s|\(|\)/g, "")}`}
+                  className="mt-1 block text-base font-semibold hover:text-[var(--red)] md:text-lg"
+                >
+                  {company.phoneAlt}{" "}
+                  <span className="text-sm font-normal text-[var(--muted)]">(PBX)</span>
+                </a>
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">WhatsApp</p>
+                <a
+                  href={`https://wa.me/${company.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Merhaba, ")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 block text-base font-semibold hover:text-[var(--red)] md:text-lg"
+                >
+                  {company.whatsappDisplay}
+                </a>
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">E-posta</p>
+                <a
+                  href={`mailto:${company.email}`}
+                  className="mt-1 block text-base font-semibold hover:text-[var(--red)] md:text-lg"
+                >
+                  {company.email}
+                </a>
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Adres</p>
+                <p className="mt-1 max-w-sm leading-relaxed text-[var(--muted)]">{company.address}</p>
+                <p className="mt-2 max-w-sm text-sm leading-relaxed text-[var(--muted-2)]">
+                  {company.warehouse}
+                </p>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Dayıoğlu Petrol " + company.address)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex text-sm font-semibold text-[var(--red)] hover:text-[var(--red-deep)]"
+                >
+                  Google’da işletme profilini aç →
+                </a>
+              </div>
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[var(--gold)]">Sosyal</p>
+              <SocialLinks size="md" className="mt-3 flex-wrap gap-2" />
               </div>
             </div>
-          </div>
-        </Reveal>
+          </Reveal>
 
-        <Reveal delay={80}>
-          <Suspense fallback={<div className="h-80 rounded-[1.5rem] border border-[var(--line)] bg-[var(--surface)]" />}>
-            <ContactForm />
-          </Suspense>
+          <Reveal delay={80}>
+            <Suspense
+              fallback={<div className="h-80 rounded-[1.35rem] border border-[var(--line)] bg-[var(--surface)]" />}
+            >
+              <ContactForm />
+            </Suspense>
+          </Reveal>
+        </div>
+
+        <Reveal delay={60}>
+          <div className="mt-12 overflow-hidden rounded-[1.35rem] border border-[var(--line)] bg-white shadow-[var(--shadow-soft)]">
+            <div className="flex flex-col gap-2 border-b border-[var(--line)] px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--red-deep)]">
+                  İşletme konumu
+                </p>
+                <p className="mt-1 text-sm font-semibold text-[var(--text)] md:text-base">
+                  Dayıoğlu Petrol · Kartal / İstanbul
+                </p>
+              </div>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Dayıoğlu Petrol " + company.address)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-semibold text-[var(--red)] hover:text-[var(--red-deep)]"
+              >
+                Yol tarifi al →
+              </a>
+            </div>
+            <iframe
+              title="Dayıoğlu Petrol Google işletme profili"
+              src={MAP_EMBED}
+              className="h-[280px] w-full border-0 sm:h-[380px] md:h-[450px]"
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
         </Reveal>
       </div>
     </section>

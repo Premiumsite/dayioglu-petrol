@@ -37,7 +37,7 @@ export function FloatingCTA() {
   return (
     <div
       ref={rootRef}
-      className={`fixed bottom-4 right-4 z-[55] flex flex-col items-end gap-2 transition duration-300 md:bottom-6 md:right-6 ${
+      className={`fixed bottom-5 right-5 z-[55] flex flex-col items-end gap-2 transition duration-300 md:bottom-7 md:right-7 ${
         visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
     >
@@ -50,7 +50,7 @@ export function FloatingCTA() {
           href={wa}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#25D366]/35 bg-[#128C7E] px-4 text-sm font-semibold text-white shadow-lg transition hover:bg-[#25D366]"
+          className="inline-flex min-h-10 items-center gap-2 rounded-full border border-[#25D366]/35 bg-[#128C7E] px-4 text-sm font-semibold text-white shadow-lg transition hover:bg-[#25D366]"
           onClick={() => setOpen(false)}
         >
           <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden>
@@ -60,14 +60,14 @@ export function FloatingCTA() {
         </a>
         <a
           href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`}
-          className="btn btn-primary !min-h-11 shadow-lg shadow-red-900/20"
+          className="inline-flex min-h-10 items-center rounded-full bg-[var(--red)] px-4 text-sm font-semibold text-white shadow-lg transition hover:bg-[var(--red-deep)]"
           onClick={() => setOpen(false)}
         >
-          Hemen Ara
+          Ara · {company.phone}
         </a>
         <Link
           href="/teklif"
-          className="btn btn-ghost !min-h-11 border-[var(--line-strong)] bg-white shadow-md"
+          className="inline-flex min-h-10 items-center rounded-full border border-[var(--line-strong)] bg-white px-4 text-sm font-semibold text-[var(--text)] shadow-md transition hover:border-[var(--red)]/40"
           onClick={() => setOpen(false)}
         >
           Teklif Al
@@ -79,7 +79,7 @@ export function FloatingCTA() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-label={open ? "İletişim menüsünü kapat" : "İletişim menüsünü aç"}
-        className={`grid h-14 w-14 place-items-center rounded-full border shadow-xl transition duration-300 ${
+        className={`grid h-12 w-12 place-items-center rounded-full border shadow-xl transition duration-300 ${
           open
             ? "border-[var(--red)] bg-[var(--red)] text-white"
             : "border-[var(--line)] bg-white text-[var(--red)]"

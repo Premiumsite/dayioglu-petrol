@@ -1,41 +1,28 @@
 import Link from "next/link";
-import { SocialIcon } from "@/components/SocialIcon";
+import { SocialLinks } from "@/components/SocialLinks";
 import { brands, company } from "@/lib/content";
-import { socials } from "@/lib/social";
 
 export function Footer() {
   return (
     <footer className="border-t border-[var(--line)] bg-white">
       <div className="container grid gap-10 py-12 md:grid-cols-[1.35fr_1fr_1fr_1fr] md:py-14">
         <div>
-          <div className="mb-4 flex items-center gap-3">
+          <div className="mb-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/logos/dayioglu-mark.svg" alt="" className="h-10 w-10" />
-            <div>
-              <p className="display text-xl font-semibold">Dayıoğlu</p>
-              <p className="mt-1 text-xs uppercase tracking-[0.16em] text-[var(--muted)]">
-                1990’dan beri
-              </p>
-            </div>
+            <img
+              src="/images/logos/dayioglu-logo-original.png"
+              alt="Dayıoğlu"
+              className="brand-logo brand-logo--footer"
+            />
+            <p className="mt-2 text-xs uppercase tracking-[0.16em] text-[var(--muted)]">
+              1990’dan beri
+            </p>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-[var(--muted)]">
             Petrol Ofisi yetkili distribütörü. Texol, Petrofer ve Tarmond ile endüstriyel ve
             otomotiv yağ portföyünü tek çatı altında yönetiyoruz.
           </p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {socials.map((s) => (
-              <a
-                key={s.id}
-                href={s.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={s.label}
-                className="social-chip grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--muted)] hover:border-[var(--red)]/50 hover:bg-[var(--red-soft)] hover:text-[var(--red)]"
-              >
-                <SocialIcon id={s.id} />
-              </a>
-            ))}
-          </div>
+          <SocialLinks size="md" className="mt-5 flex-wrap gap-2" />
         </div>
 
         <div>

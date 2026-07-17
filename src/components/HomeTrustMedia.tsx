@@ -71,7 +71,7 @@ export function HomeTrustMedia() {
           <Reveal>
             <div className="mx-auto max-w-2xl text-center">
               <p className="eyebrow">Referanslarımız</p>
-              <h2 className="display mt-4 text-4xl font-semibold md:text-5xl">
+              <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">
                 Bizi tercih edenler.
               </h2>
               <p className="mt-4 text-[var(--muted)]">
@@ -108,7 +108,7 @@ export function HomeTrustMedia() {
             <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
               <div>
                 <p className="eyebrow">Gündem</p>
-                <h2 className="display mt-4 text-4xl font-semibold md:text-5xl">
+                <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">
                   Haberler ve videolar.
                 </h2>
                 <p className="mt-4 max-w-2xl text-[var(--muted)]">
