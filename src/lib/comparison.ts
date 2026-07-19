@@ -65,3 +65,53 @@ export const comparisonColumns = [
   { key: "maxigear" as const, title: "Maxigear", subtitle: "Aktarma" },
   { key: "gravis" as const, title: "Gravis", subtitle: "Endüstriyel" },
 ];
+
+/** Eski siteden özet eşdeğer rehberi — teknik teyit gerekir */
+export type EquivalentRow = {
+  po: string;
+  application: string;
+  notes: string;
+};
+
+export const equivalentGuide: EquivalentRow[] = [
+  {
+    po: "Maxima 5W-30 / 5W-40",
+    application: "Binek ve hafif ticari motor",
+    notes: "OEM spesifikasyonuna göre seçilir; rakip eşdeğer Mobil / Shell / Castrol hatlarıyla karşılaştırma için teknik ekibe danışın.",
+  },
+  {
+    po: "Maximus 15W-40 / 10W-40",
+    application: "Ağır hizmet dizel (HDE)",
+    notes: "Filo yük profili kritiktir. Muadil seçimde ACEA / API sınıfı ve üretici onayı kontrol edilir.",
+  },
+  {
+    po: "Maxigear 75W-90 / ATF",
+    application: "Şanzıman ve diferansiyel",
+    notes: "Şanzıman tipi (manuel / otomatik) belirleyicidir; yanlış sınıf aktarma ömrünü kısaltır.",
+  },
+  {
+    po: "Gravis hidrolik ISO VG 46 / 68",
+    application: "Endüstriyel hidrolik",
+    notes: "Sistem basıncı, sızdırmazlık ve sıcaklık aralığına göre HVI / ZF alternatifleri değerlendirilir.",
+  },
+  {
+    po: "Texol Coolsyn / Cutsyn",
+    application: "Metal işleme soğutma / kesme",
+    notes: "Klüber / Fuchs / Rocol muadil arayışında malzeme ve takım ömrü birlikte okunur; saha testi önerilir.",
+  },
+  {
+    po: "Petrofer proses / gres",
+    application: "OEM proses ve yüksek sıcaklık",
+    notes: "OEM onaylı hatlarda muadil değişimi risklidir; plant audit ile ilerlenir.",
+  },
+  {
+    po: "Maxima Adaptech / sentetik",
+    application: "Modern binek motor, uzun yağ değişim aralığı",
+    notes: "Üretici onay kodu (VW, MB, BMW vb.) eşdeğer seçiminde zorunludur; yalnızca viskozite yetmez.",
+  },
+  {
+    po: "Tarmond HyFlo / HyGear",
+    application: "Endüstriyel hidrolik ve redüktör",
+    notes: "Basınç, sızdırmazlık ve ortam sıcaklığına göre AW / HVI / EP sınıfı seçilir.",
+  },
+];

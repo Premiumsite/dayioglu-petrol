@@ -15,38 +15,62 @@ export function Counter({
   to,
   suffix = "",
   prefix = "",
-  duration = 1600,
+  duration = 2200,
   className = "",
-  delay = 200,
+  delay = 80,
 }: Props) {
-  const mounted = useRef(true);
+  const ref = useRef<HTMLSpanElement>(null);
   const [value, setValue] = useState(0);
+  const started = useRef(false);
 
   useEffect(() => {
-    mounted.current = true;
+    const el = ref.current;
+    if (!el) return;
+
     let raf = 0;
-    const timer = window.setTimeout(() => {
-      const start = performance.now();
-      const tick = (now: number) => {
-        if (!mounted.current) return;
-        const progress = Math.min(1, (now - start) / duration);
-        const eased = to <= 40 ? progress : 1 - Math.pow(1 - progress, 2.4);
-        setValue(to * eased);
-        if (progress < 1) raf = requestAnimationFrame(tick);
-        else setValue(to);
-      };
-      raf = requestAnimationFrame(tick);
-    }, delay);
+    let timer = 0;
+    let mounted = true;
+
+    const run = () => {
+      if (started.current || !mounted) return;
+      started.current = true;
+      setValue(0);
+      timer = window.setTimeout(() => {
+        const t0 = performance.now();
+        const tick = (now: number) => {
+          if (!mounted) return;
+          const p = Math.min(1, (now - t0) / duration);
+          // Smooth ease-out — starts near 0, climbs visibly to `to`
+          const eased = 1 - Math.pow(1 - p, 3);
+          setValue(to * eased);
+          if (p < 1) raf = requestAnimationFrame(tick);
+          else setValue(to);
+        };
+        raf = requestAnimationFrame(tick);
+      }, delay);
+    };
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          run();
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2, rootMargin: "0px 0px -10% 0px" },
+    );
+    observer.observe(el);
 
     return () => {
-      mounted.current = false;
+      mounted = false;
+      observer.disconnect();
       window.clearTimeout(timer);
       cancelAnimationFrame(raf);
     };
   }, [to, duration, delay]);
 
   return (
-    <span className={className}>
+    <span ref={ref} className={className}>
       {prefix}
       {Math.round(value).toLocaleString("tr-TR")}
       {suffix}

@@ -1,8 +1,13 @@
+"use client";
+
 import Link from "next/link";
 import { SocialLinks } from "@/components/SocialLinks";
 import { brands, company } from "@/lib/content";
+import { useI18n } from "@/components/LanguageProvider";
 
 export function Footer() {
+  const { t } = useI18n();
+
   return (
     <footer className="border-t border-[var(--line)] bg-white">
       <div className="container grid gap-10 py-12 md:grid-cols-[1.35fr_1fr_1fr_1fr] md:py-14">
@@ -15,31 +20,38 @@ export function Footer() {
               className="brand-logo brand-logo--footer"
             />
             <p className="mt-2 text-xs uppercase tracking-[0.16em] text-[var(--muted)]">
-              1990’dan beri
+              {t("footer.since")}
             </p>
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-[var(--muted)]">
-            Petrol Ofisi yetkili distribütörü. Texol, Petrofer ve Tarmond ile endüstriyel ve
-            otomotiv yağ portföyünü tek çatı altında yönetiyoruz.
-          </p>
+          <p className="max-w-sm text-sm leading-relaxed text-[var(--muted)]">{t("footer.blurb")}</p>
           <SocialLinks size="md" className="mt-5 flex-wrap gap-2" />
         </div>
 
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--gold)]">
-            Markalar & ürünler
+            {t("footer.brandsProducts")}
           </p>
           <ul className="space-y-2 text-sm text-[var(--muted)]">
             {brands.map((b) => (
               <li key={b.slug}>
                 <Link href={`/urunler/${b.slug}`} className="hover:text-[var(--text)]">
-                  {b.name} ürünleri
+                  {t("footer.brandProducts", { name: b.name })}
                 </Link>
               </li>
             ))}
             <li>
               <Link href="/karsilastirma" className="hover:text-[var(--text)]">
-                Karşılaştırma tablosu
+                {t("footer.comparison")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/arac-yag-sorgulama" className="hover:text-[var(--text)]">
+                {t("footer.oilFinder")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/teknik-foyler" className="hover:text-[var(--text)]">
+                {t("footer.techSheets")}
               </Link>
             </li>
           </ul>
@@ -47,42 +59,47 @@ export function Footer() {
 
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--gold)]">
-            Kurumsal
+            {t("footer.corporate")}
           </p>
           <ul className="space-y-2 text-sm text-[var(--muted)]">
             <li>
               <Link href="/hizmetler" className="hover:text-[var(--text)]">
-                Hizmetler
+                {t("nav.services")}
               </Link>
             </li>
             <li>
               <Link href="/sektorler" className="hover:text-[var(--text)]">
-                Sektörler
+                {t("nav.sectors")}
               </Link>
             </li>
             <li>
               <Link href="/kataloglar" className="hover:text-[var(--text)]">
-                Kataloglar
+                {t("nav.catalogs")}
               </Link>
             </li>
             <li>
               <Link href="/kurumsal" className="hover:text-[var(--text)]">
-                Hakkımızda
+                {t("footer.aboutUs")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/haberler" className="hover:text-[var(--text)]">
+                {t("nav.news")}
+              </Link>
+            </li>
+            <li>
+              <Link href="/videolar" className="hover:text-[var(--text)]">
+                {t("footer.videos")}
               </Link>
             </li>
             <li>
               <Link href="/#referanslar" className="hover:text-[var(--text)]">
-                Bizi tercih edenler
-              </Link>
-            </li>
-            <li>
-              <Link href="/#gundem" className="hover:text-[var(--text)]">
-                Haberler & videolar
+                {t("footer.references")}
               </Link>
             </li>
             <li>
               <Link href="/iletisim" className="hover:text-[var(--text)]">
-                İletişim
+                {t("nav.contact")}
               </Link>
             </li>
           </ul>
@@ -90,7 +107,7 @@ export function Footer() {
 
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--gold)]">
-            İletişim
+            {t("footer.contact")}
           </p>
           <ul className="space-y-3 text-sm text-[var(--muted)]">
             <li>
@@ -121,7 +138,7 @@ export function Footer() {
             <li className="leading-relaxed">{company.address}</li>
             <li>
               <Link href="/teklif" className="font-semibold text-[var(--red)] hover:text-[var(--red-deep)]">
-                Teklif formu →
+                {t("footer.quoteForm")}
               </Link>
             </li>
           </ul>
@@ -139,7 +156,7 @@ export function Footer() {
             </span>
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/70">
-                Kartal merkez
+                {t("footer.hq")}
               </p>
               <p className="mt-1 max-w-xl text-sm font-medium leading-relaxed">{company.address}</p>
             </div>
@@ -175,14 +192,24 @@ export function Footer() {
           </div>
           <div className="flex flex-col gap-4 md:items-end">
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-white/70">
-              <Link href="/kurumsal" className="hover:text-white">Kurumsal</Link>
-              <Link href="/hizmetler" className="hover:text-white">Hizmetler</Link>
-              <Link href="/#gundem" className="hover:text-white">Haberler</Link>
-              <Link href="/iletisim" className="hover:text-white">İletişim</Link>
+              <Link href="/kurumsal" className="hover:text-white">
+                {t("nav.about")}
+              </Link>
+              <Link href="/hizmetler" className="hover:text-white">
+                {t("nav.services")}
+              </Link>
+              <Link href="/#gundem" className="hover:text-white">
+                {t("nav.news")}
+              </Link>
+              <Link href="/iletisim" className="hover:text-white">
+                {t("nav.contact")}
+              </Link>
             </div>
             <div className="flex flex-col gap-1 text-xs text-white/45 md:items-end">
-              <p>© {new Date().getFullYear()} {company.legal}</p>
-              <p>İstanbul Anadolu yakası · Petrol Ofisi yetkili distribütör</p>
+              <p>
+                © {new Date().getFullYear()} {company.legal}
+              </p>
+              <p>{t("footer.tagline")}</p>
             </div>
           </div>
         </div>

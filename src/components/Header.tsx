@@ -1,16 +1,35 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { brands, company, nav } from "@/lib/content";
 import { getCategoriesByBrand, type Product } from "@/lib/products";
+import { useI18n } from "@/components/LanguageProvider";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
-const megaBrands: { slug: Product["brand"]; name: string; weight: "hero" | "side" }[] = [
-  { slug: "petrol-ofisi", name: "Petrol Ofisi Ürünleri", weight: "hero" },
-  { slug: "texol", name: "Texol Chemical", weight: "side" },
-  { slug: "petrofer", name: "Petrofer", weight: "side" },
-  { slug: "tarmond", name: "Tarmond", weight: "side" },
+const megaBrandSlugs: { slug: Product["brand"]; weight: "hero" | "side" }[] = [
+  { slug: "petrol-ofisi", weight: "hero" },
+  { slug: "texol", weight: "side" },
+  { slug: "petrofer", weight: "side" },
+  { slug: "tarmond", weight: "side" },
 ];
+
+function navLabel(href: string, fallback: string, t: (k: string) => string) {
+  const map: Record<string, string> = {
+    "/": "nav.home",
+    "/urunler": "nav.products",
+    "/markalar/petrol-ofisi": "nav.brands",
+    "/karsilastirma": "nav.comparison",
+    "/arac-yag-sorgulama": "nav.oilFinder",
+    "/sektorler": "nav.sectors",
+    "/hizmetler": "nav.services",
+    "/kataloglar": "nav.catalogs",
+    "/haberler": "nav.news",
+    "/kurumsal": "nav.about",
+    "/iletisim": "nav.contact",
+  };
+  return map[href] ? t(map[href]) : fallback;
+}
 
 function goHomeTop() {
   if (typeof window === "undefined") return;
@@ -41,10 +60,18 @@ function Logo({ onNavigate }: { onNavigate?: () => void }) {
 }
 
 function ProductsMega({ onNavigate }: { onNavigate?: () => void }) {
+  const { t } = useI18n();
+  const brandName = (slug: Product["brand"]) => {
+    if (slug === "petrol-ofisi") return t("mega.po");
+    if (slug === "texol") return "Texol Chemical";
+    if (slug === "petrofer") return "Petrofer";
+    return "Tarmond";
+  };
+
   return (
     <div className="mega-panel overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--bg-elevated)]">
       <div className="grid gap-0 lg:grid-cols-[1.35fr_0.55fr_0.55fr_0.55fr]">
-        {megaBrands.map((b) => {
+        {megaBrandSlugs.map((b) => {
           const cats = getCategoriesByBrand(b.slug);
           return (
             <div
@@ -63,11 +90,11 @@ function ProductsMega({ onNavigate }: { onNavigate?: () => void }) {
                     b.weight === "hero" ? "text-base text-[var(--red-deep)]" : "text-sm text-[var(--text)]"
                   }`}
                 >
-                  {b.name}
+                  {brandName(b.slug)}
                 </span>
                 {b.weight === "hero" && (
                   <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--red)]">
-                    Ana portföy
+                    {t("mega.poNote")}
                   </span>
                 )}
               </Link>
@@ -94,14 +121,14 @@ function ProductsMega({ onNavigate }: { onNavigate?: () => void }) {
           onClick={onNavigate}
           className="text-sm font-semibold text-[var(--red-deep)] hover:text-[var(--red)]"
         >
-          Karşılaştırma Tablosu →
+          {t("mega.comparison")}
         </Link>
         <Link
           href="/urunler"
           onClick={onNavigate}
           className="text-sm font-medium text-[var(--muted)] hover:text-[var(--text)]"
         >
-          Tüm ürünler
+          {t("cta.allProducts")}
         </Link>
       </div>
     </div>
@@ -109,26 +136,38 @@ function ProductsMega({ onNavigate }: { onNavigate?: () => void }) {
 }
 
 function MobileNav({ onClose }: { onClose: () => void }) {
+  const { t } = useI18n();
   const [urunOpen, setUrunOpen] = useState(false);
+  const brandName = (slug: Product["brand"]) => {
+    if (slug === "petrol-ofisi") return t("mega.po");
+    if (slug === "texol") return "Texol Chemical";
+    if (slug === "petrofer") return "Petrofer";
+    return "Tarmond";
+  };
 
   return (
     <div className="flex min-h-full flex-col">
       <div className="flex items-center justify-between border-b border-[var(--line)] px-4 py-3">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--red-deep)]">Menü</p>
-        <button
-          type="button"
-          onClick={onClose}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] bg-white"
-          aria-label="Menüyü kapat"
-        >
-          <span className="relative block h-3.5 w-5">
-            <span className="absolute left-0 top-1.5 h-0.5 w-full rotate-45 bg-[var(--text)]" />
-            <span className="absolute left-0 top-1.5 h-0.5 w-full -rotate-45 bg-[var(--text)]" />
-          </span>
-        </button>
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--red-deep)]">
+          {t("nav.mobile")}
+        </p>
+        <div className="flex items-center gap-2">
+          <LanguageSwitcher compact />
+          <button
+            type="button"
+            onClick={onClose}
+            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] bg-white"
+            aria-label={t("nav.closeMenu")}
+          >
+            <span className="relative block h-3.5 w-5">
+              <span className="absolute left-0 top-1.5 h-0.5 w-full rotate-45 bg-[var(--text)]" />
+              <span className="absolute left-0 top-1.5 h-0.5 w-full -rotate-45 bg-[var(--text)]" />
+            </span>
+          </button>
+        </div>
       </div>
 
-      <nav className="flex-1 overflow-y-auto px-4 py-4" aria-label="Mobil menü">
+      <nav className="flex-1 overflow-y-auto px-4 py-4" aria-label={t("nav.mobile")}>
         {nav.map((item) => {
           if (item.href === "/urunler") {
             return (
@@ -139,7 +178,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
                     onClick={onClose}
                     className="flex-1 rounded-xl px-2 py-3 text-base font-semibold text-[var(--text)]"
                   >
-                    Ürünler
+                    {t("nav.products")}
                   </Link>
                   <button
                     type="button"
@@ -147,12 +186,12 @@ function MobileNav({ onClose }: { onClose: () => void }) {
                     className="rounded-full border border-[var(--line)] px-3 py-2 text-xs font-semibold text-[var(--muted)]"
                     aria-expanded={urunOpen}
                   >
-                    {urunOpen ? "Gizle" : "Liste"}
+                    {urunOpen ? "−" : "+"}
                   </button>
                 </div>
                 {urunOpen && (
                   <div className="mt-1 space-y-3 rounded-xl bg-[var(--cream)] p-3">
-                    {megaBrands.map((b) => {
+                    {megaBrandSlugs.map((b) => {
                       const cats = getCategoriesByBrand(b.slug);
                       return (
                         <div key={b.slug}>
@@ -161,7 +200,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
                             onClick={onClose}
                             className="block text-sm font-semibold text-[var(--red-deep)]"
                           >
-                            {b.name}
+                            {brandName(b.slug)}
                           </Link>
                           <ul className="mt-1.5 space-y-1">
                             {cats.slice(0, b.weight === "hero" ? 8 : 5).map((c) => (
@@ -184,7 +223,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
                       onClick={onClose}
                       className="block pt-1 text-sm font-semibold text-[var(--red)]"
                     >
-                      Karşılaştırma Tablosu →
+                      {t("mega.comparison")}
                     </Link>
                   </div>
                 )}
@@ -196,7 +235,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
             return (
               <div key={item.href} className="mb-2 border-b border-[var(--line)] pb-3">
                 <p className="px-2 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[var(--gold)]">
-                  Markalar
+                  {t("nav.brands")}
                 </p>
                 {item.children.map((c) => (
                   <Link
@@ -222,7 +261,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
               }}
               className="block rounded-xl px-2 py-3 text-base font-medium border-b border-[var(--line)]"
             >
-              {item.label}
+              {navLabel(item.href, item.label, t)}
             </Link>
           );
         })}
@@ -236,7 +275,7 @@ function MobileNav({ onClose }: { onClose: () => void }) {
           {company.phone}
         </a>
         <Link href="/teklif" onClick={onClose} className="btn btn-primary w-full">
-          Teklif Al
+          {t("cta.quote")}
         </Link>
       </div>
     </div>
@@ -244,10 +283,23 @@ function MobileNav({ onClose }: { onClose: () => void }) {
 }
 
 export function Header() {
+  const { t } = useI18n();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [brandsOpen, setBrandsOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
+  const [megaTop, setMegaTop] = useState(120);
+  const headerRef = useRef<HTMLElement>(null);
+  const productsCloseTimer = useRef<number | null>(null);
+
+  const openProductsMenu = () => {
+    if (productsCloseTimer.current) window.clearTimeout(productsCloseTimer.current);
+    setProductsOpen(true);
+  };
+  const closeProductsMenu = () => {
+    if (productsCloseTimer.current) window.clearTimeout(productsCloseTimer.current);
+    productsCloseTimer.current = window.setTimeout(() => setProductsOpen(false), 180);
+  };
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -255,6 +307,20 @@ export function Header() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    const updateMegaTop = () => {
+      const el = headerRef.current;
+      if (el) setMegaTop(el.getBoundingClientRect().bottom);
+    };
+    updateMegaTop();
+    window.addEventListener("resize", updateMegaTop);
+    window.addEventListener("scroll", updateMegaTop, { passive: true });
+    return () => {
+      window.removeEventListener("resize", updateMegaTop);
+      window.removeEventListener("scroll", updateMegaTop);
+    };
+  }, [scrolled, productsOpen]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -275,33 +341,40 @@ export function Header() {
 
   return (
     <>
-      <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
+      <header ref={headerRef} className={`site-header ${scrolled ? "scrolled" : ""}`}>
         <div className="container flex h-full items-center justify-between gap-3">
           <Logo />
 
-          <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Ana menü">
+          <nav className="hidden items-center gap-0.5 lg:flex" aria-label={t("nav.main")}>
             {nav.map((item) => {
               if (item.href === "/urunler") {
                 return (
                   <div
                     key={item.href}
                     className="relative"
-                    onMouseEnter={() => setProductsOpen(true)}
-                    onMouseLeave={() => setProductsOpen(false)}
+                    onMouseEnter={openProductsMenu}
+                    onMouseLeave={closeProductsMenu}
                   >
                     <Link
                       href="/urunler"
                       className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                       aria-expanded={productsOpen}
                     >
-                      Ürünler
+                      {t("nav.products")}
                     </Link>
                     <div
-                      className={`absolute left-1/2 top-full z-50 w-[min(92vw,980px)] -translate-x-[42%] pt-3 transition ${
-                        productsOpen ? "visible opacity-100" : "invisible opacity-0"
+                      className={`fixed left-1/2 z-[60] w-[min(96vw,1000px)] -translate-x-1/2 px-2 transition ${
+                        productsOpen
+                          ? "visible pointer-events-auto opacity-100"
+                          : "pointer-events-none invisible opacity-0"
                       }`}
+                      style={{ top: Math.max(0, megaTop - 4) }}
+                      onMouseEnter={openProductsMenu}
+                      onMouseLeave={closeProductsMenu}
                     >
-                      <ProductsMega />
+                      <div className="pt-3">
+                        <ProductsMega />
+                      </div>
                     </div>
                   </div>
                 );
@@ -320,7 +393,7 @@ export function Header() {
                       className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                       aria-expanded={brandsOpen}
                     >
-                      Markalar
+                      {t("nav.brands")}
                     </button>
                     <div
                       className={`absolute left-0 top-full min-w-[240px] pt-2 transition ${
@@ -351,7 +424,7 @@ export function Header() {
                   onClick={item.href === "/" ? goHomeTop : undefined}
                   className="rounded-full px-2.5 py-2 text-[13px] font-medium text-[var(--muted)] transition hover:text-[var(--text)] xl:px-3.5"
                 >
-                  {item.label}
+                  {navLabel(item.href, item.label, t)}
                 </Link>
               );
             })}
@@ -365,19 +438,19 @@ export function Header() {
               {company.phone}
             </a>
             <Link href="/teklif" className="btn btn-primary !min-h-10 !px-4 !text-sm">
-              Teklif Al
+              {t("cta.quote")}
             </Link>
           </div>
           <div className="hidden items-center lg:flex xl:hidden">
             <Link href="/teklif" className="btn btn-primary !min-h-10 !px-4 !text-sm">
-              Teklif Al
+              {t("cta.quote")}
             </Link>
           </div>
 
           <button
             type="button"
             className="relative z-[1] grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[var(--line-strong)] bg-white shadow-sm lg:hidden"
-            aria-label={open ? "Menüyü kapat" : "Menüyü aç"}
+            aria-label={open ? t("nav.closeMenu") : t("nav.openMenu")}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
@@ -402,7 +475,7 @@ export function Header() {
           <button
             type="button"
             className="absolute inset-0 bg-[var(--ink)]/35 backdrop-blur-[2px]"
-            aria-label="Menüyü kapat"
+            aria-label={t("nav.closeMenu")}
             onClick={() => setOpen(false)}
           />
           <div className="absolute inset-y-0 right-0 flex w-[min(100%,380px)] flex-col bg-[var(--bg)] shadow-2xl">

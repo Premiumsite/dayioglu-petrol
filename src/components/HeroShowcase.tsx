@@ -6,7 +6,7 @@ const slides = [
   { src: "/images/hero/product-group.png", alt: "Petrol Ofisi ürün grubu", label: "Petrol Ofisi portföyü" },
   { src: "/images/hero/maximus.png", alt: "Petrol Ofisi Maximus", label: "Petrol Ofisi · Ağır ticari" },
   { src: "/images/hero/maxigear.png", alt: "Petrol Ofisi Maxigear", label: "Şanzıman ve dişli" },
-  { src: "/images/hero/texol-1.png", alt: "Texol endüstriyel yağlar", label: "Texol · Endüstriyel" },
+  { src: "/images/hero/texol-1.jpg", alt: "Texol endüstriyel yağlar", label: "Texol · Endüstriyel" },
   { src: "/images/hero/gearsyn.png", alt: "Texol Gearsyn", label: "Yüksek performans" },
 ];
 

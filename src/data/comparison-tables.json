@@ -1,0 +1,3835 @@
+[
+  {
+    "id": "binek-araclar",
+    "title": "Binek Araçlar",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "maxima 0W-20",
+        "Mobil": "Mobil 1™ 0W-20 MOBIL SUPER 3000 0W-20",
+        "Shell": "SHELL Helix Ultra SN 0W-20",
+        "Castrol": "EDGE Professional E 0W-20 Magnatec Professional GF 0W-20",
+        "Opet": "FULLTECH 0W-20",
+        "Fuchs": "FUCHS Titan GT1 EVO SAE 0W-20",
+        "Total": "TOTAL QUARTZ 9000 ENERGY GF-5 0W-20",
+        "Lukoil": "LUKOIL GENESIS SPECIAL FE 0W-20"
+      },
+      {
+        "Petrol Ofisi": "maxima Hybrid 0W-16",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima Hybrid 0W-20",
+        "Mobil": "Mobil 0W-20",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima 0W-30",
+        "Mobil": "Mobil 1™ Fuel Economy 0W-30 MOBIL SUPER 3000 FORMULA VC 0W-30",
+        "Shell": "SHELL HELIX ULTRA PROFESSIONAL AV-L 0W-30 SHELL HELIX ULTRA A5/B5 0W-30 SHELL HELIX ULTRA ECT C3 0W-30",
+        "Castrol": "EDGE Professional LL01 0W-30 EDGE Professional E 0W-30 CASTROL EDGE PROFESSIONAL A5 0W-30",
+        "Opet": "OPET Fulltech 0W-30",
+        "Fuchs": "FUCHS Titan SuperSyn Long Life Plus 0W-30",
+        "Total": "TOTAL QUARTZ 9000 ENERGY 0W-30",
+        "Lukoil": "LUKOIL GENESIS SPECIAL FD 0W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima PG 0W-30",
+        "Mobil": "MOBIL SUPER 3000 FORMULA P 0W-30",
+        "Shell": "SHELL HELIX ULTRA PROFESSIONAL AP-L 0W-30",
+        "Castrol": "CASTROL GTX PROFESSIONAL C2 0W-30",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "TOTAL QUARTZ INEO FIRST 0W-30",
+        "Lukoil": "LUKOIL GENESIS SPECIAL C2 0W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima 5W-20",
+        "Mobil": "MOBIL SUPER 3000 FORMULA F 5W-20",
+        "Shell": "SHELL HELIX ULTRA PROFESSIONAL AF 5W-20",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "LUKOIL GENESIS GLIDETECH 5W-20*"
+      },
+      {
+        "Petrol Ofisi": "maxima Diesel LA 5W-30",
+        "Mobil": "MOBIL 1 ESP FORMULA 5W-30",
+        "Shell": "SHELL Helix Ultra ECT C3 5W-30 SHELL HELIX HX7 PROFESSIONAL AV 5W-30 SHELL Helix Ultra Professional AM-L 5W-30",
+        "Castrol": "CASTROL EDGE PROFESSIONAL LL04 5W-30 CASTROL EDGE PROFESSIONAL M 5W-30",
+        "Opet": "OPET Fulltech 5W-30 OPET Fullmax LE 5W-30",
+        "Fuchs": "FUCHS Titan GT1 Pro C-3 SAE 5W-30 FUCHS Titan GT1 Pro Flex SAE 5W-30",
+        "Total": "TOTAL Quartz INEO MC 3 5W-30 TOTAL Quartz INEO 504-507 5W-30 TOTAL Quartz INEO Long Life 5W-30",
+        "Lukoil": "LUKOIL GENESIS SPECIAL C3 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima FM 5W-30",
+        "Mobil": "MOBIL SUPER 3000 X1 FORMULA FE 5W-30",
+        "Shell": "SHELL Helix Ultra Professional AF 5W-30",
+        "Castrol": "CASTROL Magnatec Stop Start 5W-30 A5",
+        "Opet": "OPET Fullmax 5W-30",
+        "Fuchs": "OPET FUCHS TITAN Supersyn F Eco-DT SAE 5W-30",
+        "Total": "TOTAL QUARTZ 9000 FUTURE NFC 5W-30",
+        "Lukoil": "LUKOIL GENESIS ARMORТECH A5B5 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima PG 5W-30",
+        "Mobil": "MOBIL SUPER 3000 FORMULA P 5W-30",
+        "Shell": "SHELL Helix Ultra Professional AP-L 5W-30",
+        "Castrol": "CASTROL MAGNATEC PROFESSIONAL C2 5W-30 CASTROL Magnatec STOP-START 5W-30 C2",
+        "Opet": "OPET Fullmax LE 5W-30",
+        "Fuchs": "OPET FUCHS TITAN GT1 PRO C-2 SAE 5W-30",
+        "Total": "TOTAL QUARTZ INEO ECS 5W-30",
+        "Lukoil": "LUKOIL GENESIS SPECIAL C2 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima VSA 5W-30",
+        "Mobil": "MOBIL 1 ESP FORMULA 5W-30",
+        "Shell": "SHELL Helix Ultra Professional AV-L 5W-30",
+        "Castrol": "CASTROL EDGE PROFESSIONAL LONGLIFE III 5W-30",
+        "Opet": "OPET Fulltech 5W-30",
+        "Fuchs": "OPET FUCHS TITAN GT1 PRO C-3 SAE 5W-30",
+        "Total": "TOTAL Quartz INEO 504-507 5W-30 TOTAL Quartz INEO Long Life 5W-30",
+        "Lukoil": "LUKOIL GENESIS ARMORТECH VN 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima XT 5W-30",
+        "Mobil": "-",
+        "Shell": "SHELL HELIX HX8 ECT 5W-30 SHELL HELIX HX8 SYNTHETIC 5W-30",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima GA 5W-30",
+        "Mobil": "MOBIL 1 ESP FORMULA 5W-30 MOBIL SUPER 3000 FORMULA M 5W-30",
+        "Shell": "SHELL HELIX ULTRA ECT C3 5W-30 SHELL Helix Ultra Professional AG 5W-30",
+        "Castrol": "CASTROL EDGE 5W-30 C3 EDGE 5W-30 LL CASTROL EDGE Professional OE 5W-30",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL Quartz INEO MC 3 5W-30",
+        "Lukoil": "LUKOIL GENESIS SPECIAL C3 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima RN 5W-30",
+        "Mobil": "MOBIL SUPER 3000 FORMULA R 5W-30",
+        "Shell": "SHELL Helix Ultra Professional AR-L 5W-30",
+        "Castrol": "CASTROL EDGE PROFESSIONAL C4 5W-30",
+        "Opet": "-",
+        "Fuchs": "OPET FUCHS TITAN GT1 PRO C-4 SAE 5W-30",
+        "Total": "-",
+        "Lukoil": "LUKOIL GENESIS SPECIAL C4 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima K 5W-30",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "LUKOIL GENESIS UNIVERSAL DIESEL 5W-30"
+      },
+      {
+        "Petrol Ofisi": "maxima CX 5W-30",
+        "Mobil": "MOBIL 1 ESP FORMULA 5W-30",
+        "Shell": "SHELL HELIX HX8 SYNTHETIC ECT C3 5W-30",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "OPET FUCHS TITAN RACE SAE 5W-30",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima 5W-40",
+        "Mobil": "Mobil Super™ 3000 X1 5W-40",
+        "Shell": "SHELL Helix Ultra 5W-40 SHELL Helix HX8 Synthetic 5W-40 SHELL HELIX HX7 5W-40",
+        "Castrol": "CASTROL MAGNATEC PROFESSIONAL A3 5W-40",
+        "Opet": "OPET Fullmax 5W-40",
+        "Fuchs": "OPET FUCHS TITAN Supersyn LONGLIFE SAE 5W-40",
+        "Total": "TOTAL Quartz 9000 5W-40",
+        "Lukoil": "LUKOIL GENESIS ARMORTECH 5W-40*"
+      },
+      {
+        "Petrol Ofisi": "maxima Diesel 5W-40",
+        "Mobil": "Mobil Super™ 3000 X1 5W-40",
+        "Shell": "SHELL Helix Ultra 5W-40 SHELL Helix HX8 Synthetic 5W-40 SHELL HELIX HX7 5W-40",
+        "Castrol": "CASTROL MAGNATEC PROFESSIONAL A3 5W-40",
+        "Opet": "OPET Fullmax 5W-40",
+        "Fuchs": "OPET FUCHS TITAN Supersyn LONGLIFE SAE 5W-40",
+        "Total": "TOTAL Quartz 9000 5W-40",
+        "Lukoil": "LUKOIL GENESIS ARMORTECH 5W-40*"
+      },
+      {
+        "Petrol Ofisi": "maxima K 5W-40",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima 10W-30",
+        "Mobil": "-",
+        "Shell": "SHELL Helix HX7 AH 10W-30",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL QUARTZ 5000 SL 10W-30",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima 10W-40 Plus",
+        "Mobil": "Mobil Super™ 2000 X1 10W-40",
+        "Shell": "SHELL HELIX HX7 D 10W-40",
+        "Castrol": "-",
+        "Opet": "OPET Fullmax 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL GENESIS UNIVERSAL 10W-40"
+      },
+      {
+        "Petrol Ofisi": "maxima 10W-40",
+        "Mobil": "Mobil Super™ 2000 X1 10W-40",
+        "Shell": "SHELL HELIX HX7 D 10W-40",
+        "Castrol": "-",
+        "Opet": "OPET Fullmax 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": ""
+      },
+      {
+        "Petrol Ofisi": "maxima Diesel 10W-40",
+        "Mobil": "Mobil Super™ 2000 X1 Diesel 10W-40",
+        "Shell": "SHELL HELIX HX7 D 10W-40",
+        "Castrol": "-",
+        "Opet": "OPET Fullmax Diesel 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": ""
+      },
+      {
+        "Petrol Ofisi": "maxima Diesel 10W-40 Plus",
+        "Mobil": "Mobil Super™ 2000 X1 Diesel 10W-40",
+        "Shell": "SHELL HELIX HX7 D 10W-40",
+        "Castrol": "-",
+        "Opet": "OPET Fullmax Diesel 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL GENESIS UNIVERSAL 10W-40"
+      },
+      {
+        "Petrol Ofisi": "maxima Auto LPG 10W-40",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "OPET Fullmax LPG 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima XT 10W-40",
+        "Mobil": "",
+        "Shell": "SHELL HELIX HX7 10W-40 SHELL HELIX HX6 10W-40",
+        "Castrol": "CASTROL MAGNATEC PROFESSIONAL A3 10W-40",
+        "Opet": "OPET Fulllife S 10W-40",
+        "Fuchs": "FUCHS Titan Syn MC SAE 10W-40",
+        "Total": "TOTAL QUARTZ 7000 10W-40",
+        "Lukoil": "LUKOIL GENESIS UNIVERSAL 10W-40"
+      },
+      {
+        "Petrol Ofisi": "maxima 15W-40",
+        "Mobil": "Mobil Super™ 1000 X1 15W-40",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "OPET Fulllife 15W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima Diesel 15W-40",
+        "Mobil": "Mobil Super™ 1000 X1 15W-40",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima 20W-50",
+        "Mobil": "Mobil Super™ 1000 X1 20W-50",
+        "Shell": "SHELL Helix HX3 20W-50",
+        "Castrol": "CASTROL GTX 20W-50",
+        "Opet": "OPET Fulllife 20W-50",
+        "Fuchs": "-",
+        "Total": "TOTAL QUARTZ 5000 20W-50",
+        "Lukoil": "LUKOIL SUPER SAE 20W-50"
+      },
+      {
+        "Petrol Ofisi": "maxima XT 20W-50",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "maxima Auto LPG 20W-50",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "CASTROL GTX LPG 20W-50",
+        "Opet": "OPET Fulllife LPG 20W-50",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "ticari-araclar",
+    "title": "Ticari Araçlar",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "Maximus HD-E 5W-30",
+        "Mobil": "Mobil Delvac 1™ LE 5W-30",
+        "Shell": "SHELL RIMULA ULTRA 5W-30 SHELL Rimula R6 LME 5W-30",
+        "Castrol": "CASTROL VECTON FUEL SAVER 5W-30 E6/E9",
+        "Opet": "OPET Fullpro HT SYN-LD 5W-30",
+        "Fuchs": "TITAN CARGO MAXX SAE 5W-30",
+        "Total": "TOTAL RUBIA TIR 9900 FE 5W-30",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus M 5W-30",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus 10W-30",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "Castrol CRB Mini Truck 10W-30 CH-4",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL Rubia TIR 8600 FE 10W-30",
+        "Lukoil": "LUKOIL AVANTGARDE ULTRA 10W-30"
+      },
+      {
+        "Petrol Ofisi": "Maximus HD 10W-30",
+        "Mobil": "-",
+        "Shell": "Shell Rimula R5 LE 10W-30",
+        "Castrol": "CASTROL VECTON LONG DRAIN 10W-30 E6/E9",
+        "Opet": "OPET Fullpro HT MSPS 10W-30",
+        "Fuchs": "FUCHS Titan Cargo 10W-30",
+        "Total": "TOTAL Rubia TIR 7900 FE 10W-30",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus 10W-40",
+        "Mobil": "Mobil Delvac™ XHP Extra 10W-40 Mobil Delvac™ Light Commercial Vehicle 10W-40",
+        "Shell": "SHELL RIMULA R6 M 10W-40 SHELL Rimula R6 MS 10W-40",
+        "Castrol": "Castrol VECTON 10W-40 E4/E7 Castrol VECTON 10W-40 F-Trucks E4/E7 Castrol CRB Turbomax 10W-40 E4/E7",
+        "Opet": "OPET Fullpro HT SYN 10W-40 OPET Fullpro HT 10W-40",
+        "Fuchs": "TITAN CARGO MC SAE 10W-40",
+        "Total": "TOTAL RUBIA TIR 8600 10W-40",
+        "Lukoil": "LUKOIL AVANTGARDE PROFESSIONAL 10W-40"
+      },
+      {
+        "Petrol Ofisi": "Maximus XT 10W-40",
+        "Mobil": "-",
+        "Shell": "SHELL RIMULA R5 E 10W-40",
+        "Castrol": "-",
+        "Opet": "OPET Fullmaster 10W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL AVANTGARDE ULTRA 10W-40"
+      },
+      {
+        "Petrol Ofisi": "Maximus LA 10W-40",
+        "Mobil": "Mobil Delvac™ XHP LE 10W-40",
+        "Shell": "SHELL RİMULA R6 LM 10W-40",
+        "Castrol": "CASTROL Vecton Long Drain 10W-40 LS",
+        "Opet": "OPET Fullpro HT LSPS 10W-40",
+        "Fuchs": "TITAN CARGO LA SAE 10W-40",
+        "Total": "TOTAL Rubia TIR 8900 10W-40",
+        "Lukoil": "LUKOIL AVANTGARDE PROFESSIONAL LS 10W-40"
+      },
+      {
+        "Petrol Ofisi": "Maximus HD 10W-40",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "Castrol VECTON LONG DRAIN 10W-40 E6/E9",
+        "Opet": "-",
+        "Fuchs": "TITAN CARGO MAXX SAE 10W-40",
+        "Total": "TOTAL Rubia TIR 9900 FE 10W-40",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus HD-E 10W-40",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus Turbo Diesel S 15W-40",
+        "Mobil": "-",
+        "Shell": "SHELL Rimula R2 Extra 15W-40 RIMULA R3 TURBO 15W-40",
+        "Castrol": "CASTROL CRB MULTI 15W-40 CH-4",
+        "Opet": "OPET FULLMASTER 15W-40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus Turbo Diesel Extra 15W-40",
+        "Mobil": "MOBIL Delvac MX 15W-40",
+        "Shell": "SHELL Rimula R4 X 15W-40",
+        "Castrol": "CASTROL VECTON 15W-40 CI-4/E7 CASTROL CRB TURBOMAX 15W-40 CI-4/E7",
+        "Opet": "OPET FULLMASTER TURBO 15W-40 OPET Fullpro HT CI-4 15W-40",
+        "Fuchs": "FUCHS TITAN TRUCK PLUS SAE 15W-40",
+        "Total": "TOTAL Rubia TIR 7400 15W-40 TOTAL Rubia TIR 6400 15W-40",
+        "Lukoil": "LUKOIL AVANTGARDE EXTRA 15W-40 LUKOIL AVANTGARDE ULTRA 15W-40"
+      },
+      {
+        "Petrol Ofisi": "Maximus HD 15W-40",
+        "Mobil": "-",
+        "Shell": "SHELL Rimula R4 L 15W-40",
+        "Castrol": "CASTROL VECTON 15W-40 CJ-4/E9",
+        "Opet": "-",
+        "Fuchs": "FUCHS TITAN CARGO SAE 15W-40",
+        "Total": "TOTAL RUBIA TIR 7900 15W/40",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus CNG 15W-40",
+        "Mobil": "-",
+        "Shell": "SHELL Rimula R3 NG 15W-40",
+        "Castrol": "-",
+        "Opet": "",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximus Super Diesel 20W-50",
+        "Mobil": "Mobil Delvac Super™ 20W-50",
+        "Shell": "SHELL Rimula R2 Extra 20W/50",
+        "Castrol": "CASTROL CRB MULTI 20W-50 CF-4",
+        "Opet": "OPET Fullmaster 20W-50",
+        "Fuchs": "-",
+        "Total": "Perfo HDX 200 20W-50",
+        "Lukoil": "LUKOIL AVANTGARDE 20W-50"
+      },
+      {
+        "Petrol Ofisi": "Maxitrak Traktör Yağı 15W-40",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maxitrak Traktör Yağı 20W-50",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Spesiyal SAE 10W",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "OPET FullMono HD 10W",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Spesiyal SAE 30",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "OPET FullMono HD 30",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Spesiyal SAE 40",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "OPET FullMono HD 40",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Süperşarj SAE 10W",
+        "Mobil": "Mobil Delvac™ 1310",
+        "Shell": "SHELL Rimula R3+10W",
+        "Castrol": "Castrol CRB Monograde SAE 10W",
+        "Opet": "OPET FullMono XH 10W",
+        "Fuchs": "FUCHS Titan Universal HD SAE 10W",
+        "Total": "TOTAL Rubia S 10W",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Süperşarj SAE 30",
+        "Mobil": "Mobil Delvac™ 1330",
+        "Shell": "SHELL Rimula R3+30",
+        "Castrol": "Castrol CRB Monograde SAE 30",
+        "Opet": "OPET FullMono XH 30",
+        "Fuchs": "FUCHS Titan Universal HD SAE 30",
+        "Total": "TOTAL Rubia S 30",
+        "Lukoil": "LUKOIL GEYSER MM SAE 30"
+      },
+      {
+        "Petrol Ofisi": "Süperşarj SAE 30 (20 TBN)",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Süperşarj SAE 40",
+        "Mobil": "Mobil Delvac™ 1340",
+        "Shell": "SHELL Rimula R3+40",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS Titan Universal HD SAE 40",
+        "Total": "TOTAL Rubia S 40",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Süperşarj SAE 50",
+        "Mobil": "Mobil Delvac™ 1350",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS Titan Universal HD SAE 50",
+        "Total": "TOTAL Rubia S 50",
+        "Lukoil": "LUKOIL GEYSER MM SAE 50"
+      },
+      {
+        "Petrol Ofisi": "Kalibratör SAE 30",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Turboşarj Extra 30 A",
+        "Mobil": "Mobil Delvac™ 1230",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Turboşarj Extra 40",
+        "Mobil": "Mobil Delvac™ 1240",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "motorsiklet",
+    "title": "Motorsiklet",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "Maximoto 10W-40",
+        "Mobil": "Mobil™ Extra 4T 10W-40",
+        "Shell": "Shell ADVANCE 4T AX7 10W-40",
+        "Castrol": "Castrol Power1 4T 10W-40",
+        "Opet": "OPET Fullmoto 4T 10W-40 OPET Fullmoto 4T SCT 10W-40",
+        "Fuchs": "-",
+        "Total": "TOTAL MOTO 4 ROAD 10W40 TOTAL SCOOTER4 CITY 10W-40",
+        "Lukoil": "LUKOIL MOTO 4T 10W-40"
+      },
+      {
+        "Petrol Ofisi": "Maximoto 15W-50",
+        "Mobil": "-",
+        "Shell": "Shell ADVANCE 4T AX7 15W-50",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Maximoto 20W-50",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": "LUKOIL MOTO 4T 20W-50"
+      },
+      {
+        "Petrol Ofisi": "Maximoto 2T",
+        "Mobil": "Mobil 1 Racing™ 2T",
+        "Shell": "SHELL Advance SX 2",
+        "Castrol": "Castrol 2T",
+        "Opet": "OPET FULLMOTO SPR 2T",
+        "Fuchs": "-",
+        "Total": "Total 2 TZ",
+        "Lukoil": "LUKOIL MOTO 2T"
+      },
+      {
+        "Petrol Ofisi": "HZ-2T",
+        "Mobil": "",
+        "Shell": "",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": ""
+      }
+    ]
+  },
+  {
+    "id": "sanziman-ve-diferansiyel",
+    "title": "Şanzıman ve Diferansiyel",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "ATF 3",
+        "Mobil": "Mobil 320",
+        "Shell": "Shell Spirax S4 ATF HDX",
+        "Castrol": "CASTROL Transmax Dex III Multivehicle",
+        "Opet": "Opet ATF DX III",
+        "Fuchs": "Fuchs TITAN ATF 4000",
+        "Total": "Total Atf III FLUIDE AT 42 FLUIDMATIC IIIG ELFMATIC G3",
+        "Lukoil": "LUKOIL ATF III"
+      },
+      {
+        "Petrol Ofisi": "ATF CVT",
+        "Mobil": "Mobil CVTF 3320",
+        "Shell": "-",
+        "Castrol": "Castrol Transmax CVT",
+        "Opet": "Opet ATF CVT",
+        "Fuchs": "TITAN ATF CVT",
+        "Total": "FLUIDMATIC CVT MV",
+        "Lukoil": "LUKOIL ATF SYNTH CVT"
+      },
+      {
+        "Petrol Ofisi": "ATF DCT",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "Castrol Transmax Dual,",
+        "Opet": "-",
+        "Fuchs": "TITAN DCTF",
+        "Total": "FLUIDMATIC DCT MV?",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "ATF DX-3",
+        "Mobil": "Mobil ATF™ D M-Mobil 1™ Synthetic ATF",
+        "Shell": "Shell Spirax S4 ATF HDX",
+        "Castrol": "CASTROL Transmax Dex III Multivehicle",
+        "Opet": "Opet ATF DX III",
+        "Fuchs": "Fuchs TITAN ATF 4000",
+        "Total": "Total Atf III FLUIDE AT 42 FLUIDMATIC IIIG ELFMATIC G3",
+        "Lukoil": "LUKOIL ATF III"
+      },
+      {
+        "Petrol Ofisi": "ATF II",
+        "Mobil": "Mobil ATF 220",
+        "Shell": "SHELL Spirax S2 ATF AX",
+        "Castrol": "Castrol ATF Dex II Multivehicle,",
+        "Opet": "Opet ATF DX II",
+        "Fuchs": "Fuchs TITAN ATF 3000",
+        "Total": "FLUIDE ATX FLUIDE IID",
+        "Lukoil": "Lukoil ATF II"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR D 75W/90",
+        "Mobil": "Mobilube 1 SHC™ 75W-90",
+        "Shell": "Shell Spirax S6 ADME 75W-90",
+        "Castrol": "Castrol Syntrax Longlife 75W-90",
+        "Opet": "Fullgear FRM MT-D 75W-90",
+        "Fuchs": "TITAN CYTRAC 235.8 SAE 75W-90",
+        "Total": "TRANSMISSION DUAL 9 FE 75W-90",
+        "Lukoil": "LUKOIL TRANSMISSION SYNTH BSX 75W-90 LUKOIL TRANSMISSION TM-4/5 SAE 75W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP 140",
+        "Mobil": "Mobilube GX 140",
+        "Shell": "Shell Spirax s2 g 140",
+        "Castrol": "CASTROL Manual GL-4 140 CASTROL Hipress EP 140",
+        "Opet": "Fullgear EP 85W-140",
+        "Fuchs": "TITAN SUPER GEAR 140 S",
+        "Total": "TRANSTEC SAE 140",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP 75W-80",
+        "Mobil": "Mobil Delvac 1 Transmission Fluid 75W-80",
+        "Shell": "",
+        "Castrol": "Castrol Syntrans V FE 75W-80",
+        "Opet": "OPET Fullgear FRM 75W-80",
+        "Fuchs": "FUCHS Titan Sintofluid SAE 75W-80",
+        "Total": "TRANSMISSION GEAR 8 75W-80",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP 80W",
+        "Mobil": "Mobilube GXA 80W",
+        "Shell": "SHELL Spirax S3 G 80W- SHELL Spirax S3 G 80W",
+        "Castrol": "Transmax Agri Trans 80W",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TRANSELF EP 80W",
+        "Lukoil": "LUKOİL TRANSMİSSİON TM-4 80W"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP 80W-90",
+        "Mobil": "Mobilube GX 80W/90",
+        "Shell": "SHELL Spirax S3 G 80W",
+        "Castrol": "CASTROL Manual 80W-90",
+        "Opet": "Fullgear EP 80W-90",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL TRANSMISSION V 80W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP 90",
+        "Mobil": "",
+        "Shell": "Shell Spirax s2 g 90",
+        "Castrol": "CASTROL MANUAL GL-4 90",
+        "Opet": "",
+        "Fuchs": "TITAN SUPER GEAR 90 S",
+        "Total": "TRANSTEC SAE 90",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP-X 75W-90",
+        "Mobil": "Mobilube 1 SHC 75W-90",
+        "Shell": "-",
+        "Castrol": "Castrol Syntrax Universal 75W/90",
+        "Opet": "OPET Fullgear HYP EP 75W-90",
+        "Fuchs": "TITAN SINTOPOID SAE 75W-90",
+        "Total": "TRANSMISSION AXLE 8 75W-90",
+        "Lukoil": "LUKOIL TRANSMISSION TM-5 75W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP-X 80W-90",
+        "Mobil": "Mobilube HD A Plus 80W-90",
+        "Shell": "SHELL Spirax s3 AX 80W-90",
+        "Castrol": "Castrol Axle EPX 80W-90 Castrol Syntrax Universal 80W-90",
+        "Opet": "OPET Fullgear HYP EP 80W-90",
+        "Fuchs": "FUCHS Titan Supergear MC SAE 80W-90 FUCHS Titan Supergear SAE 80W-90",
+        "Total": "TRANSMISSION DUAL 8 FE 80W-90",
+        "Lukoil": "LUKOIL TRANSMISSION TM-4 80W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP-X 85W-140",
+        "Mobil": "Mobilube HD 85W-140",
+        "Shell": "SHELL Spirax S2 A 85W-140",
+        "Castrol": "Castrol Axle AP 85W-140",
+        "Opet": "OPET Fullgear Hyp EP 85W-140",
+        "Fuchs": "FUCHS Titan Gear Hyp SAE 85W-140",
+        "Total": "Tranself Type B 85W-140",
+        "Lukoil": "LUKOIL TRANSMISSION TM-5 85W-140"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR EP-X 85W-90 LS",
+        "Mobil": "MOBILUBE LS 85W-90",
+        "Shell": "Shell Spirax S3 ALS 80W-90",
+        "Castrol": "CASTROL Axle Z Limited Slip 90",
+        "Opet": "OPET Fullgear LS 80W-90",
+        "Fuchs": "TITAN GEAR LS SAE 90",
+        "Total": "TRANSMISSION AXLE 8 80W-90",
+        "Lukoil": "LUKOIL TRANSMISSION LS 85W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR S 75W-80",
+        "Mobil": "Mobil Delvac XHP Transmission Oil 75W-80",
+        "Shell": "Shell ZFLD-PLUS 75W-80 -Shell Spirax S6 GXME 75w-80",
+        "Castrol": "CASTROL SYNTRANS Z LONGLİFE 75W-80",
+        "Opet": "Fullgear FRM 75W-80",
+        "Fuchs": "TITAN CYTRAC MAN SYNTH SAE 75W-80 TITAN CYTRAC LD SAE 75W-80",
+        "Total": "TRANSMISSION GEAR 9 FE 75W-80",
+        "Lukoil": "LUKOIL TRANSMISSION TM-4 75W-80"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR SAE 140",
+        "Mobil": "Mobilube C 140",
+        "Shell": "SHELL Dentax 140",
+        "Castrol": "Castrol Classic EP 140",
+        "Opet": "FULLGEAR 140",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR SAE 90",
+        "Mobil": "Mobilube C 90",
+        "Shell": "SHELL Dentax 90",
+        "Castrol": "Castrol Classic EP 90",
+        "Opet": "FULLGEAR 90",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR TECH EP 80W",
+        "Mobil": "Mobilube GXA 80W",
+        "Shell": "Shell Spirax MA 80W",
+        "Castrol": "Castrol Manual EP 80W",
+        "Opet": "OPET Fullgear EP MT 80W",
+        "Fuchs": "TITAN GEAR MP SAE 80",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR TECH EP-X 80W-90",
+        "Mobil": "Mobilube HD-A Plus 80W-90",
+        "Shell": "Shell Spirax S3 AD 80W-90",
+        "Castrol": "CASTROL MANUAL EP 80W-90",
+        "Opet": "Fullgear HYP MT 80W-90",
+        "Fuchs": "TITAN GEAR HYP LD SAE 80W-90",
+        "Total": "TRANSMISSION AXLE 9 80W-90",
+        "Lukoil": "LUKOIL TRANSMISSION TM-5 80W-90"
+      },
+      {
+        "Petrol Ofisi": "MAXIGEAR TECH EP-X 90",
+        "Mobil": "-",
+        "Shell": "Shell Spirax MB 90",
+        "Castrol": "Castrol Axle EPX 90",
+        "Opet": "Fullgear HYP EP MT 90",
+        "Fuchs": "TITAN GEAR HYP SAE 90",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MAXITRAK TMS OIL 500",
+        "Mobil": "Mobilfluid™ 426",
+        "Shell": "Shell Spirax S4 TXM- Shell Spirax S6 TXME",
+        "Castrol": "Castrol Agri Trans Plus 10W-30",
+        "Opet": "Fullgear FD 10W-30 OPET Fullgear FD 10W-30",
+        "Fuchs": "TITAN UTTO PRO ?",
+        "Total": "TOTAL Dynatrans MPV",
+        "Lukoil": "LUKOIL VERSO 10W-30"
+      },
+      {
+        "Petrol Ofisi": "MAXITRAK TRANSMISYON 300",
+        "Mobil": "Mobilfluid™ 422",
+        "Shell": "Shell Donax TT",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TMS OIL 971",
+        "Mobil": "Mobiltrans HD 10W",
+        "Shell": "SHELL Spirax S4 CX 10W",
+        "Castrol": "Transmax Offroad 10",
+        "Opet": "OPET Fullgear CT 10W",
+        "Fuchs": "FUCHS Titan TO-4 HD 10W",
+        "Total": "TOTAL Dynatrans AC 10W",
+        "Lukoil": "LUKOIL GEYSER MM 10"
+      },
+      {
+        "Petrol Ofisi": "TMS OIL 973",
+        "Mobil": "Mobiltrans HD 30",
+        "Shell": "SHELL Spirax S4 CX 30",
+        "Castrol": "Transmax Offroad 30",
+        "Opet": "OPET Fullgear CT 30",
+        "Fuchs": "FUCHS Titan TO-4 HD 30",
+        "Total": "TOTAL Dynatrans AC 30",
+        "Lukoil": "LUKOIL GEYSER MM 30"
+      },
+      {
+        "Petrol Ofisi": "TMS OIL 975",
+        "Mobil": "Mobiltrans HD 50",
+        "Shell": "SHELL Spirax S4 CX 50",
+        "Castrol": "Transmax Offroad 50",
+        "Opet": "OPET Fullgear CT 50",
+        "Fuchs": "FUCHS Titan TO-4 HD 50",
+        "Total": "TOTAL Dynatrans AC 50",
+        "Lukoil": "LUKOIL GEYSER MM 50"
+      },
+      {
+        "Petrol Ofisi": "TORQUE FLUID 32",
+        "Mobil": "Mobilfluid 125",
+        "Shell": "SHELL Spirax S1 ATF TASA",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TRANSMISYON FLUID TYPE C",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "ozel-urunler",
+    "title": "Özel Ürünler",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "EXTENDED LIFE COOLANT",
+        "Mobil": "Mobil Antifreeze Advanced",
+        "Shell": "SHELL GlycoShell Longlife Concentrate",
+        "Castrol": "CASTROL RADICOOL SF",
+        "Opet": "OPET Extended Life Antifreeze",
+        "Fuchs": "FUCS MAINTAIN FRICOFIN LL",
+        "Total": "TOTAL Glacelf Auto Supra",
+        "Lukoil": "Lukoil Longlife Antifreeze"
+      },
+      {
+        "Petrol Ofisi": "OZEL ANTIFRIZ (BASF G48)",
+        "Mobil": "Mobil Antifreeze Extra",
+        "Shell": "SHELL GlycoShell",
+        "Castrol": "CASTROL RADICOOL NF",
+        "Opet": "OPET Antifreeze Special",
+        "Fuchs": "FUCHS MAINTAIN FRICOFIN",
+        "Total": "TOTAL Glacelf Plus",
+        "Lukoil": ""
+      },
+      {
+        "Petrol Ofisi": "SUPER ANTIFRIZ",
+        "Mobil": "Mobil Antifreeze",
+        "Shell": "SHELL Antifreeze",
+        "Castrol": "CASTROL RADICOOL",
+        "Opet": "OPET Süper Antifreeze",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "Lukoil Antifreeze"
+      },
+      {
+        "Petrol Ofisi": "HAZIR ANTİFRİZ (-40 C)",
+        "Mobil": "",
+        "Shell": "SHELL Longlife Antifreeze",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": ""
+      },
+      {
+        "Petrol Ofisi": "READY EXTENDED LIFE COOLANT (-40°C)",
+        "Mobil": "",
+        "Shell": "SHELL Antifreeze",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "",
+        "Total": "",
+        "Lukoil": ""
+      },
+      {
+        "Petrol Ofisi": "HYDRAULIC BRAKE FLUID DOT 3",
+        "Mobil": "Mobil Brake Fluid DOT 3",
+        "Shell": "SHELL Brake and Clutch Fluid DOT 3",
+        "Castrol": "CASTROL BRAKE FLUID DOT 3",
+        "Opet": "HBF DOT 3",
+        "Fuchs": "-",
+        "Total": "TOTAL DOT 3",
+        "Lukoil": "Brake & Clutch Fluid DOT 3"
+      },
+      {
+        "Petrol Ofisi": "HYDRAULIC BRAKE FLUID DOT 4",
+        "Mobil": "Mobil Brake Fluid DOT 4",
+        "Shell": "SHELL Brake and Clutch Fluid DOT 4",
+        "Castrol": "CASTROL BRAKE FLUID DOT 4",
+        "Opet": "HBF DOT 4",
+        "Fuchs": "FUCHS MAINTAIN DOT-4",
+        "Total": "TOTAL DOT 4",
+        "Lukoil": "Brake & Clutch Fluid DOT 4"
+      }
+    ]
+  },
+  {
+    "id": "turbin-kompresor-sirkulasyon",
+    "title": "Türbin Kompresör Sirkülasyon",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL XT 32",
+        "Mobil": "MOBIL RARUS 424",
+        "Shell": "SHELL CORENA S3 R 32",
+        "Castrol": "CASTROL AIRCOL PD 32",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN SC 32",
+        "Total": "TOTAL DACNIS 32",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL XT 46",
+        "Mobil": "MOBIL RARUS 425",
+        "Shell": "SHELL CORENA S3 R 46",
+        "Castrol": "CASTROL AIRCOL PD 46",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN SC 46",
+        "Total": "TOTAL DACNIS 46",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL XT 68",
+        "Mobil": "MOBIL RARUS 426",
+        "Shell": "SHELL CORENA S3 R 68",
+        "Castrol": "CASTROL AIRCOL PD 68",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN SC 68",
+        "Total": "TOTAL DACNIS 68",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL XT 100",
+        "Mobil": "MOBIL RARUS 427",
+        "Shell": "SHELL CORENA S2 P 100",
+        "Castrol": "CASTROL AIRCOL PD 100",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN SC 100",
+        "Total": "TOTAL DACNIS 100",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL SP 46",
+        "Mobil": "MOBIL SHC RARUS 46",
+        "Shell": "SHELL CORENA S4 R 46",
+        "Castrol": "",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNISYN 46",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "COMPRESSOR OIL SP 68",
+        "Mobil": "MOBIL SHC RARUS 68",
+        "Shell": "SHELL CORENA S4 R 68",
+        "Castrol": "",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNISYN 68",
+        "Total": "",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TURBINE OIL TX 32",
+        "Mobil": "MOBIL DTE 732",
+        "Shell": "SHELL TURBO T 32",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN ETERNA 32",
+        "Total": "TOTAL PRESLIA 32",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TURBINE OIL TX 46",
+        "Mobil": "MOBIL DTE 746",
+        "Shell": "SHELL TURBO T 46",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN ETERNA 46",
+        "Total": "TOTAL PRESLIA 46",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TURBINE OIL TX 32",
+        "Mobil": "MOBIL DTE 732 / MOBIL DTE 832",
+        "Shell": "SHELL TURBO T 32",
+        "Castrol": "CASTROL PERFECTO X 32",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN ETERNA 32",
+        "Total": "TOTAL PRESLIA 32",
+        "Lukoil": "LUKOIL TORNADO T 32"
+      },
+      {
+        "Petrol Ofisi": "TURBINE OIL TX 46",
+        "Mobil": "MOBIL DTE 746 / MOBIL DTE 846",
+        "Shell": "SHELL TURBO T 46",
+        "Castrol": "CASTROL PERFECTO X 46",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN ETERNA 46",
+        "Total": "TOTAL PRESLIA 46",
+        "Lukoil": "LUKOIL TORNADO T 46"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 32",
+        "Mobil": "MOBIL DTE LIGHT",
+        "Shell": "SHELL TURBO J 32",
+        "Castrol": "CASTROL PERFECTO T 32",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 46",
+        "Mobil": "MOBIL DTE MEDIUM",
+        "Shell": "-",
+        "Castrol": "CASTROL PERFECTO T 46",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 68",
+        "Mobil": "MOBIL DTE HEAVY MEDIUM",
+        "Shell": "-",
+        "Castrol": "CASTROL PERFECTO T 68",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 100",
+        "Mobil": "MOBIL DTE HEAVY",
+        "Shell": "-",
+        "Castrol": "CASTROL PERFECTO T 100",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 150",
+        "Mobil": "MOBIL DTE EXTRA HEAVY",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "TÜRBİN YAĞI 220",
+        "Mobil": "MOBIL DTE BB",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "hidrolik-sistem",
+    "title": "Hidrolik Sistem",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 22",
+        "Mobil": "MOBIL DTE 22",
+        "Shell": "SHELL TELLUS S2 M 22",
+        "Castrol": "CASTROL HYSPIN AWS 22",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN B 22 FUCHS RENOLIN MR 22",
+        "Total": "TOTAL AZOLLA ZS 22",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 32",
+        "Mobil": "MOBIL DTE 24",
+        "Shell": "SHELL TELLUS S2 M 32",
+        "Castrol": "CASTROL HYSPIN AWS 32",
+        "Opet": "OPET Dura 32",
+        "Fuchs": "FUCHS RENOLIN B 32 FUCHS RENOLIN MR 32",
+        "Total": "TOTAL AZOLLA ZS 32",
+        "Lukoil": "LUKOIL GEYSER ST 32"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 46",
+        "Mobil": "MOBIL DTE 25",
+        "Shell": "SHELL TELLUS S2 M 46",
+        "Castrol": "CASTROL HYSPIN AWS 46",
+        "Opet": "OPET Dura 46",
+        "Fuchs": "FUCHS RENOLIN B 46 FUCHS RENOLIN MR 46",
+        "Total": "TOTAL AZOLLA ZS 46",
+        "Lukoil": "LUKOIL GEYSER ST 46"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 68",
+        "Mobil": "MOBIL DTE 26",
+        "Shell": "SHELL TELLUS S2 M 68",
+        "Castrol": "CASTROL HYSPIN AWS 68",
+        "Opet": "OPET Dura 68",
+        "Fuchs": "FUCHS RENOLIN B 68 FUCHS RENOLIN MR 68",
+        "Total": "TOTAL AZOLLA ZS 68",
+        "Lukoil": "LUKOIL GEYSER ST 68"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 100",
+        "Mobil": "MOBIL DTE 27",
+        "Shell": "SHELL TELLUS S2 M 100",
+        "Castrol": "CASTROL HYSPIN AWS 100",
+        "Opet": "OPET Dura 100",
+        "Fuchs": "FUCHS RENOLIN B 100 FUCHS RENOLIN MR 100",
+        "Total": "TOTAL AZOLLA ZS 100",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 150",
+        "Mobil": "MOBIL DTE 28",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN B 150 FUCHS RENOLIN MR 150",
+        "Total": "TOTAL AZOLLA ZS 150",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL HD 220",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN B 220 FUCHS RENOLIN MR 220",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI 15",
+        "Mobil": "MOBIL DTE 11M",
+        "Shell": "SHELL TELLUS S2 V 15",
+        "Castrol": "CASTROL HYSPIN AWH-M 15",
+        "Opet": "OPET Dura T 15",
+        "Fuchs": "FUCHS RENOLIN B HVI 15",
+        "Total": "TOTAL EQUIVIS ZS 15",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI 32",
+        "Mobil": "MOBIL DTE 13M",
+        "Shell": "SHELL TELLUS S2 V 32",
+        "Castrol": "CASTROL HYSPIN AWH-M 32",
+        "Opet": "OPET Dura T 32",
+        "Fuchs": "FUCHS RENOLIN B HVI 32",
+        "Total": "TOTAL EQUIVIS ZS 32",
+        "Lukoil": "LUKOIL GEYSER LT 32"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI 46",
+        "Mobil": "MOBIL DTE 15M",
+        "Shell": "SHELL TELLUS S2 V 46",
+        "Castrol": "CASTROL HYSPIN AWH-M 46",
+        "Opet": "OPET Dura T 46",
+        "Fuchs": "FUCHS RENOLIN B HVI 46",
+        "Total": "TOTAL EQUIVIS ZS 46",
+        "Lukoil": "LUKOIL GEYSER LT 46"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI 68",
+        "Mobil": "MOBIL DTE 16M",
+        "Shell": "SHELL TELLUS S2 V 68",
+        "Castrol": "CASTROL HYSPIN AWH-M 68",
+        "Opet": "OPET Dura T 68",
+        "Fuchs": "FUCHS RENOLIN B HVI 68",
+        "Total": "TOTAL EQUIVIS ZS 68",
+        "Lukoil": "LUKOIL GEYSER LT 68"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI 100",
+        "Mobil": "MOBIL DTE 18M",
+        "Shell": "SHELL TELLUS S2 V 100",
+        "Castrol": "CASTROL HYSPIN AWH-M 100",
+        "Opet": "OPET Dura T 100",
+        "Fuchs": "FUCHS RENOLIN B HVI 100",
+        "Total": "TOTAL EQUIVIS ZS 100",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI TX 32",
+        "Mobil": "MOBIL DTE 10 EXCEL 32",
+        "Shell": "SHELL TELLUS S3 V 32",
+        "Castrol": "CASTROL HYSPIN HVI 32",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL EQUIVIS AF 32",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI TX 46",
+        "Mobil": "MOBIL DTE 10 EXCEL 46",
+        "Shell": "SHELL TELLUS S3 V 46",
+        "Castrol": "CASTROL HYSPIN HVI 46",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL EQUIVIS AF 46",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI TX 68",
+        "Mobil": "MOBIL DTE 10 EXCEL 68",
+        "Shell": "SHELL TELLUS S3 V 68",
+        "Castrol": "CASTROL HYSPIN HVI 68",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL EQUIVIS AF 68",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL TX 32",
+        "Mobil": "MOBIL DTE EXCEL 32",
+        "Shell": "SHELL TELLUS S3 M 32",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN DTA 32 RENOLIN ZAF MC 32",
+        "Total": "TOTAL AZOLLA AF 32",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL TX 46",
+        "Mobil": "MOBIL DTE EXCEL 46",
+        "Shell": "SHELL TELLUS S3 M 46",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN DTA 46 RENOLIN ZAF MC 46",
+        "Total": "TOTAL AZOLLA AF 32",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO OIL TX 68",
+        "Mobil": "MOBIL DTE EXCEL 68",
+        "Shell": "SHELL TELLUS S3 M 68",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN DTA 68 RENOLIN ZAF MC 68",
+        "Total": "TOTAL AZOLLA AF 68",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI-E 32",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "RENOLIN MR MC 32",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HYDRO TECH HVI-E 46",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "",
+        "Opet": "",
+        "Fuchs": "RENOLIN MR MC 46",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "kapali-disli-sistemleri",
+    "title": "Kapalı Dişli Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "GRAVIS M 68",
+        "Mobil": "MOBILGEAR 600 XP 68",
+        "Shell": "SHELL OMALA S2 G 68",
+        "Castrol": "CASTROL OPTIGEAR BM 68",
+        "Opet": "OPET Optima 68",
+        "Fuchs": "FUCHS RENOLIN CLP 68",
+        "Total": "TOTAL CARTER EP 68",
+        "Lukoil": "LUKOIL STEELO 68"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 100",
+        "Mobil": "MOBILGEAR 600 XP 100",
+        "Shell": "SHELL OMALA S2 G 100",
+        "Castrol": "CASTROL OPTIGEAR BM 100",
+        "Opet": "OPET Optima 100",
+        "Fuchs": "FUCHS RENOLIN CLP 100",
+        "Total": "TOTAL CARTER EP 100",
+        "Lukoil": "LUKOIL STEELO 100"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 150",
+        "Mobil": "MOBILGEAR 600 XP 150",
+        "Shell": "SHELL OMALA S2 G 150",
+        "Castrol": "CASTROL OPTIGEAR BM 150",
+        "Opet": "OPET Optima 150",
+        "Fuchs": "FUCHS RENOLIN CLP 150",
+        "Total": "TOTAL CARTER EP 220",
+        "Lukoil": "LUKOIL STEELO 150"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 220",
+        "Mobil": "MOBILGEAR 600 XP 220",
+        "Shell": "SHELL OMALA S2 G 220",
+        "Castrol": "CASTROL OPTIGEAR BM 220",
+        "Opet": "OPET Optima 220",
+        "Fuchs": "FUCHS RENOLIN CLP 220",
+        "Total": "TOTAL CARTER EP 220",
+        "Lukoil": "LUKOIL STEELO 220"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 320",
+        "Mobil": "MOBILGEAR 600 XP 320",
+        "Shell": "SHELL OMALA S2 G 320",
+        "Castrol": "CASTROL OPTIGEAR BM 320",
+        "Opet": "OPET Optima 320",
+        "Fuchs": "FUCHS RENOLIN CLP 320",
+        "Total": "TOTAL CARTER EP 320",
+        "Lukoil": "LUKOIL STEELO 320"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 460",
+        "Mobil": "MOBILGEAR 600 XP 460",
+        "Shell": "SHELL OMALA S2 G 460",
+        "Castrol": "CASTROL OPTIGEAR BM 460",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP 460",
+        "Total": "TOTAL CARTER EP 460",
+        "Lukoil": "LUKOIL STEELO 460"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 680",
+        "Mobil": "MOBILGEAR 600 XP 680",
+        "Shell": "SHELL OMALA S2 G 680",
+        "Castrol": "CASTROL OPTIGEAR BM 680",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP 680",
+        "Total": "TOTAL CARTER EP 680",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 1000",
+        "Mobil": "-",
+        "Shell": "SHELL OMALA S2 G 1000",
+        "Castrol": "CASTROL OPTIGEAR BM 1000",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL CARTER EP 1000",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS M 1500",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS MP 150",
+        "Mobil": "MOBILGEAR XMP 150",
+        "Shell": "SHELL OMALA S2 GX 150",
+        "Castrol": "CASTROL ALPHA SP 150 / CASTROL OPTIGEAR EP 150",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP PLUS 150",
+        "Total": "TOTAL CARTER XEP 150",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS MP 220",
+        "Mobil": "MOBILGEAR XMP 220",
+        "Shell": "SHELL OMALA S2 GX 220",
+        "Castrol": "CASTROL ALPHA SP 220 / CASTROL OPTIGEAR EP 220",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP PLUS 220",
+        "Total": "TOTAL CARTER XEP 220",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS MP 320",
+        "Mobil": "MOBILGEAR XMP 320",
+        "Shell": "SHELL OMALA S2 GX 320",
+        "Castrol": "CASTROL ALPHA SP 320 / CASTROL OPTIGEAR EP 320",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP PLUS 320",
+        "Total": "TOTAL CARTER XEP 320",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS MP 460",
+        "Mobil": "MOBILGEAR XMP 460",
+        "Shell": "SHELL OMALA S2 GX 460",
+        "Castrol": "CASTROL ALPHA SP 460 / CASTROL OPTIGEAR EP 460",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN CLP PLUS 460",
+        "Total": "TOTAL CARTER XEP 460",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 100",
+        "Mobil": "MOBIL SHC 627",
+        "Shell": "-",
+        "Castrol": "CASTROL ALPHASYN HTX 100 / CASTROL OPTIGEAR SYNTHETIC PD 100 ES",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 100",
+        "Total": "-",
+        "Lukoil": "LUKOIL STEELO SYNTH 100 / LUKOIL STEELO PREMIUM 100"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 150",
+        "Mobil": "MOBIL SHC 629 / MOBIL SHC GEAR 150",
+        "Shell": "SHELL OMALA S4 GX/GXV 150",
+        "Castrol": "CASTROL ALPHASYN HTX 150 / CASTROL OPTIGEAR SYNTHETIC PD 150 ES",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 150",
+        "Total": "TOTAL CARTER SH 150",
+        "Lukoil": "LUKOIL STEELO SYNTH 150 / LUKOIL STEELO PREMIUM 150"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 220",
+        "Mobil": "MOBIL SHC 630 / MOBIL SHC GEAR 220",
+        "Shell": "SHELL OMALA S4 GX/GXV 220",
+        "Castrol": "CASTROL ALPHASYN HTX 220 / CASTROL OPTIGEAR SYNTHETIC PD 220 ES",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 220",
+        "Total": "TOTAL CARTER SH 220",
+        "Lukoil": "LUKOIL STEELO SYNTH 220 / LUKOIL STEELO PREMIUM 220"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 320",
+        "Mobil": "MOBIL SHC 632 / MOBIL SHC GEAR 320",
+        "Shell": "SHELL OMALA S4 GX/GXV 320",
+        "Castrol": "CASTROL ALPHASYN HTX 320 / CASTROL OPTIGEAR SYNTHETIC PD 320 ES",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 320",
+        "Total": "TOTAL CARTER SH 320",
+        "Lukoil": "LUKOIL STEELO SYNTH 320 / LUKOIL STEELO PREMIUM 320"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 460",
+        "Mobil": "MOBIL SHC 634 / MOBIL SHC GEAR 460",
+        "Shell": "SHELL OMALA S4 GX/GXV 460",
+        "Castrol": "CASTROL ALPHASYN HTX 460 / CASTROL OPTIGEAR SYNTHETIC PD 460 ES",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 460",
+        "Total": "TOTAL CARTER SH 460",
+        "Lukoil": "LUKOIL STEELO SYNTH 460 / LUKOIL STEELO PREMIUM 460"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS SP 680",
+        "Mobil": "MOBIL SHC 636 / MOBIL SHC GEAR 680",
+        "Shell": "-",
+        "Castrol": "CASTROL OPTIGEAR SYNTHETIC PD 680 ES",
+        "Opet": "",
+        "Fuchs": "FUCHS RENOLIN UNIISYN CLP 680",
+        "Total": "TOTAL CARTER SH 680",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "GRAVIS PG 220",
+        "Mobil": "MOBIL GLYGOYLE 220 / MOBIL GLYGOYLE 30",
+        "Shell": "SHELL OMALA S4 WE 220",
+        "Castrol": "CASTROL ALPHASYN PG 220 / CASTROL OPTIGEAR SYNTHETIC 800/220",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN PG 220",
+        "Total": "TOTAL CARTER SY 220 / TOTAL CARTER SG 220",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "kizak-sistemleri",
+    "title": "Kızak Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "KIZAK YAĞI D (68)",
+        "Mobil": "MOBIL VACTRA OIL NO.2",
+        "Shell": "SHELL TONNA S3 M 68",
+        "Castrol": "CASTROL SW D 68",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENEP CGLP 68",
+        "Total": "TOTAL DROSERA MS 68",
+        "Lukoil": "LUKOIL SLIDO 68"
+      },
+      {
+        "Petrol Ofisi": "KIZAK YAĞI G (220)",
+        "Mobil": "MOBIL VACTRA OIL NO.4",
+        "Shell": "SHELL TONNA S3 M 220",
+        "Castrol": "CASTROL SW 220",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENEP CGLP 220",
+        "Total": "TOTAL DROSERA MS 220",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "hadde-yatak-sistemleri",
+    "title": "Hadde Yatak Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "MORTECH OIL 100",
+        "Mobil": "MOBIL VACOULINE 525",
+        "Shell": "SHELL MORLINA S2 B/BA 100",
+        "Castrol": "CASTROL MAGNA XX 100",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN MORGEAR 100",
+        "Total": "TOTAL CORTIS MS 100",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MORTECH OIL 150",
+        "Mobil": "MOBIL VACOULINE 528",
+        "Shell": "SHELL MORLINA S2 B/BA 150",
+        "Castrol": "",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL CORTIS MS 150",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MORTECH OIL 220",
+        "Mobil": "MOBIL VACOULINE 533",
+        "Shell": "SHELL MORLINA S2 B/BA 220",
+        "Castrol": "CASTROL MAGNA XX 220",
+        "Opet": "",
+        "Fuchs": "FUCHS RENOLIN MORGEAR 100",
+        "Total": "TOTAL CORTIS MS 220",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MORTECH OIL 320",
+        "Mobil": "MOBIL VACOULINE 537",
+        "Shell": "SHELL MORLINA S2 B/BA 320",
+        "Castrol": "",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN MORGEAR 320",
+        "Total": "TOTAL CORTIS MS 320",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MORTECH OIL 460",
+        "Mobil": "MOBIL VACOULINE 546",
+        "Shell": "SHELL MORLINA S2 B/BA 460",
+        "Castrol": "CASTROL MAGNA XX 460",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN MORGEAR 460",
+        "Total": "TOTAL CORTIS MS 460",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "isil-i-slem-ve-isi-transfer-sistemleri",
+    "title": "Isıl İşlem ve Isı Transfer Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "ISIL İŞLEM YAĞI",
+        "Mobil": "MOBILTHERM R",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "HEAT TRANSFER OIL 32",
+        "Mobil": "MOBILTHERM 605",
+        "Shell": "SHELL HEAT TRANSFER OIL S2",
+        "Castrol": "CASTROL PERFECTO HT 5",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL SERIOLA 1510",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "metal-kesme-ve-i-sleme-sistemleri",
+    "title": "Metal Kesme ve İşleme Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "ALÜMİNYUM TEL ÇEKME YAĞI",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "PROCUT A",
+        "Mobil": "MOBILMET 424, 763",
+        "Shell": "-",
+        "Castrol": "VARIOCUT C 429 - VARIOCUT B 30",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "PROCUT LD",
+        "Mobil": "MOBILMET 426",
+        "Shell": "-",
+        "Castrol": "VARIOCUT C 462",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "PROCUT MD",
+        "Mobil": "MOBILMET 766",
+        "Shell": "-",
+        "Castrol": "VARIOCUT C 335",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "PROCUT HD",
+        "Mobil": "MOBILMET 766",
+        "Shell": "-",
+        "Castrol": "VARIOCUT C 335",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "SYSTEM CLEANER",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "CLEANCUT 100",
+        "Mobil": "MOBILCUT 321",
+        "Shell": "-",
+        "Castrol": "SYNTILO 81 E",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "CLEANCUT 200",
+        "Mobil": "MOBILCUT 222 MOBILCUT 232",
+        "Shell": "-",
+        "Castrol": "CASTROL HYSOL T 15",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "CLEANCUT 300",
+        "Mobil": "MOBILCUT 242",
+        "Shell": "-",
+        "Castrol": "CASTROL HYSOL AL/F",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "BOR YAĞI",
+        "Mobil": "MOBILCUT 122",
+        "Shell": "-",
+        "Castrol": "COOLEDGE BI",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL LACTUCA LT 3000",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "beton-kalip-yaglari",
+    "title": "Beton Kalıp Yağları",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "KALIP YAĞI YPM 1",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "CASTCON 55",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "KALIP YAĞI M6",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "CASTCON 51",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "KALIP YAĞI M14",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "KALIP YAĞI M20",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "RELEASE OIL CT-C",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "tekstil-makinalari",
+    "title": "Tekstil Makinaları",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "TEKSTIL YAĞI 15 K",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "SÜPER HARMAN YAĞI",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "trafo-i-zolasyon-yagi",
+    "title": "Trafo İzolasyon Yağı",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "TRAFO YAĞI",
+        "Mobil": "MOBILECT 44",
+        "Shell": "SHELL DIALA S2 ZX-A",
+        "Castrol": "CASTROL UNINHIBITED TRANSFORMER OIL",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN ELTEC TRANSFORMER OIL",
+        "Total": "",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "havali-el-aletleri",
+    "title": "Havalı El Aletleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "ROCK DRILL LUBRICANT 46",
+        "Mobil": "MOBIL ALMO 525",
+        "Shell": "-",
+        "Castrol": "CASTROL ROCK DRILL 46 / MAGNA RD 46",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL PNEUMA 46",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "ROCK DRILL LUBRICANT 100",
+        "Mobil": "MOBIL ALMO 527",
+        "Shell": "SHELL AIR TOOL S2 A 100",
+        "Castrol": "CASTROL ROCK DRILL 100 / MAGNA RD 100",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIN RD 100",
+        "Total": "TOTAL PNEUMA 100",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "gres-sistemleri",
+    "title": "Gres Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "Castrol",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "CARIUS EP 146",
+        "Mobil": "Mobilgrease XHP 461",
+        "Shell": "Shell Gadus S3 V460 1.5",
+        "Castrol": "Castrol Tribol 4020 460-2",
+        "Opet": "-",
+        "Fuchs": "RENOLIT HV-TAC 2",
+        "Total": "",
+        "Lukoil": "LUKOIL THERMOFLEX ЕР 1-460"
+      },
+      {
+        "Petrol Ofisi": "CARIUS EP 220",
+        "Mobil": "Mobilgrease XHP 222",
+        "Shell": "Shell Gadus S3 V220C",
+        "Castrol": "PYROPLEX BLUE 2",
+        "Opet": "Arga Complex 2",
+        "Fuchs": "RENOLIT DURAPLEX EP 2 RENOLIT LX EP 2",
+        "Total": "MULTIS COMPLEX HV 2 MULTIS COMPLEX EP 2",
+        "Lukoil": "LUKOIL THERMOFLEX EP 2- 180"
+      },
+      {
+        "Petrol Ofisi": "CARIUS EP 320",
+        "Mobil": "Mobilgrease XHP 222 Special MOBILGREASE XHP 322 Mine",
+        "Shell": "Shell Gadus S3 V460D 2",
+        "Castrol": "Spheerol™ EPLX-M 2 MOLUB-ALLOY 860/220-2 ES",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "MULTIS COMPLEX HVM MULTIS COMPLEX HV2 Moly",
+        "Lukoil": "LUKOIL THERMOFLEX EP 2-180 HD"
+      },
+      {
+        "Petrol Ofisi": "HI-THERMO 850",
+        "Mobil": "-",
+        "Shell": "Shell Gadus S2 U460L",
+        "Castrol": "Spheerol HTB 2",
+        "Opet": "-",
+        "Fuchs": "RENOLIT G-PF 1",
+        "Total": "CALORIS 23",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "KAP GRES 2",
+        "Mobil": "-",
+        "Shell": "SHELL RHODINA RL 2",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIT CA-FH 5",
+        "Total": "-",
+        "Lukoil": "LUKOIL UNIVERSAL GR 2"
+      },
+      {
+        "Petrol Ofisi": "KAP GRES 3",
+        "Mobil": "-",
+        "Shell": "SHELL RHODINA RL 3",
+        "Castrol": "-",
+        "Opet": "Arga Kauçuklu Gres",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL UNIVERSAL GR 3"
+      },
+      {
+        "Petrol Ofisi": "KAUÇUKLU GRES 2",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "KAUÇUKLU GRES 3",
+        "Mobil": "-",
+        "Shell": "Shell Kauçuklu Gres",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "MEGA GRES WR2",
+        "Mobil": "Mobil Arapen RB 320",
+        "Shell": "SHELL GADUS S2 V220AC 2",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "FUCHS RENOLIT FLM 502 RENOLIT FAP 502 RENOLIT FLM 1002",
+        "Total": "MULTIS 2 MULTIS EP 2",
+        "Lukoil": "LUKOIL POLYFLEX ЕР 2-220 LC"
+      },
+      {
+        "Petrol Ofisi": "MOLİBDENLİ GRES 2",
+        "Mobil": "Mobilux EP 2 Moly Mobilgrease Special Mobilgrease XHP 222 special",
+        "Shell": "SHELL GADUS S2 V220 D 2",
+        "Castrol": "SPHEEROL LMM",
+        "Opet": "Arga Süper EPX 2",
+        "Fuchs": "RENOLIT FLM 2 Renolit MO 2 EP MP",
+        "Total": "MULTIS MS 2",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES 2",
+        "Mobil": "Mobilux 2",
+        "Shell": "SHELL GADUS S2 V100 2",
+        "Castrol": "Spheerol AP 2",
+        "Opet": "Arga B 2",
+        "Fuchs": "RENOLIT GP 2",
+        "Total": "",
+        "Lukoil": "LUKOIL POLYFLEX OPTIMUM 2-100"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES 3",
+        "Mobil": "Mobilux 3",
+        "Shell": "SHELL GADUS S2 V100 3",
+        "Castrol": "Spheerol AP 3",
+        "Opet": "Arga B 3",
+        "Fuchs": "RENOLIT GP 3",
+        "Total": "",
+        "Lukoil": "LUKOIL POLYFLEX OPTIMUM 3-100"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES EP 00",
+        "Mobil": "Mobilux EP 004",
+        "Shell": "Shell Gadus S2 V220 00",
+        "Castrol": "Spheerol™ EPL 00",
+        "Opet": "Arga Süper EP 00",
+        "Fuchs": "RENOLIT EP 00",
+        "Total": "MULTIS EP 00",
+        "Lukoil": "LUKOIL POLYFLEX EP 00-160"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES EP 0",
+        "Mobil": "Mobilux EP 0",
+        "Shell": "Shell Gadus S2 V220 1",
+        "Castrol": "SPHEEROL EPL 0",
+        "Opet": "Arga Süper EP 0",
+        "Fuchs": "RENOLIT EP 0",
+        "Total": "MULTIS EP 0",
+        "Lukoil": "LUKOIL POLYFLEX EP 0-160"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES EP 1",
+        "Mobil": "Mobilux EP 1",
+        "Shell": "Shell Gadus S2 V220 2",
+        "Castrol": "SPHEEROL EPL 1",
+        "Opet": "Arga Süper EP 1",
+        "Fuchs": "RENOLIT EP 1",
+        "Total": "MULTIS EP 1",
+        "Lukoil": "LUKOIL POLYFLEX EP 1-160"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES EP 2",
+        "Mobil": "Mobilux EP 2",
+        "Shell": "Shell Gadus S2 V220 3",
+        "Castrol": "SPHEEROL EPL 2",
+        "Opet": "Arga Süper EP 2",
+        "Fuchs": "RENO­LIT LZR 2 H RENOLIT EP 2",
+        "Total": "MULTIS EP 2",
+        "Lukoil": "LUKOIL POLYFLEX EP 2-160"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES EP 3",
+        "Mobil": "Mobilux EP 3",
+        "Shell": "GADUS S2 V100C 3",
+        "Castrol": "SPHEEROL EPL 3",
+        "Opet": "Arga Süper EP 3",
+        "Fuchs": "RENOLIT EP 3",
+        "Total": "MULTIS EP 3",
+        "Lukoil": "LUKOIL POLYFLEX EP 3-160 Litol 24"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES KP 3",
+        "Mobil": "-",
+        "Shell": "",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "LUKOIL POLYFLEX OPTIMUM 3-100"
+      },
+      {
+        "Petrol Ofisi": "SÜPER GRES MP 2",
+        "Mobil": "-",
+        "Shell": "SHELL GADUS S1 V160 2",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "RENOLIT GP 2",
+        "Total": "-",
+        "Lukoil": "LUKOIL® POLYFLEX ЕР 2-160 HD"
+      },
+      {
+        "Petrol Ofisi": "ULTRA GRES CS 146",
+        "Mobil": "Mobil Centaur XHP 461",
+        "Shell": "-",
+        "Castrol": "MOLUB-ALLOY 6040 /460-1 1/2",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL CERAN XM 460",
+        "Lukoil": "LUKOIL AQUAFLEX EP 1"
+      },
+      {
+        "Petrol Ofisi": "ULTRA TECH CSI-146",
+        "Mobil": "-",
+        "Shell": "-",
+        "Castrol": "MOLUB-ALLOY 6040 /460-1 1/2",
+        "Opet": "-",
+        "Fuchs": "RENOLIT CX-HT 2",
+        "Total": "CERAN XM 220",
+        "Lukoil": "LUKOIL AQUAFLEX EP 2"
+      },
+      {
+        "Petrol Ofisi": "ULTRA GRES CS 2",
+        "Mobil": "Mobil Centaur XHP 462",
+        "Shell": "-",
+        "Castrol": "-",
+        "Opet": "-",
+        "Fuchs": "RENOLIT CXI 2",
+        "Total": "TOTAL CERAN XM 460",
+        "Lukoil": "LUKOIL AQUAFLEX EP 2"
+      }
+    ]
+  },
+  {
+    "id": "gemi-sistemleri",
+    "title": "Gemi Sistemleri",
+    "brand": "petrol-ofisi",
+    "columns": [
+      "Petrol Ofisi",
+      "Mobil",
+      "Shell",
+      "BP",
+      "Opet",
+      "Fuchs",
+      "Total",
+      "Lukoil"
+    ],
+    "rows": [
+      {
+        "Petrol Ofisi": "Deniz Dizel 1000/30",
+        "Mobil": "Mobilgard 312",
+        "Shell": "SHELL Gadinia 30",
+        "BP": "BP ENERGOL DS3-153",
+        "Opet": "OPET Marine D30/12",
+        "Fuchs": "FUCHS MarWay 1030",
+        "Total": "TOTAL DISOLA M 3012/DISOLA M 3015",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Deniz Dizel 1000/40",
+        "Mobil": "Mobilgard 412",
+        "Shell": "SHELL Gadinia 40",
+        "BP": "BP ENERGOL DS3-154",
+        "Opet": "OPET Marine D40/12",
+        "Fuchs": "FUCHS MarWay 1040",
+        "Total": "TOTAL DISOLA M 4012/DISOLA M 4015",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Deniz Dizel 2000/30",
+        "Mobil": "-",
+        "Shell": "SHELL Argina S 30",
+        "BP": "BP ENERGOL IC-HFX 203",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL AURELIA TI 3020",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Deniz Dizel 2000/40",
+        "Mobil": "-",
+        "Shell": "SHELL Argina S 40",
+        "BP": "BP ENERGOL IC-HFX 204",
+        "Opet": "OPET Marine D40/20",
+        "Fuchs": "-",
+        "Total": "TOTAL AURELIA TI 4020",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Deniz Dizel 3000/30",
+        "Mobil": "Mobilgard M 330",
+        "Shell": "SHELL Argina T 30",
+        "BP": "BP ENERGOL IC-HFX 303",
+        "Opet": "OPET Marine DT 30/30",
+        "Fuchs": "-",
+        "Total": "TOTAL AURELIA TI 3030",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Deniz Dizel 3000/40",
+        "Mobil": "Mobilgard M 430",
+        "Shell": "SHELL Argina T 40",
+        "BP": "BP ENERGOL IC-HFX 304",
+        "Opet": "OPET Marine DT 40/30",
+        "Fuchs": "-",
+        "Total": "TOTAL AURELIA TI 4030",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Marine System Oil SAE 30",
+        "Mobil": "Mobilgard 300",
+        "Shell": "SHELL Melina S 30",
+        "BP": "BP ENERGOL OE - HT 30",
+        "Opet": "OPET Marine S 30/6",
+        "Fuchs": "-",
+        "Total": "TOTAL ATLANTA MARINE D 3005",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Marine System Oil SAE 40",
+        "Mobil": "-",
+        "Shell": "-",
+        "BP": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Super DCL 303",
+        "Mobil": "-",
+        "Shell": "-",
+        "BP": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Super DCL 304",
+        "Mobil": "-",
+        "Shell": "-",
+        "BP": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Super DCL Medium",
+        "Mobil": "-",
+        "Shell": "-",
+        "BP": "-",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "-",
+        "Lukoil": "-"
+      },
+      {
+        "Petrol Ofisi": "Super DCL Heavy",
+        "Mobil": "Mobilgard M 440",
+        "Shell": "SHELL Argina X 40",
+        "BP": "BP ENERGOL IC-HFX 404",
+        "Opet": "-",
+        "Fuchs": "-",
+        "Total": "TOTAL AURELIA TI 4040",
+        "Lukoil": "-"
+      }
+    ]
+  },
+  {
+    "id": "texol-chemical-yuksek-performans-urunleri",
+    "title": "Texol Chemical yüksek performans",
+    "brand": "texol",
+    "columns": [
+      "KLÜBER",
+      "TEXOL CHEMİCAL",
+      "OPTIMOL",
+      "TRIBOL",
+      "LUBCON",
+      "FUCHS",
+      "ROCOL",
+      "NEO LUBRICANTS"
+    ],
+    "rows": [
+      {
+        "KLÜBER": "Klüber Airpress",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-W Serisi",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol ATO 100 LS",
+        "LUBCON": "Lubcon Airtop",
+        "FUCHS": "Fuchs Renolin D",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Alsol 1000",
+        "TEXOL CHEMİCAL": "Gearsyn BM 1000",
+        "OPTIMOL": "Optimol Optigear BM 1000",
+        "TRIBOL": "Tribol 1100/1500",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Altemp Q NB 50",
+        "TEXOL CHEMİCAL": "Paste White",
+        "OPTIMOL": "Optimol Paste White T",
+        "TRIBOL": "Tribol Molub-Alloy TopFit 3284",
+        "LUBCON": "Lubcon Turmogrease NBI 2 White",
+        "FUCHS": "Fuchs Gleitmo 805",
+        "ROCOL": "Rocol White Lubricant Paste",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Amblygon TA 15/2",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "-",
+        "TRIBOL": "-",
+        "LUBCON": "-",
+        "FUCHS": "-",
+        "ROCOL": "-",
+        "NEO LUBRICANTS": "Neogrease HT TP 2"
+      },
+      {
+        "KLÜBER": "Klüber Asonic GHY 72",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "Optimol Firetemp XT 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Asonic HQ 72-102",
+        "TEXOL CHEMİCAL": "Grease PU 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Barrierta L 55/2",
+        "TEXOL CHEMİCAL": "Grease PTFE",
+        "OPTIMOL": "Optimol Inertox Heavy",
+        "TRIBOL": "Tribol Molub-Alloy 2115-2",
+        "LUBCON": "Lubcon Turmotemp LP 5002",
+        "FUCHS": "Fuchs Gleitmo 591",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT T 55"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex 2",
+        "TEXOL CHEMİCAL": "Grease EP 2",
+        "OPTIMOL": "Optimol Olit 2",
+        "TRIBOL": "Tribol 3030/100-2",
+        "LUBCON": "Lubcon Turmoplex 2",
+        "FUCHS": "Fuchs Renolit H 442",
+        "ROCOL": "Rocol BG-151",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex 2 EP",
+        "TEXOL CHEMİCAL": "Grease EP 2",
+        "OPTIMOL": "Optimol Olit 2 EP",
+        "TRIBOL": "Tribol Molub-Alloy 860/220-2",
+        "LUBCON": "Lubcon Turmoplex 2 EP",
+        "FUCHS": "Fuchs Renolit H 442",
+        "ROCOL": "Rocol BG-151",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex CX 4/375 AU",
+        "TEXOL CHEMİCAL": "Grease EP 0",
+        "OPTIMOL": "Optimol Longtime PD 0",
+        "TRIBOL": "Tribol Molub-Alloy MPG 0",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Renolit H 443 - HD 88",
+        "ROCOL": "Rocol MTS 2000",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex GLP 402",
+        "TEXOL CHEMİCAL": "Grease EP 1000-2",
+        "OPTIMOL": "Optimol Olista Longtime 2",
+        "TRIBOL": "Tribol Molub-Alloy 860/220-2",
+        "LUBCON": "Lubcon Turmogrease N 2 MF",
+        "FUCHS": "Fuchs Renolit H 443 - HD 88",
+        "ROCOL": "Rocol MTS 2000",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex GLP 500",
+        "TEXOL CHEMİCAL": "Grease EP 1000-00",
+        "OPTIMOL": "Optimol Olit 00",
+        "TRIBOL": "Tribol Molub-Alloy MPG 00",
+        "LUBCON": "Lubcon Turmoplex EL 000 EP",
+        "FUCHS": "Fuchs Renolit SO-D 6024",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease LH 00"
+      },
+      {
+        "KLÜBER": "Klüber Centoplex H 0",
+        "TEXOL CHEMİCAL": "Grease EP 0",
+        "OPTIMOL": "Optimol Longtime PD 0",
+        "TRIBOL": "Tribol Molub-Alloy MPG 0",
+        "LUBCON": "Lubcon Turmoplex 0 EP",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Contrakor A 40 F",
+        "TEXOL CHEMİCAL": "Multi Signum Spray",
+        "OPTIMOL": "Optimol Penetrat WDP",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Korroquick",
+        "FUCHS": "Fuchs Gleitmo 350",
+        "ROCOL": "Rocol Penetrating Fluid",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Contrakor Fluid H1 Spray",
+        "TEXOL CHEMİCAL": "Multi Signum Spray",
+        "OPTIMOL": "Optimol Penetrat WDP Spray",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid ED 13 Spray",
+        "FUCHS": "Fuchs Gleitmo 871 Spray",
+        "ROCOL": "Rocol Penetrating Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Costrac GL 1501 MG",
+        "TEXOL CHEMİCAL": "Grease EP 1000-2",
+        "OPTIMOL": "Optimol Optipit",
+        "TRIBOL": "Tribol 3020/1000-2",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Crucolan",
+        "TEXOL CHEMİCAL": "Gearsyn Serisi",
+        "OPTIMOL": "Optimol Optigear ...",
+        "TRIBOL": "Tribol 1100",
+        "LUBCON": "Lubcon Turmogearoil PE",
+        "FUCHS": "Fuchs Renolin CLP",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Grafloscon C SG 500 Plus",
+        "TEXOL CHEMİCAL": "Grease HC 0500",
+        "OPTIMOL": "Optimol Optitemp OG 0",
+        "TRIBOL": "Tribol 5000",
+        "LUBCON": "Lubcon Rapid GT",
+        "FUCHS": "Fuchs Ceplattyn KG 10 HMF",
+        "ROCOL": "Rocol Tufgear 90",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Grafloscon C SG O ULTRA",
+        "TEXOL CHEMİCAL": "Grease HC 0500",
+        "OPTIMOL": "Optimol Optitemp OG 0",
+        "TRIBOL": "Tribol Molub-Alloy 9790/2500-0",
+        "LUBCON": "Lubcon Turmogeargrease B 0",
+        "FUCHS": "Fuchs Ceplattyn KG 10 HMF",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Grafloscon CA 901 Spray",
+        "TEXOL CHEMİCAL": "WW 3000 Spray",
+        "OPTIMOL": "Optimol EPL Spray",
+        "TRIBOL": "Tribol 5000 Spray",
+        "LUBCON": "Lubcon Rapid GT Spray",
+        "FUCHS": "Fuchs Gleitmo 545 Spray",
+        "ROCOL": "Rocol Open Gear Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Grafloscon CA Plus Spray",
+        "TEXOL CHEMİCAL": "WW 3000 Spray",
+        "OPTIMOL": "Optimol EPL Spray",
+        "TRIBOL": "Tribol 5000 Spray",
+        "LUBCON": "Lubcon Rapid GT Spray",
+        "FUCHS": "Fuchs Gleitmo 545 Spray",
+        "ROCOL": "Rocol Open Gear Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Grafloscon CA Ultra Spray",
+        "TEXOL CHEMİCAL": "WW 3000 Spray",
+        "OPTIMOL": "Optimol EPL Spray",
+        "TRIBOL": "Tribol 5000 Spray",
+        "LUBCON": "Lubcon Rapid GT Spray",
+        "FUCHS": "Fuchs Gleitmo 545 Spray",
+        "ROCOL": "Rocol Open Gear Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp 2000",
+        "TEXOL CHEMİCAL": "Ketten Fluid 1000",
+        "OPTIMOL": "Optimol Viscogen KL 300",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid 300 OM",
+        "FUCHS": "Fuchs Gleitmo 415 Plus",
+        "ROCOL": "Rocol CL-299",
+        "NEO LUBRICANTS": "Neosynth Chain HT FC S"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp 2000 Spray",
+        "TEXOL CHEMİCAL": "Ketten Fluid Spray",
+        "OPTIMOL": "Optimol Viscogen KL 300 Spray",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid 300 OM Spray",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp OY 95",
+        "TEXOL CHEMİCAL": "Ketten Fluid 100",
+        "OPTIMOL": "Optimol Viscogen KL 9",
+        "TRIBOL": "Tribol 1430",
+        "LUBCON": "Lubcon Turmofluid 90 MF",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp Plus",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Optimol Viscogen KL 23",
+        "TRIBOL": "Tribol 1430",
+        "LUBCON": "Lubcon Turmofluid 40 B",
+        "FUCHS": "Fuchs Gleitmo 415",
+        "ROCOL": "Rocol CL-200",
+        "NEO LUBRICANTS": "Neosynth Chain HT PSE 260"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp Super",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Optimol Viscogen KLK 25",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid 40 B",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Hotemp Super C 2-50",
+        "TEXOL CHEMİCAL": "Ketten Fluid 50",
+        "OPTIMOL": "Optimol Viscogen KL 3",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid 15 B",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex LDS 18 Special A",
+        "TEXOL CHEMİCAL": "Grease HS 2",
+        "OPTIMOL": "Optimol Longtime PD 2",
+        "TRIBOL": "Tribol RD 749",
+        "LUBCON": "Lubcon Turmoplex 2 TML Special",
+        "FUCHS": "Fuchs Renolit S 2",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT SW 2"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex NBU 15",
+        "TEXOL CHEMİCAL": "Grease HS 1",
+        "OPTIMOL": "Optimol Optitemp LG 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT SG 2"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex NCA 15",
+        "TEXOL CHEMİCAL": "Grease HS 1",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT ST 2"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex PDL 300 A",
+        "TEXOL CHEMİCAL": "Grease HS 1",
+        "OPTIMOL": "Optimol Optitemp TT 1",
+        "TRIBOL": "Tribol RD 749",
+        "LUBCON": "Lubcon Turmoplex 2 TML Special",
+        "FUCHS": "Fuchs Renolit S 2",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex PDP 48",
+        "TEXOL CHEMİCAL": "Ketten Fluid 50",
+        "OPTIMOL": "Optimol Viscogen KL 3",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex PDP 65",
+        "TEXOL CHEMİCAL": "Ketten Fluid 50",
+        "OPTIMOL": "Optimol Viscogen KL 3",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neosynth TEX PDP 65"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex TEL 3000 Altemp",
+        "TEXOL CHEMİCAL": "Grease HS 1",
+        "OPTIMOL": "Optimol Tribol RD 004",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex Topas L 32",
+        "TEXOL CHEMİCAL": "Grease HSX-AU 2",
+        "OPTIMOL": "-",
+        "TRIBOL": "-",
+        "LUBCON": "-",
+        "FUCHS": "-",
+        "ROCOL": "-",
+        "NEO LUBRICANTS": "Neogrease HT SW 2"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex Topas NB 52",
+        "TEXOL CHEMİCAL": "Grease HS 2",
+        "OPTIMOL": "Optimol Optitemp LG 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT SW 2"
+      },
+      {
+        "KLÜBER": "Klüber Isoflex Topas NCA 52",
+        "TEXOL CHEMİCAL": "Grease HS 2",
+        "OPTIMOL": "Optimol Optitemp TT 1 EP",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease H.S. L252",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberalfa HX 83-301",
+        "TEXOL CHEMİCAL": "Grease PTFE",
+        "OPTIMOL": "Optimol Inertox Heavy",
+        "TRIBOL": "Tribol Molub-Alloy 2115-2",
+        "LUBCON": "Lubcon Turmotemp LP 5002",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil 4 UH 1 - 100...680",
+        "TEXOL CHEMİCAL": "Gearsyn FG-S 100…680",
+        "OPTIMOL": "Optimol Optileb GT 100...680",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmosynth Oil 86 ... 680",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil 4 UH 1 - 15",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-15 SW",
+        "OPTIMOL": "Optimol Optileb PR",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil 4 UH 1 - 1500",
+        "TEXOL CHEMİCAL": "Gearsyn FG-S 1500",
+        "OPTIMOL": "Optimol Viscoleb 1500",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmosynth Oil 1500",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil 4 UH 1 - 32...68",
+        "TEXOL CHEMİCAL": "Hydosyn FG-S Serisi",
+        "OPTIMOL": "Optimol Optileb HY 32...68",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmosynth Oil ...",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil GEM 1",
+        "TEXOL CHEMİCAL": "Gearsyn BM Serisi",
+        "OPTIMOL": "Optimol Optigear BM",
+        "TRIBOL": "Tribol 1100",
+        "LUBCON": "Lubcon Turmogearoil OM ...",
+        "FUCHS": "Fuchs Renolin CLP Plus ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil GEM 1 S",
+        "TEXOL CHEMİCAL": "Gearsyn Serisi",
+        "OPTIMOL": "Optimol Optigear",
+        "TRIBOL": "Tribol 1100",
+        "LUBCON": "Lubcon Turmogearoil OM ...",
+        "FUCHS": "Fuchs Renolin CLP Plus ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil Tex 1-22 / 1-32",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-22 / D-32 WE",
+        "OPTIMOL": "Optimol Optitex W 22 / W 32",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmotex Oil 20 / 30",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberoil YF 100",
+        "TEXOL CHEMİCAL": "Ketten Fluid 100",
+        "OPTIMOL": "Optimol Viscogen CL 22",
+        "TRIBOL": "Tribol 1330",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberpaste 46 MR 401",
+        "TEXOL CHEMİCAL": "Paste White",
+        "OPTIMOL": "Optimol Paste White T",
+        "TRIBOL": "Tribol Molub-Alloy TopFit 3284",
+        "LUBCON": "Lubcon Turmogrease NBI 2 White",
+        "FUCHS": "Fuchs Gleitmo 805",
+        "ROCOL": "Rocol White Lubricant Paste",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberplex BE 31-222",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp HT 2",
+        "TRIBOL": "Tribol 4020/220-2",
+        "LUBCON": "Lubcon Turmogrease CAK 2502",
+        "FUCHS": "Fuchs Renolin CX-EP 2",
+        "ROCOL": "Rocol BG-211",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klüberplex BE 31-502",
+        "TEXOL CHEMİCAL": "Grease Moly EP 2",
+        "OPTIMOL": "Optimol Viscogen 4",
+        "TRIBOL": "Tribol 4020/460-2",
+        "LUBCON": "Lubcon Turmogrease CAK 4003",
+        "FUCHS": "Fuchs Renolin CX-EP 2",
+        "ROCOL": "Rocol BG-211",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynt LI 44-22",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "-",
+        "TRIBOL": "-",
+        "LUBCON": "-",
+        "FUCHS": "-",
+        "ROCOL": "-",
+        "NEO LUBRICANTS": "Neogrease HT SW 2"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth CTH 2-260",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Optimol Viscogen KLK 25",
+        "TRIBOL": "Tribol 1430",
+        "LUBCON": "Lubcon Turmofluid 40 BK",
+        "FUCHS": "Fuchs Gleitmo 415",
+        "ROCOL": "Rocol CL-200",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth GEM 4 - ...",
+        "TEXOL CHEMİCAL": "Gearsyn PAO Serisi",
+        "OPTIMOL": "Optimol Optigear Synthetic A ...",
+        "TRIBOL": "Tribol 1710/…",
+        "LUBCON": "Lubcon Turmofluid GV ...",
+        "FUCHS": "Fuchs Renolit Unisyn CLP ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth GH 6 - ...",
+        "TEXOL CHEMİCAL": "Gearsyn PG Serisi",
+        "OPTIMOL": "Optimol Optiflex A ...",
+        "TRIBOL": "Tribol 800/...",
+        "LUBCON": "Lubcon Turmopoloil EP ...",
+        "FUCHS": "Fuchs Renolin PG ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth HM 2-220",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Optimol Viscogen G",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neosynth Chain HT FC S"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth UH1 14-151",
+        "TEXOL CHEMİCAL": "Grease FG 2",
+        "OPTIMOL": "Optimol Obeen UF 2",
+        "TRIBOL": "Tribol Molub-Alloy FP 823-2 FM",
+        "LUBCON": "Lubcon Turmosynthgrease W2501",
+        "FUCHS": "Fuchs Gleitmo 580",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Klübersynth UH1 14-31",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "Optimol Obeen UF 2",
+        "TRIBOL": "Tribol Molub-Alloy FP 823-2 FM",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Gleitmo 580",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Lamora ...",
+        "TEXOL CHEMİCAL": "Gearsyn BM Serisi",
+        "OPTIMOL": "Optimol Optigear BM ...",
+        "TRIBOL": "Tribol 1100/...",
+        "LUBCON": "Lubcon Turmogear Oil ...",
+        "FUCHS": "Fuchs Renolin CLP Plus ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Lamora HLP",
+        "TEXOL CHEMİCAL": "Hydosyn HD Serisi",
+        "OPTIMOL": "Optimol Hydo MV",
+        "TRIBOL": "Tribol 770/...",
+        "LUBCON": "Lubcon Turmofluid HLP ...",
+        "FUCHS": "Fuchs Renolin MR ...",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Lamora Super Poladd 220",
+        "TEXOL CHEMİCAL": "Gearsyn BM 220",
+        "OPTIMOL": "Optimol Optigear BM 220",
+        "TRIBOL": "Tribol 1060/220",
+        "LUBCON": "Lubcon Turmogearoil PE 220",
+        "FUCHS": "Fuchs Renolin CLP Plus 220",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Microlube GBU Y 131",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp MT",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease Li 802 EP",
+        "FUCHS": "Fuchs Gleitmo 585 M",
+        "ROCOL": "Rocol Sapphire",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Microlube GL 261",
+        "TEXOL CHEMİCAL": "Grease EP 1",
+        "OPTIMOL": "Optimol Longtime PD 1",
+        "TRIBOL": "Tribol 4020/220-1",
+        "LUBCON": "Lubcon Turmogrease Li 802 EP",
+        "FUCHS": "Fuchs Gleitmo 585 M",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Microlube GL 262",
+        "TEXOL CHEMİCAL": "Grease EP 2",
+        "OPTIMOL": "Optimol Longtime PD 2",
+        "TRIBOL": "Tribol 4020-220-2",
+        "LUBCON": "Lubcon Turmogrease Li 802 EP",
+        "FUCHS": "Fuchs Gleitmo 585 M",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Molybkombin M-5 Spray",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "Optimol Opticoating TF Spray",
+        "TRIBOL": "Tribol Molub-Alloy 369 Spray",
+        "LUBCON": "Lubcon Rapid GO",
+        "FUCHS": "Fuchs Gleitmo 900 Spray",
+        "ROCOL": "Rocol A.S. Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Molybkombin UMF T4 Spray",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "Optimol Opticoating TF Spray",
+        "TRIBOL": "Tribol Molub-Alloy 369 Spray",
+        "LUBCON": "Lubcon Turmolyb MDC Spray",
+        "FUCHS": "Fuchs Gleitmo 900 Spray",
+        "ROCOL": "Rocol A.S. Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Natosbin B 1600 EP",
+        "TEXOL CHEMİCAL": "Grease EP 00",
+        "OPTIMOL": "Optimol Olit 00",
+        "TRIBOL": "Tribol 3020/1000-00",
+        "LUBCON": "Lubcon Thermoplex ALN 1001/00",
+        "FUCHS": "Fuchs Renolit SO-D 6024",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Nontrop KR 29 BBM",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp MT",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Nontrop PLB",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Nontrop PLB DR",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Nontrop PLB EL",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Nontrop RB 3 DIN",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp GH",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease NAK 500 MF",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol High Temperature Gas",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq 91",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-15 SW",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq 91 Spray",
+        "TEXOL CHEMİCAL": "Food Grade Spray",
+        "OPTIMOL": "Optimol Obeen F +D Fluid Spray",
+        "TRIBOL": "Tribol 1840/32 Spray",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq GA 351",
+        "TEXOL CHEMİCAL": "Grease FG 1",
+        "OPTIMOL": "Optimol Obeen UF 1",
+        "TRIBOL": "Tribol Molub-Alloy FP 823-2 FM",
+        "LUBCON": "Lubcon Turmosynthgrease AL",
+        "FUCHS": "Fuchs Gleitmo 580",
+        "ROCOL": "Rocol White Food Grease",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq GTE 703",
+        "TEXOL CHEMİCAL": "Grease SI 2",
+        "OPTIMOL": "Optimol Optisil LEB 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmsilon LMI 5000",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq P ...",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-SW Serisi",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Tribol 1810/...",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq P 12",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-22 SW",
+        "OPTIMOL": "Optimol Optileb DAB 8",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paraliq P 40 Spray",
+        "TEXOL CHEMİCAL": "Food Grade Spray",
+        "OPTIMOL": "Optimol F+D Fluid Spray",
+        "TRIBOL": "Tribol TR 1840/32 Spray",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Paste MAF",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Optimol Paste PU",
+        "TRIBOL": "Tribol Molub-Alloy TopFit 3844",
+        "LUBCON": "Lubcon Turmopast TAS serisi",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol MT-LM",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Petamo GHY 133 N",
+        "TEXOL CHEMİCAL": "Grease EP 1",
+        "OPTIMOL": "Optimol Optitemp PS 1",
+        "TRIBOL": "Tribol Tribol 9540",
+        "LUBCON": "Lubcon Turmogrease N 2 MF",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Sapphire",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Petamo GHY 443",
+        "TEXOL CHEMİCAL": "Grease HT",
+        "OPTIMOL": "Optimol Thermogrease 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease N 4602",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Sapphire Hi-Temp 2",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Petamo GY 193",
+        "TEXOL CHEMİCAL": "Grease PU 2",
+        "OPTIMOL": "Optimol Firetemp XT 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease N 2",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Sapphire Hi-Temp 2",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Polylub GA 352 P",
+        "TEXOL CHEMİCAL": "Grease WG 2",
+        "OPTIMOL": "Optimol Longtime Blanc",
+        "TRIBOL": "Tribol 4020/220-2",
+        "LUBCON": "Lubcon Turmosynthgrease W2502",
+        "FUCHS": "Fuchs Glietmo 585 M",
+        "ROCOL": "Rocol BG-622",
+        "NEO LUBRICANTS": "Neogrease FG 2"
+      },
+      {
+        "KLÜBER": "Klüber Polylub GLY 801",
+        "TEXOL CHEMİCAL": "Grease EP 1000-1",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Molub-Alloy 777-2",
+        "LUBCON": "Lubcon Turmplex L 220",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Polylub HVT 50 A",
+        "TEXOL CHEMİCAL": "Ketten Fluid 1000",
+        "OPTIMOL": "Optimol Viscogen KL 300",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Polylub WH 2",
+        "TEXOL CHEMİCAL": "Grease WG 2",
+        "OPTIMOL": "Optimol Longtime Blanc",
+        "TRIBOL": "Tribol 4020/220-2",
+        "LUBCON": "Lubcon Turmosynthgrease W2502",
+        "FUCHS": "Fuchs Glietmo 585 M",
+        "ROCOL": "Rocol BG-622",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Premium Fluid Special",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Optimol Viscogen KL 23",
+        "TRIBOL": "Tribol 1430",
+        "LUBCON": "Lubcon Turmofluid 40 B",
+        "FUCHS": "Fuchs Gleitmo 415",
+        "ROCOL": "Rocol CL-200",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Quietsch-Ex Spray",
+        "TEXOL CHEMİCAL": "",
+        "OPTIMOL": "Optimol Penetrat WDP Spray",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmofluid ED 13 Spray",
+        "FUCHS": "Fuchs Gleitmo 871 Spray",
+        "ROCOL": "Rocol Penetrating Spray",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags B 15 A",
+        "TEXOL CHEMİCAL": "Grease EP 1000-2",
+        "OPTIMOL": "Optimol Olista Longtime 2",
+        "TRIBOL": "Tribol Molub-Alloy BRB 572",
+        "LUBCON": "Lubcon Turmoplex 2 EP",
+        "FUCHS": "Fuchs Renolit H 443 - HD 88",
+        "ROCOL": "Rocol BRB-HT",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags B 15 A 300",
+        "TEXOL CHEMİCAL": "Grease EP 1000-1",
+        "OPTIMOL": "Optimol Olista Longtime 1",
+        "TRIBOL": "Tribol Molub-Alloy BRB 572",
+        "LUBCON": "Lubcon Turmogrease CAK 2502",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol BRB-HT",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags N 12",
+        "TEXOL CHEMİCAL": "Grease EP 1",
+        "OPTIMOL": "Optimol Optitemp PS 1",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease CAK 2502",
+        "FUCHS": "Fuchs Renolit H 443 - HD 88",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags N 12 MF",
+        "TEXOL CHEMİCAL": "Grease Moly EP 2",
+        "OPTIMOL": "Optimol Optitemp HT 2 EP",
+        "TRIBOL": "Tribol 4747/220-2",
+        "LUBCON": "Lubcon Turmogrease N 2 MF",
+        "FUCHS": "Fuchs Renolit H 443 - HD 88",
+        "ROCOL": "Rocol M.H.T.",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags N 32",
+        "TEXOL CHEMİCAL": "Grease PU 2",
+        "OPTIMOL": "Optimol Optitemp GH",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmogrease NAK 500 MF",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Gas Tap veya M23660",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags N 4",
+        "TEXOL CHEMİCAL": "Grease HS 1",
+        "OPTIMOL": "Optimol Longtime PD 2",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmoplex 221 TML",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 12",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Muadili yok",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Neogrease HT SB 2"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 12 Altemp",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Muadili yok",
+        "LUBCON": "Lubcon Turmokomplex 2 EP",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 12 K",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp HT 2",
+        "TRIBOL": "Tribol 4020/220-2",
+        "LUBCON": "Lubcon Turmokomplex 2 EP",
+        "FUCHS": "Fuchs Renolin CX-EP 2",
+        "ROCOL": "Rocol BG-211",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 12/300 KP",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Muadili yok",
+        "TRIBOL": "Tribol Molub-Alloy 777-2",
+        "LUBCON": "Lubcon Turmplex L 220",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Muadili yok",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 30",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp MT",
+        "TRIBOL": "Tribol Molub-Alloy 860/220-2",
+        "LUBCON": "Lubcon Turmoplast HTP 3200 KW",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Uygulamaya göre",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Klüber Staburags NBU 30 G 5",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optimol Optitemp MT",
+        "TRIBOL": "Tribol Molub-Alloy 860/220-2",
+        "LUBCON": "Lubcon Turmogrease N 2 MF",
+        "FUCHS": "Fuchs Muadili yok",
+        "ROCOL": "Rocol Uygulamaya göre",
+        "NEO LUBRICANTS": "Muadil Sorunuz"
+      },
+      {
+        "KLÜBER": "Staburags NBU 12/300 KP",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Muadili yok",
+        "TRIBOL": "Molub-Alloy 777-2",
+        "LUBCON": "Turmplex L 220",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Staburags NBU 30",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optitemp MT",
+        "TRIBOL": "Molub-Alloy 860/220-2",
+        "LUBCON": "Turmoplast HTP 3200 KW",
+        "FUCHS": "",
+        "ROCOL": "Uygulamaya göre",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Staburags NBU 30 K",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "",
+        "TRIBOL": "",
+        "LUBCON": "",
+        "FUCHS": "",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Staburags NBU 30 G 5",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Optitemp MT",
+        "TRIBOL": "Molub-Alloy 860/220-2",
+        "LUBCON": "Turmogrease N 2 MF",
+        "FUCHS": "",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Staburags NBU 30 PTM",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "Muadili yok",
+        "TRIBOL": "Muadili yok",
+        "LUBCON": "Turmogrease PP 300",
+        "FUCHS": "",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Stabutherm GH 461",
+        "TEXOL CHEMİCAL": "Grease CAS 2",
+        "OPTIMOL": "",
+        "TRIBOL": "",
+        "LUBCON": "",
+        "FUCHS": "",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis BHD",
+        "TEXOL CHEMİCAL": "Ketten Fluid 1000",
+        "OPTIMOL": "Viscogen KL 300",
+        "TRIBOL": "",
+        "LUBCON": "Turmofluid 300 OM",
+        "FUCHS": "",
+        "ROCOL": "CL-253",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis BHD MF",
+        "TEXOL CHEMİCAL": "Ketten Fluid 1000",
+        "OPTIMOL": "Viscogen KL 300",
+        "TRIBOL": "",
+        "LUBCON": "Turmofluid 4800 MF",
+        "FUCHS": "",
+        "ROCOL": "CL-253",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis EHD",
+        "TEXOL CHEMİCAL": "Ketten Fluid 270",
+        "OPTIMOL": "Viscogen KL 23",
+        "TRIBOL": "Tribol 1430",
+        "LUBCON": "Turmofluid 40 B",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "CL 200",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis FHD",
+        "TEXOL CHEMİCAL": "Ketten Fluid 100",
+        "OPTIMOL": "Viscogen KL 15",
+        "TRIBOL": "Tribol 1060/220",
+        "LUBCON": "Muadili yok",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "CL-175",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis GHD",
+        "TEXOL CHEMİCAL": "Ketten Fluid 100",
+        "OPTIMOL": "Viscogen KL 9",
+        "TRIBOL": "Tribol 1060/68",
+        "LUBCON": "Turmofluid 20 B",
+        "FUCHS": "",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Structovis P 00",
+        "TEXOL CHEMİCAL": "Grease HT 00",
+        "OPTIMOL": "Thermogrease F",
+        "TRIBOL": "Muadili yok",
+        "LUBCON": "Turmopolgrease 00",
+        "FUCHS": "Renolit GLS 00",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Synthesco",
+        "TEXOL CHEMİCAL": "Ketten Fluid 100",
+        "OPTIMOL": "Optifluid KTL 100",
+        "TRIBOL": "Tribol 219 HT",
+        "LUBCON": "Muadili yok",
+        "FUCHS": "Gleitmo 500",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Synthesco D... EP",
+        "TEXOL CHEMİCAL": "Gearsyn PG Serisi",
+        "OPTIMOL": "Optiflex A ...",
+        "TRIBOL": "Tribol 800/...",
+        "LUBCON": "Turmopoloil EP ...",
+        "FUCHS": "Renolin PG ...",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Syntheso HT...",
+        "TEXOL CHEMİCAL": "Gearsyn PG Serisi",
+        "OPTIMOL": "Optiflex A ...",
+        "TRIBOL": "Tribol 800/...",
+        "LUBCON": "Turmopoloil EP ...",
+        "FUCHS": "Renolin PG ...",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Syntheso PROBA 270",
+        "TEXOL CHEMİCAL": "Grease WG-E1",
+        "OPTIMOL": "Muadili yok",
+        "TRIBOL": "Muadili yok",
+        "LUBCON": "Turmogrease PP 300",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Syntheso PROBA A2",
+        "TEXOL CHEMİCAL": "Grease WG-E1",
+        "OPTIMOL": "",
+        "TRIBOL": "",
+        "LUBCON": "Muadili yok",
+        "FUCHS": "",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Tex Syntheso M 22 / M 32",
+        "TEXOL CHEMİCAL": "Fibresyn VZF D-22 / D-32 NP",
+        "OPTIMOL": "Optitex W 22 / W 32",
+        "TRIBOL": "Muadili yok",
+        "LUBCON": "Turmotex Oil LP 20 / LP 30",
+        "FUCHS": "",
+        "ROCOL": "",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unalba 2",
+        "TEXOL CHEMİCAL": "Grease WG 2",
+        "OPTIMOL": "Longtime Blanc",
+        "TRIBOL": "Tribol 4020/220-2",
+        "LUBCON": "Turmokomplex 2 EP",
+        "FUCHS": "Renolin CX-EP 2",
+        "ROCOL": "BG-211",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unimoly AC Metalic",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Paste TA",
+        "TRIBOL": "Molub-Alloy TopFit 3844",
+        "LUBCON": "Turmopast TAS serisi",
+        "FUCHS": "Gleitmo 165",
+        "ROCOL": "J-166",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unimoly GL 82",
+        "TEXOL CHEMİCAL": "Grease Moly EP 2",
+        "OPTIMOL": "Olistamoly 2",
+        "TRIBOL": "Molub-Alloy BRB 572",
+        "LUBCON": "Turmogrease N 2 MF",
+        "FUCHS": "Renolit H 442",
+        "ROCOL": "BRB-HT",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unimoly HTC Metalic",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Paste TA",
+        "TRIBOL": "Molub-Alloy TopFit 9324",
+        "LUBCON": "Turmopast TAS serisi",
+        "FUCHS": "Gleitmo 165",
+        "ROCOL": "J-166",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unimoly Plus",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Paste PL",
+        "TRIBOL": "Molub-Alloy TopFit 3844",
+        "LUBCON": "Turmopast TAS serisi",
+        "FUCHS": "Gleitmo 100",
+        "ROCOL": "MT-LM",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unipoly 2 EP",
+        "TEXOL CHEMİCAL": "Grease EP 2",
+        "OPTIMOL": "Olit 2 EP",
+        "TRIBOL": "Tribol 3030/100-2",
+        "LUBCON": "Turmogrease Li 802 EP",
+        "FUCHS": "Renolit H 442",
+        "ROCOL": "BG-151",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon L 50/2",
+        "TEXOL CHEMİCAL": "Grease HT",
+        "OPTIMOL": "Optisil FM",
+        "TRIBOL": "Muadili yok",
+        "LUBCON": "Turmsilon GTI 5000",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "MX-22",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon L 641",
+        "TEXOL CHEMİCAL": "Grease HT",
+        "OPTIMOL": "Muadili yok",
+        "TRIBOL": "",
+        "LUBCON": "Muadili yok",
+        "FUCHS": "",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon M 100 Spray",
+        "TEXOL CHEMİCAL": "Silicone Spray",
+        "OPTIMOL": "Optisil WX Spray",
+        "TRIBOL": "",
+        "LUBCON": "TURMSILON K 40",
+        "FUCHS": "Gleitmo 315",
+        "ROCOL": "SL Spray",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon M 2000 Spray",
+        "TEXOL CHEMİCAL": "Silicone Spray",
+        "OPTIMOL": "Optisil WX Spray",
+        "TRIBOL": "",
+        "LUBCON": "TURMSILON K 40",
+        "FUCHS": "Gleitmo 315",
+        "ROCOL": "SL Spray",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon TK 017/200",
+        "TEXOL CHEMİCAL": "Grease EP-W2",
+        "OPTIMOL": "Optisil MP 2",
+        "TRIBOL": "",
+        "LUBCON": "Turmsilon Grease L 2",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "MX-22",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon TK 44 N 1",
+        "TEXOL CHEMİCAL": "Grease HT",
+        "OPTIMOL": "Optisil FM",
+        "TRIBOL": "",
+        "LUBCON": "Turmsilon Grease Leicht",
+        "FUCHS": "",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon TK 44 N 2",
+        "TEXOL CHEMİCAL": "Grease HT",
+        "OPTIMOL": "Optisil FM",
+        "TRIBOL": "",
+        "LUBCON": "Turmsilon Grease Mittel",
+        "FUCHS": "",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Unisilkon TK 572/300",
+        "TEXOL CHEMİCAL": "Divinol Fett MTS 2",
+        "OPTIMOL": "Optisil MP 2",
+        "TRIBOL": "",
+        "LUBCON": "Turmsilon Grease L 2",
+        "FUCHS": "",
+        "ROCOL": "MX-22",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Wolfracoat C",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Paste PL",
+        "TRIBOL": "Molub-Alloy TopFit 9324",
+        "LUBCON": "Turmopast TAS serisi",
+        "FUCHS": "Gleitmo 100",
+        "ROCOL": "MT-LM",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Wolfracoat C Fluid",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Suspension SU",
+        "TRIBOL": "Molub-Alloy 491 C",
+        "LUBCON": "Turmolb W 20",
+        "FUCHS": "Muadili yok",
+        "ROCOL": "Muadili yok",
+        "NEO LUBRICANTS": ""
+      },
+      {
+        "KLÜBER": "Wolfracoat Top Paste",
+        "TEXOL CHEMİCAL": "Paste Kupfer",
+        "OPTIMOL": "Paste MF",
+        "TRIBOL": "Molub-Alloy TopFit 9324",
+        "LUBCON": "Turmopast TAS serisi",
+        "FUCHS": "",
+        "ROCOL": "J-166",
+        "NEO LUBRICANTS": ""
+      }
+    ]
+  }
+]

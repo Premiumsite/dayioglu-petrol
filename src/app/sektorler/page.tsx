@@ -28,15 +28,21 @@ export default function SectorsPage() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {sectors.map((s, i) => (
             <Reveal key={s.name} delay={(i % 6) * 40}>
-              <article className="flex h-full flex-col justify-between border border-[var(--line)] bg-[var(--surface)] p-6">
+              <Link
+                href={s.href}
+                className="flex h-full flex-col justify-between border border-[var(--line)] bg-[var(--surface)] p-6 transition hover:border-[var(--red)]/30 hover:shadow-[var(--shadow-soft)]"
+              >
                 <div>
                   <span className="display text-3xl font-semibold text-[var(--red)]/80">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h2 className="mt-3 text-xl font-semibold">{s.name}</h2>
                   <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">{s.desc}</p>
+                  <span className="mt-4 inline-block text-sm font-semibold text-[var(--red)]">
+                    İlgili çözümlere git →
+                  </span>
                 </div>
-              </article>
+              </Link>
             </Reveal>
           ))}
         </div>

@@ -1,8 +1,14 @@
+"use client";
+
 import Link from "next/link";
 import { company } from "@/lib/content";
 import { SocialLinks } from "@/components/SocialLinks";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useI18n } from "@/components/LanguageProvider";
 
 export function TopBar() {
+  const { t } = useI18n();
+
   return (
     <div className="topbar relative z-[60] border-b border-[var(--line)] bg-white">
       <div className="container flex min-h-10 flex-wrap items-center justify-between gap-2 py-2 text-[12px] md:text-[13px]">
@@ -21,7 +27,7 @@ export function TopBar() {
               </svg>
             </span>
             <span className="hidden sm:inline">{company.email}</span>
-            <span className="sm:hidden">E-posta</span>
+            <span className="sm:hidden">{t("common.email")}</span>
           </a>
           <a
             href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`}
@@ -38,11 +44,12 @@ export function TopBar() {
 
         <div className="flex items-center gap-1.5">
           <SocialLinks className="hidden sm:flex" />
+          <LanguageSwitcher className="ml-1" />
           <Link
             href="/teklif"
             className="ml-2 hidden rounded-full border border-[var(--red)]/25 bg-[var(--red-soft)] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--red-deep)] transition hover:border-[var(--red)] hover:bg-[var(--red)] hover:text-white sm:inline-flex"
           >
-            Teklif Al
+            {t("cta.quote")}
           </Link>
         </div>
       </div>

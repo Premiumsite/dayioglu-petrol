@@ -3,14 +3,15 @@ export const company = {
   legal:
     "Dayıoğlu Petrol Ürünleri San. Dağ. Paz. Tic. Ltd. Şti.",
   since: 1990,
-  tagline: "Güçlü stok. Net tavsiye. Zamanında sevkiyat.",
+  tagline:
+    "İstanbul Anadolu Yakası’nın en güçlü endüstriyel yağ distribütörü. Stok, teknik mühendis, aynı gün teslimat.",
   phone: "0 (216) 488 70 66",
   phoneAlt: "0 (216) 306 70 66",
   whatsapp: "+905339645455",
   whatsappDisplay: "0 (533) 964 54 55",
   email: "info@dayioglupetrol.com.tr",
   taglineTop:
-    "Petrol Ofisi Madeni Yağlar Yetkili Distribütörü · Texol · Petrofer · Tarmond",
+    "Petrol Ofisi Yetkili Distribütör · Texaco Bölge Deneyimi · Texol · Petrofer · Tarmond",
   address:
     "Esentepe Mh. E5 Güney Yan Yol Lapis Han No: 25 D: 29, Kartal / İstanbul",
   warehouse:
@@ -27,7 +28,7 @@ export const brands = [
     role: "Ana portföy",
     scope: "Otomotiv · Ağır ticari · Endüstriyel",
     summary:
-      "Otuz üç yıldır Petrol Ofisi madeni yağlarını bölgesel yetkili distribütör olarak sunuyoruz. Binek araçtan filoya, sanayi tesisinden ağır ticariye kadar aynı stok disiplini ve teknik destekle çalışıyoruz. Petrol Ofisi Madeni Yağlar’ın ‘Gelişimin Can Damarı’ yaklaşımını sahada stok, tavsiye ve sevkiyatla taşıyoruz.",
+      "1990’dan bu yana Petrol Ofisi madeni yağlarını bölgesel yetkili distribütör olarak sunuyoruz. Binek araçtan filoya, sanayi tesisinden ağır ticariye kadar aynı stok disiplini ve teknik destekle çalışıyoruz. Petrol Ofisi Madeni Yağlar’ın ‘Gelişimin Can Damarı’ yaklaşımını sahada stok, tavsiye, POLA yağ analizi ve sevkiyatla taşıyoruz — Maxima, Maximus, Maxigear, Gravis ve endüstriyel hatlar tek çatıda.",
     image: "/images/brands/petrol-ofisi.jpg",
     heroImage: "/images/hero/po-varil.png",
     catalogs: [
@@ -68,7 +69,7 @@ export const brands = [
     summary:
       "Texol, Türkiye’de ürünlerini sunduğumuz yüksek performanslı endüstriyel yağ grubudur. Metal işlemeden tekstile, kompresörden ısı transferine kadar sektöre özel formülasyonlarla çalışır; marjı yüksek, çözümü net ürünlerdir.",
     image: "/images/brands/texol.png",
-    heroImage: "/images/hero/texol-1.png",
+    heroImage: "/images/hero/texol-1.jpg",
     catalogs: [
       {
         title: "Texol Genel Ürün Kataloğu",
@@ -202,51 +203,63 @@ export function getBrand(slug: string) {
 export const sectors = [
   {
     name: "Otomotiv ve filo",
-    desc: "Binek, hafif ticari ve kiralama filoları için motor, şanzıman ve soğutma çözümleri.",
+    desc: "Binek, hafif ticari ve rent-a-car filoları için Maxima motor, şanzıman ve soğutma hatları. OEM uyumu ve filo maliyetini birlikte yönetiriz.",
+    href: "/urunler/petrol-ofisi/motor-yaglari",
   },
   {
     name: "Ağır ticari ve nakliye",
-    desc: "Uzun yol, lojistik ve şantiye koşullarında kamyon, otobüs ve iş makineleri.",
+    desc: "Uzun yol, lojistik ve şantiye koşullarında Maximus HDE, Maxigear ve hidrolik stok. Aynı gün sevkiyat Anadolu yakasında kritik avantajdır.",
+    href: "/urunler/petrol-ofisi",
   },
   {
     name: "Metal işleme",
-    desc: "Kesme, şekillendirme, taşlama ve yüzey kalitesinin kritik olduğu üretim hatları.",
+    desc: "Kesme, şekillendirme ve taşlamada Texol Coolsyn / Cutsyn ve Petrofer proses kimyası. Yüzey kalitesi ve takım ömrü odaklı seçim.",
+    href: "/urunler/texol",
   },
   {
     name: "Demir-çelik ve döküm",
-    desc: "Yüksek sıcaklık, ağır yük ve yangın riski bulunan proseslerde özel yağlayıcılar.",
+    desc: "Yüksek sıcaklık, ağır yük ve yangın riskinde yanmaz hidrolik, ısıl işlem ve gres çözümleri. OEM onaylı hatlar önceliklidir.",
+    href: "/urunler/petrofer",
   },
   {
     name: "Çimento ve madencilik",
-    desc: "Toz, darbe ve sürekli yük altında redüktör, rulman ve hidrolik sistemler.",
+    desc: "Toz, darbe ve sürekli yük altında redüktör, rulman ve hidrolik. Tarmond ve Petrol Ofisi endüstriyel stokla süreklilik sağlarız.",
+    href: "/urunler/tarmond",
   },
   {
     name: "Tekstil ve boya–apre",
-    desc: "Dokuma, iplik ve apre hatlarında temiz, kararlı ve makine uyumlu yağlama.",
+    desc: "Dokuma, iplik ve apre hatlarında temiz, kararlı yağlama. Texol Fibresyn ve proses uyumlu seçimler.",
+    href: "/urunler/texol",
   },
   {
     name: "Gıda, fırıncılık ve ilaç",
-    desc: "Uygun sınıflarda gres ve yağlarla hijyenik üretim alanlarına uyumlu seçimler.",
+    desc: "Uygun sınıflarda gres ve yağlarla hijyenik alanlara uyumlu seçimler; teknik ekiple spesifikasyon kontrolü.",
+    href: "/teklif",
   },
   {
     name: "Enerji ve rüzgâr",
-    desc: "Türbin, kompresör ve rüzgâr sistemlerinde uzun servis aralığı odaklı ürünler.",
+    desc: "Türbin, kompresör ve rüzgâr sistemlerinde uzun servis aralığı. Analiz + doğru viskozite = daha az duruş.",
+    href: "/hizmetler#laboratuvar",
   },
   {
     name: "Denizcilik",
-    desc: "Filo ve liman ekipmanlarında güvenilir stok ve teknik ürün seçimi.",
+    desc: "Filo ve liman ekipmanlarında güvenilir stok ve teknik ürün seçimi; analiz ve sevkiyat aynı süreçte.",
+    href: "/hizmetler",
   },
   {
     name: "İnşaat ve kamu",
-    desc: "Şantiye makineleri, vinçler ve kamu filoları için hızlı tedarik.",
+    desc: "Şantiye makineleri, vinçler ve kamu filoları için hızlı tedarik. Kartal deposundan Anadolu yakasına aynı gün çıkış.",
+    href: "/hizmetler#sevkiyat",
   },
   {
     name: "Savunma ve raylı sistemler",
-    desc: "Kritik uygulamalarda dişli, rulman ve özel yağlama noktalarına uygun çözümler.",
+    desc: "Kritik uygulamalarda dişli, rulman ve özel yağlama. Dokümantasyon ve spesifikasyon disipliniyle çalışırız.",
+    href: "/teklif",
   },
   {
     name: "Ağaç işleme ve ambalaj",
-    desc: "Sürekli hatlarda proses uyumlu yağlayıcı ve bakım ürünleri.",
+    desc: "Sürekli hatlarda proses uyumlu yağlayıcı ve bakım ürünleri; stok ve teknik tavsiye birlikte.",
+    href: "/urunler",
   },
 ];
 
@@ -256,11 +269,14 @@ export const services = [
     title: "Laboratuvar analizi",
     image: "/images/services/lab.jpg",
     summary:
-      "Kullanılmış yağ analizi ile ani duruş riskini azaltır, bakım planını veriye dayandırırız. POLA sistemi üzerinden rapor ve trend takibi yapılabilir.",
+      "Kullanılmış yağ analizi ile ani duruş riskini azaltır, bakım planını veriye dayandırırız. POLA® sistemi üzerinden rapor ve trend takibi yapılabilir.",
+    detail:
+      "Önleyici ve kestirimci bakımın temel aracıdır; endüstriyel, filo ve denizcilik sektörlerinde vazgeçilmezdir. POLA® sayesinde ani duruşlar önlenir, yedek parça ve üretim maliyetleri düşer. Müşteriler güvenlik kodlarıyla pola.com.tr üzerinden rapor ve trendlerine ulaşabilir; talep için pola@poas.com.tr.",
     points: [
-      "Önleyici ve kestirimci bakım desteği",
-      "Filo, endüstriyel ve denizcilik uygulamaları",
-      "Rapor ve trend izleme",
+      "Ani duruşların önlenmesi",
+      "Önleyici / kestirimci bakım",
+      "POLA® rapor ve trend takibi",
+      "Filo, endüstriyel ve denizcilik",
     ],
   },
   {
@@ -269,10 +285,13 @@ export const services = [
     image: "/images/services/muhendislik.jpg",
     summary:
       "Saha çalışması, yağlama tavsiyesi ve uyumluluk testleriyle doğru ürünü doğru noktaya öneririz. Katalog satmak değil, tesisin ihtiyacını çözmek esastır.",
+    detail:
+      "Uzman teknik kadromuzla plant audit, yağlama tavsiyeleri, saha testleri, karıştırılabilirlik testleri, yağlama rehberleri ve fayda raporları sunuyoruz. Amaç; doğru ürünü doğru uygulamaya bağlamak.",
     points: [
-      "Plant audit / saha incelemesi",
+      "Plant audit / detaylı saha çalışması",
       "Yağlama rehberi ve fayda raporu",
       "Karıştırılabilirlik ve saha testleri",
+      "Ücretsiz keşif talebi",
     ],
   },
   {
@@ -281,10 +300,13 @@ export const services = [
     image: "/images/services/diagnostic.jpg",
     summary:
       "Yerinde ölçüm ve problem çözme: partikül, su tayini, filtrasyon ve uygulamaya özel müdahale.",
+    detail:
+      "Diagnostik araçlarımızla online filtrasyon, partikül sayımı, su tayini ve problem çözme çalışmaları yapılır. Kullanıcı talebine özel çözümler sahada üretilir.",
     points: [
       "Online filtrasyon",
       "Partikül sayımı ve su tayini",
       "Sahada hızlı müdahale",
+      "Talebe özel çözüm",
     ],
   },
   {
@@ -293,10 +315,13 @@ export const services = [
     image: "/images/services/egitim.jpg",
     summary:
       "Teknik kadroya yönelik, ihtiyaca göre kurgulanmış eğitimler. Doğru kullanım, depolama ve çevre bilinci aynı paketin parçasıdır.",
+    detail:
+      "Kurumsal müşterilere özel eğitim programları düzenlenir. Eğitim Tırı ile sanayi sitelerinden fabrikalara, meslek liselerinden üniversitelere kadar bilinç oluşturulur; 2001’den bu yana yurt çapında 100.000’i aşkın kişiye ulaşılmıştır.",
     points: [
       "Kurumsal ve saha eğitimleri",
       "Kullanım ve depolama standartları",
       "Atık ve çevre bilinçlendirme",
+      "Eğitim Tırı / saha organizasyonu",
     ],
   },
   {
@@ -304,12 +329,70 @@ export const services = [
     title: "Güvenli teslimat",
     image: "/images/services/sevkiyat.jpg",
     summary:
-      "Kartal merkezli stok ve liftli sevkiyat filosuyla İstanbul Anadolu yakasında hızlı, hasarsız teslimat. İthal yüksek performans ürünlerinde minimum–maksimum stok disiplini uygulanır.",
+      "Kartal merkezli 1.500 m² stok ve liftli sevkiyat filosuyla İstanbul Anadolu yakasında aynı gün / hızlı, hasarsız teslimat.",
+    detail:
+      "İthal yüksek performans ürünlerinde minimum–maksimum stok disiplini uygulanır. Araç üstü hidrolik liftler ve forkliftlerle yükleme hasarı minimize edilir; sevkiyat personeli periyodik güvenli sürüş eğitimlerine katılır.",
     points: [
-      "1.500 m² depo kapasitesi",
+      "1.500 m² Kartal depo",
+      "Anadolu yakasında aynı gün sevkiyat",
       "Forklift ve araç üstü lift",
-      "Periyodik güvenli sürüş eğitimi",
+      "Güvenli sürüş eğitimi",
     ],
+  },
+];
+
+/** Ana sayfa logo şeridi: Petrol Ofisi · Texaco · Texol · Petrofer */
+export const partnerLogos = [
+  {
+    name: "Petrol Ofisi",
+    image: "/images/brands/petrol-ofisi.jpg",
+    href: "/markalar/petrol-ofisi",
+    note: "Yetkili distribütör",
+  },
+  {
+    name: "Texaco",
+    image: "/images/brands/texaco.jpg",
+    href: "/kurumsal",
+    note: "Bölge deneyimi",
+  },
+  {
+    name: "Texol",
+    image: "/images/brands/texol.png",
+    href: "/markalar/texol",
+    note: "Yüksek performans",
+  },
+  {
+    name: "Petrofer",
+    image: "/images/brands/petrofer.svg",
+    href: "/markalar/petrofer",
+    note: "Alman OEM",
+  },
+];
+
+export const faqs = [
+  {
+    q: "Dayıoğlu Petrol ne satıyor — üretici misiniz?",
+    a: "Üretici değiliz. Petrol Ofisi yetkili distribütörüyüz; Texol, Petrofer ve Tarmond ile endüstriyel hattı aynı çatıda stoklayan, tavsiye eden ve teslim eden tarafız. Texaco–Chevron bölge deneyimini de aynı disiplinle taşıyoruz.",
+  },
+  {
+    q: "Aynı gün teslimat hangi bölgede geçerli?",
+    a: "Kartal’daki 1.500 m² stoğumuzla öncelikle İstanbul Anadolu yakasında aynı gün / hızlı sevkiyat sağlıyoruz. Talep ve stok durumuna göre planlanır.",
+  },
+  {
+    q: "Yağ analizi (POLA) nasıl çalışır?",
+    a: "Kullanılmış yağ analizi ile ani duruş riski azaltılır. POLA® raporlarına pola.com.tr üzerinden güvenlik kodunuzla ulaşabilirsiniz. Talepler için teknik ekibimiz yönlendirir.",
+  },
+  {
+    q: "Hangi marka benim tesisime uygun?",
+    a: "Ana hat Petrol Ofisi (otomotiv / filo / endüstriyel). Niche metal işleme ve proses için Texol veya Petrofer; endüstriyel bakım mimarisi için Tarmond. Ücretsiz keşif / teklif formundan yazın, netleştirelim.",
+  },
+  {
+    q: "Ücretsiz keşif ne demek?",
+    a: "Ürün seçimi, eşdeğer yağ, stok veya saha ihtiyacını netleştirmek için teknik görüşme. Zorunlu satış değil; doğru hattı önermek için yapılır. Teklif formundan talep edebilirsiniz.",
+  },
+  {
+    q: "Karşılaştırma tablosu ne işe yarar?",
+    a: "Petrol Ofisi Maxima / Maximus / Maxigear / Gravis hatlarını yan yana okumanızı sağlar. Rakip eşdeğer ve Texol muadil seçimleri için teknik ekibe danışın — saha şartına göre öneri çıkarırız.",
   },
 ];
 
@@ -322,9 +405,11 @@ export const nav = [
     children: brands.map((b) => ({ href: `/markalar/${b.slug}`, label: b.name })),
   },
   { href: "/karsilastirma", label: "Karşılaştırma" },
+  { href: "/arac-yag-sorgulama", label: "Yağ Sorgulama" },
   { href: "/sektorler", label: "Sektörler" },
   { href: "/hizmetler", label: "Hizmetler" },
   { href: "/kataloglar", label: "Kataloglar" },
+  { href: "/haberler", label: "Haberler" },
   { href: "/kurumsal", label: "Kurumsal" },
   { href: "/iletisim", label: "İletişim" },
 ];

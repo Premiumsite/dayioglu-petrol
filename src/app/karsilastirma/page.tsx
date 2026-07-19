@@ -1,89 +1,126 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { ComparisonExplorer } from "@/components/ComparisonExplorer";
+import { RelatedGuide } from "@/components/RelatedGuide";
 import { Reveal } from "@/components/Reveal";
-import { comparisonColumns, comparisonRows } from "@/lib/comparison";
+import {
+  comparisonColumns,
+  comparisonRows,
+  equivalentGuide,
+} from "@/lib/comparison";
+import {
+  comparisonRowCount,
+  comparisonTableCount,
+  comparisonTables,
+} from "@/lib/comparison-tables";
 
 export const metadata: Metadata = {
-  title: "Karşılaştırma Tablosu",
+  title: "Karşılaştırma Tablosu | Petrol Ofisi & Texol Muadil",
   description:
-    "Petrol Ofisi Maxima, Maximus, Maxigear ve Gravis hatlarını yan yana karşılaştırın. Doğru ürün seçimi için Dayıoğlu teknik destek.",
+    "Petrol Ofisi ürünlerini Mobil, Shell, Castrol, Opet, Fuchs, Total ve Lukoil hatlarıyla karşılaştırın. Texol Chemical yüksek performans muadil tabloları.",
 };
 
 export default function ComparisonPage() {
   return (
     <section className="section">
       <div className="container">
+        <Breadcrumbs
+          items={[
+            { href: "/", label: "Ana Sayfa" },
+            { label: "Karşılaştırma" },
+          ]}
+        />
         <Reveal>
           <p className="eyebrow">Karşılaştırma</p>
-          <h1 className="display mt-4 max-w-3xl text-5xl font-semibold">
-            Doğru hattı seçmek için net tablo.
+          <h1 className="display mt-4 max-w-3xl text-3xl font-semibold md:text-5xl">
+            Doğru hattı seçmek için net tablolar.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg text-[var(--muted)]">
-            Petrol Ofisi ana ürün ailelerini yan yana okuyun. Kararsız kaldığınızda arayın veya
-            teklif formunu doldurun; sahaya göre öneri çıkarırız.
+          <p className="mt-5 max-w-2xl text-[0.98rem] text-[var(--muted)] md:text-lg">
+            {comparisonTableCount} kategori · {comparisonRowCount}+ ürün satırı. Petrol Ofisi
+            eşdeğer karşılaştırmaları ve Texol Chemical yüksek performans muadilleri — ara, filtrele,
+            teknik ekiple doğrula.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/urunler/petrol-ofisi" className="btn btn-ghost">
-              Petrol Ofisi ürünleri
+            <Link href="/arac-yag-sorgulama" className="btn btn-primary">
+              Araç yağ sorgulama
             </Link>
-            <Link href="/teklif" className="btn btn-primary">
-              Teknik destek al
+            <Link href="/teknik-foyler" className="btn btn-ghost">
+              Teknik föyler
+            </Link>
+            <Link href="/teklif" className="btn btn-ghost">
+              Ücretsiz keşif
             </Link>
           </div>
         </Reveal>
 
-        <Reveal delay={80}>
-          <div className="mt-12 overflow-x-auto rounded-[1.4rem] border border-[var(--line)] bg-[var(--surface)]">
-            <table className="compare-table">
-              <thead>
-                <tr>
-                  <th>Özellik</th>
-                  {comparisonColumns.map((col) => (
-                    <th key={col.key}>
-                      <span className="block text-[var(--text)] normal-case tracking-normal text-base font-semibold">
-                        {col.title}
-                      </span>
-                      <span className="mt-1 block text-[11px] font-medium text-[var(--muted)]">
-                        {col.subtitle}
-                      </span>
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {comparisonRows.map((row) => (
-                  <tr key={row.feature}>
-                    <td>{row.feature}</td>
-                    <td className="text-sm text-[var(--muted)]">{row.maxima}</td>
-                    <td className="text-sm text-[var(--muted)]">{row.maximus}</td>
-                    <td className="text-sm text-[var(--muted)]">{row.maxigear}</td>
-                    <td className="text-sm text-[var(--muted)]">{row.gravis}</td>
+        <ComparisonExplorer tables={comparisonTables} />
+
+        <Reveal>
+          <div className="mt-14">
+            <h2 className="display text-2xl font-semibold md:text-3xl">
+              Hızlı hat özeti (Maxima · Maximus · Maxigear · Gravis)
+            </h2>
+            <div className="mt-6 overflow-x-auto rounded-[1.4rem] border border-[var(--line)] bg-[var(--surface)]">
+              <table className="compare-table">
+                <thead>
+                  <tr>
+                    <th>Özellik</th>
+                    {comparisonColumns.map((col) => (
+                      <th key={col.key}>
+                        <span className="block text-base font-semibold normal-case tracking-normal text-[var(--text)]">
+                          {col.title}
+                        </span>
+                        <span className="mt-1 block text-[11px] font-medium text-[var(--muted)]">
+                          {col.subtitle}
+                        </span>
+                      </th>
+                    ))}
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {comparisonRows.map((row) => (
+                    <tr key={row.feature}>
+                      <td>{row.feature}</td>
+                      <td className="text-sm text-[var(--muted)]">{row.maxima}</td>
+                      <td className="text-sm text-[var(--muted)]">{row.maximus}</td>
+                      <td className="text-sm text-[var(--muted)]">{row.maxigear}</td>
+                      <td className="text-sm text-[var(--muted)]">{row.gravis}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </Reveal>
 
         <Reveal>
-          <div className="mt-10 grid gap-4 rounded-[1.4rem] border border-[var(--line)] bg-[linear-gradient(120deg,#141c2b,#0b1018)] p-7 md:grid-cols-[1.2fr_0.8fr] md:items-center md:p-10">
-            <div>
-              <h2 className="display text-3xl font-semibold">Emin değil misiniz?</h2>
-              <p className="mt-3 text-[var(--muted)]">
-                Motor tipi, filo profili veya tesis ihtiyacını yazın. Uygun Petrol Ofisi / Texol /
-                Petrofer / Tarmond hattını birlikte netleştiririz.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3 md:justify-end">
-              <a href="tel:02164887066" className="btn btn-ghost">
-                0 (216) 488 70 66
-              </a>
-              <Link href="/teklif" className="btn btn-primary">
-                Formu doldur
-              </Link>
+          <div className="mt-12">
+            <h2 className="display text-2xl font-semibold md:text-3xl">Eşdeğer yağ özet rehberi</h2>
+            <div className="mt-6 overflow-x-auto rounded-[1.4rem] border border-[var(--line)] bg-white">
+              <table className="min-w-full text-left text-sm">
+                <thead className="bg-[var(--cream)]/60">
+                  <tr>
+                    <th className="px-4 py-3 font-semibold">Petrol Ofisi / hat</th>
+                    <th className="px-4 py-3 font-semibold">Uygulama</th>
+                    <th className="px-4 py-3 font-semibold">Not</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {equivalentGuide.map((r) => (
+                    <tr key={r.po} className="border-t border-[var(--line)]">
+                      <td className="px-4 py-3 font-medium">{r.po}</td>
+                      <td className="px-4 py-3 text-[var(--muted)]">{r.application}</td>
+                      <td className="px-4 py-3 text-[var(--muted)]">{r.notes}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </Reveal>
+
+        <RelatedGuide />
       </div>
     </section>
   );

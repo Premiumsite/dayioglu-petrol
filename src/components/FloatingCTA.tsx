@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { company } from "@/lib/content";
+import { useI18n } from "@/components/LanguageProvider";
 
 export function FloatingCTA() {
+  const { t, locale } = useI18n();
   const [visible, setVisible] = useState(false);
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
+  const rtl = locale === "ar";
 
   useEffect(() => {
     const onScroll = () => setVisible(window.scrollY > 280);
@@ -32,14 +35,14 @@ export function FloatingCTA() {
     };
   }, [open]);
 
-  const wa = `https://wa.me/${company.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Merhaba, ürün / teklif hakkında bilgi almak istiyorum.")}`;
+  const wa = `https://wa.me/${company.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(t("float.waText"))}`;
 
   return (
     <div
       ref={rootRef}
-      className={`fixed bottom-5 right-5 z-[55] flex flex-col items-end gap-2 transition duration-300 md:bottom-7 md:right-7 ${
-        visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
-      }`}
+      className={`fixed bottom-5 z-[55] flex flex-col gap-2 transition duration-300 md:bottom-7 ${
+        rtl ? "left-5 items-start md:left-7" : "right-5 items-end md:right-7"
+      } ${visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
     >
       <div
         className={`flex flex-col items-end gap-2 transition duration-300 ${
@@ -63,14 +66,14 @@ export function FloatingCTA() {
           className="inline-flex min-h-10 items-center rounded-full bg-[var(--red)] px-4 text-sm font-semibold text-white shadow-lg transition hover:bg-[var(--red-deep)]"
           onClick={() => setOpen(false)}
         >
-          Ara · {company.phone}
+          {t("cta.call")} · {company.phone}
         </a>
         <Link
           href="/teklif"
           className="inline-flex min-h-10 items-center rounded-full border border-[var(--line-strong)] bg-white px-4 text-sm font-semibold text-[var(--text)] shadow-md transition hover:border-[var(--red)]/40"
           onClick={() => setOpen(false)}
         >
-          Teklif Al
+          {t("cta.quote")}
         </Link>
       </div>
 
@@ -78,11 +81,11 @@ export function FloatingCTA() {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        aria-label={open ? "İletişim menüsünü kapat" : "İletişim menüsünü aç"}
+        aria-label={open ? t("float.close") : t("float.open")}
         className={`grid h-12 w-12 place-items-center rounded-full border shadow-xl transition duration-300 ${
           open
             ? "border-[var(--red)] bg-[var(--red)] text-white"
-            : "border-[var(--line)] bg-white text-[var(--red)]"
+            : "cta-attention border-[var(--line)] bg-white text-[var(--red)]"
         }`}
       >
         {open ? (

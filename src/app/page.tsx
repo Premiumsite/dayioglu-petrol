@@ -5,19 +5,60 @@ import { Counter } from "@/components/Counter";
 import { HeroShowcase } from "@/components/HeroShowcase";
 import { HomeTrustMedia } from "@/components/HomeTrustMedia";
 import { Reveal } from "@/components/Reveal";
-import { brands, company, sectors, services } from "@/lib/content";
-
-const promises = [
-  { title: "Güçlü stok", desc: "Kartal’da 1.500 m² depo" },
-  { title: "Teknik dil", desc: "Doğru ürün, doğru uygulama" },
-  { title: "Hızlı sevkiyat", desc: "İstanbul Anadolu odağında" },
-  { title: "Yetkili hat", desc: "Petrol Ofisi + niche markalar" },
-];
+import {
+  brands,
+  company,
+  faqs,
+  partnerLogos,
+  sectors,
+  services,
+} from "@/lib/content";
+import { TrustMarquee } from "@/components/TrustMarquee";
+import { useI18n } from "@/components/LanguageProvider";
 
 export default function HomePage() {
+  const { t } = useI18n();
+
+  const trustItems = [
+    { kind: "counter" as const, to: 35, suffix: "+", label: t("home.years"), href: "/kurumsal" },
+    { kind: "counter" as const, to: 2000, suffix: "+", label: t("home.firms"), href: "/#referanslar" },
+    {
+      kind: "text" as const,
+      title: t("home.sameDay"),
+      desc: t("home.sameDayDesc"),
+      href: "/hizmetler#sevkiyat",
+    },
+    {
+      kind: "text" as const,
+      title: t("home.engineer"),
+      desc: t("home.engineerDesc"),
+      href: "/hizmetler#muhendislik",
+    },
+    {
+      kind: "text" as const,
+      title: t("home.analysis"),
+      desc: t("home.analysisDesc"),
+      href: "/hizmetler#laboratuvar",
+    },
+    {
+      kind: "text" as const,
+      title: t("home.discovery"),
+      desc: t("home.discoveryDesc"),
+      href: "/teklif",
+    },
+  ];
+
+  const chips = [
+    t("home.chip1"),
+    t("home.chip2"),
+    t("home.chip3"),
+    t("home.chip4"),
+    t("home.chip5"),
+    t("home.chip6"),
+  ];
+
   return (
     <>
-      {/* HERO */}
       <section className="grain relative overflow-hidden border-b border-[var(--line)]">
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -31,23 +72,24 @@ export default function HomePage() {
           <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[var(--bg)] to-transparent" />
         </div>
 
-        <div className="container relative z-[1] grid items-center gap-8 py-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:py-14">
+        <div className="container relative z-[1] grid items-center gap-8 py-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10 lg:py-14">
           <div className="hero-copy">
-            <p className="eyebrow animate-fade-up">Dayıoğlu · 1990</p>
-            <h1 className="display animate-fade-up mt-4 max-w-[14ch] text-[clamp(2.15rem,4.2vw,3.65rem)] font-semibold leading-[1.05] [animation-delay:80ms]">
-              Endüstriye güç.
-              <span className="mt-1 block text-[var(--muted)]">Sahaya disiplin.</span>
+            <p className="eyebrow animate-fade-up">{t("home.eyebrow")}</p>
+            <h1 className="display animate-fade-up mt-4 max-w-[20ch] text-[clamp(2.1rem,3.8vw,3.25rem)] font-semibold leading-[1.1] [animation-delay:80ms]">
+              {t("home.h1")}
             </h1>
             <p className="animate-fade-up mt-5 max-w-lg text-[0.98rem] leading-relaxed text-[var(--muted)] [animation-delay:160ms] md:text-[1.05rem]">
-              Petrol Ofisi’ni otuz üç yıldır taşıyoruz. Texol, Petrofer ve Tarmond ile spesifik
-              hattı aynı çatıda topluyoruz — stoklayan, tavsiye eden, zamanında teslim eden taraf.
+              {t("home.lead")}
             </p>
             <div className="animate-fade-up mt-7 flex flex-wrap gap-3 [animation-delay:220ms]">
-              <Link href="/kataloglar" className="btn btn-primary">
-                Katalogları İncele
+              <Link href="/teklif" className="btn btn-primary">
+                {t("cta.quote")}
               </Link>
-              <Link href="/teklif" className="btn btn-ghost">
-                Teklif Al
+              <Link href="/kataloglar" className="btn btn-ghost">
+                {t("cta.catalogs")}
+              </Link>
+              <Link href="/urunler" className="btn btn-ghost">
+                {t("cta.products")}
               </Link>
             </div>
           </div>
@@ -57,73 +99,74 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="brand-marquee relative z-[2] border-t border-[var(--line)] bg-white/85 py-4 backdrop-blur-sm">
-          <div
-            className="marquee-track flex w-max gap-10 whitespace-nowrap pr-10 text-sm font-semibold uppercase tracking-[0.2em] text-[var(--text)] md:text-[0.95rem]"
-            aria-hidden="true"
-          >
-            {[...brands, ...brands, ...brands, ...brands].map((b, i) => (
-              <span key={`m-${b.slug}-${i}`} className="flex items-center gap-10">
-                <span className={b.slug === "petrol-ofisi" ? "text-[var(--red)]" : ""}>{b.name}</span>
-                <span className="text-[var(--red)]">●</span>
-              </span>
+        <div className="relative z-[2] border-t border-[var(--line)] bg-white/95 backdrop-blur-sm">
+          <div className="container grid grid-cols-2 gap-px bg-[var(--line)] md:grid-cols-4">
+            {partnerLogos.map((logo) => (
+              <Link
+                key={logo.name}
+                href={logo.href}
+                className="group flex flex-col items-center justify-center gap-2 bg-white px-3 py-5 transition hover:bg-[var(--cream)] sm:px-5 sm:py-7"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={logo.image}
+                  alt={logo.name}
+                  className="h-11 w-auto max-w-[150px] object-contain transition duration-300 group-hover:scale-105 sm:h-14 sm:max-w-[180px]"
+                />
+                <span className="text-center text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--muted)] sm:text-[11px]">
+                  {logo.name}
+                </span>
+                <span className="hidden text-[10px] text-[var(--muted-2)] sm:block">{logo.note}</span>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Güvence şeridi — sayılar + vaatler */}
       <section className="border-b border-[var(--line)] bg-white">
-        <div className="container grid gap-0 lg:grid-cols-[1.1fr_1fr]">
-          <div className="grid grid-cols-3 gap-2 border-b border-[var(--line)] py-8 sm:gap-6 lg:border-b-0 lg:border-r lg:pr-10">
-            <div>
-              <p className="display text-[clamp(1.55rem,3vw,2.15rem)] font-semibold">
-                <Counter to={33} suffix="+" duration={1600} delay={80} />
-              </p>
-              <p className="mt-1 text-xs text-[var(--muted)] sm:text-sm">yıl Petrol Ofisi</p>
-            </div>
-            <div>
-              <p className="display text-[clamp(1.55rem,3vw,2.15rem)] font-semibold">
-                <Counter to={2000} suffix="+" duration={2000} delay={80} />
-              </p>
-              <p className="mt-1 text-xs text-[var(--muted)] sm:text-sm">işletme ilişkisi</p>
-            </div>
-            <div>
-              <p className="display text-[clamp(1.55rem,3vw,2.15rem)] font-semibold">
-                <Counter to={1500} suffix=" m²" duration={1600} delay={80} />
-              </p>
-              <p className="mt-1 text-xs text-[var(--muted)] sm:text-sm">stok alanı</p>
-            </div>
-          </div>
-          <div className="grid grid-cols-2 gap-x-6 gap-y-5 py-8 lg:pl-10">
-            {promises.map((p) => (
-              <div key={p.title}>
-                <p className="text-sm font-semibold text-[var(--text)]">{p.title}</p>
-                <p className="mt-0.5 text-xs text-[var(--muted)] sm:text-sm">{p.desc}</p>
-              </div>
-            ))}
-          </div>
+        <div className="container grid grid-cols-2 gap-px bg-[var(--line)] sm:grid-cols-3 lg:grid-cols-6">
+          {trustItems.map((item) => (
+            <Link
+              key={item.kind === "counter" ? item.label : item.title}
+              href={item.href}
+              className="group flex flex-col justify-center bg-white px-4 py-6 transition hover:bg-[var(--cream)] sm:px-5 sm:py-7"
+            >
+              {item.kind === "counter" ? (
+                <>
+                  <p className="display text-[clamp(1.45rem,2.8vw,1.95rem)] font-semibold text-[var(--text)] transition group-hover:text-[var(--red-deep)]">
+                    <Counter to={item.to} suffix={item.suffix} duration={2400} delay={100} />
+                  </p>
+                  <p className="mt-1 text-xs font-medium text-[var(--muted)] sm:text-sm">{item.label}</p>
+                </>
+              ) : (
+                <>
+                  <p className="text-sm font-semibold leading-snug text-[var(--text)] transition group-hover:text-[var(--red-deep)] sm:text-[0.95rem]">
+                    {item.title}
+                  </p>
+                  <p className="mt-1 text-xs leading-snug text-[var(--muted)]">{item.desc}</p>
+                </>
+              )}
+            </Link>
+          ))}
         </div>
       </section>
 
-      {/* BRANDS */}
+      <TrustMarquee />
+
       <section className="section">
         <div className="container">
           <Reveal>
-            <p className="eyebrow">Portföy</p>
+            <p className="eyebrow">{t("home.portfolioEyebrow")}</p>
             <h2 className="display mt-4 max-w-3xl text-3xl font-semibold md:text-4xl">
-              Dört marka. Net sınırlar. Karışmayan hatlar.
+              {t("home.portfolioTitle")}
             </h2>
-            <p className="mt-4 max-w-2xl text-[var(--muted)]">
-              Ana iş Petrol Ofisi. Niche ve yüksek marjlı özel yağlar Texol’da. OEM onaylı Alman
-              proses hattı Petrofer’de. Endüstriyel bakım mimarisi Tarmond’da.
-            </p>
+            <p className="mt-4 max-w-2xl text-[var(--muted)]">{t("home.portfolioLead")}</p>
           </Reveal>
 
           <div className="mt-8 grid gap-3 sm:mt-10 sm:gap-4 md:grid-cols-2">
             {brands.map((brand, i) => (
               <Reveal key={brand.slug} delay={i * 50}>
-                <div className="group grid grid-cols-[5.5rem_1fr] items-center overflow-hidden rounded-2xl border border-[var(--line)] bg-white shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--red)]/30 hover:shadow-[0_18px_48px_rgba(51,51,51,0.1)] sm:grid-cols-[7.5rem_1fr]">
+                <div className="group grid grid-cols-[5.5rem_1fr] items-center overflow-hidden rounded-2xl border border-[var(--line)] bg-white shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-0.5 hover:border-[var(--red)]/30 sm:grid-cols-[7.5rem_1fr]">
                   <Link
                     href={`/markalar/${brand.slug}`}
                     className="grid h-full place-items-center bg-[linear-gradient(160deg,#faf7f2,#efebe4)] p-2 sm:p-3"
@@ -132,24 +175,27 @@ export default function HomePage() {
                     <img
                       src={brand.heroImage}
                       alt={brand.name}
-                      className="h-16 w-full object-contain transition duration-500 group-hover:scale-105 sm:h-22 sm:h-[5.5rem]"
+                      className="h-16 w-full object-contain transition duration-500 group-hover:scale-105 sm:h-[5.5rem]"
                     />
                   </Link>
                   <div className="flex min-w-0 flex-col justify-center p-3 sm:p-4">
                     <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--red-deep)]">
-                      {brand.role}
+                      {t(`brand.${brand.slug}.role`)}
                     </p>
                     <h3 className="display mt-1 text-lg font-semibold sm:text-xl">{brand.name}</h3>
-                    <p className="mt-0.5 text-xs text-[var(--muted)]">{brand.scope}</p>
+                    <p className="mt-0.5 text-xs text-[var(--muted)]">{t(`brand.${brand.slug}.scope`)}</p>
                     <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[var(--muted)] sm:text-sm">
-                      {brand.summary}
+                      {t(`brand.${brand.slug}.summary`)}
                     </p>
                     <div className="mt-2 flex flex-wrap gap-3 text-xs font-semibold sm:text-sm">
                       <Link href={`/markalar/${brand.slug}`} className="text-[var(--red)]">
-                        İncele →
+                        {t("cta.explore")}
                       </Link>
-                      <Link href={`/urunler/${brand.slug}`} className="text-[var(--muted)] hover:text-[var(--text)]">
-                        Ürünler →
+                      <Link
+                        href={`/urunler/${brand.slug}`}
+                        className="text-[var(--muted)] hover:text-[var(--text)]"
+                      >
+                        {t("cta.productsArrow")}
                       </Link>
                     </div>
                   </div>
@@ -160,16 +206,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Kırmızı dönüşüm bandı */}
       <section className="relative overflow-hidden bg-[linear-gradient(120deg,#8f1417,#c11d1b_55%,#8f1417)]">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_18%_-10%,rgba(255,255,255,0.16),transparent_55%)]" />
         <div className="container relative flex flex-col gap-6 py-9 md:flex-row md:items-center md:justify-between md:py-11">
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/85">
-              Doğru ürün, doğru uygulama
+              {t("home.bannerEyebrow")}
             </p>
             <p className="mt-2 max-w-xl text-xl font-semibold leading-snug text-white drop-shadow-sm md:text-2xl">
-              Ürün karşılaştırması veya eşdeğer yağ seçimi mi gerekiyor?
+              {t("home.bannerTitle")}
             </p>
           </Reveal>
           <Reveal delay={80} className="flex shrink-0 flex-wrap gap-3">
@@ -177,19 +222,18 @@ export default function HomePage() {
               href="/karsilastirma"
               className="inline-flex min-h-11 items-center rounded-full border border-white/60 px-5 text-sm font-semibold text-white transition hover:bg-white hover:text-[var(--red-deep)]"
             >
-              Karşılaştırma Tablosu
+              {t("cta.comparison")}
             </Link>
             <Link
               href="/teklif"
               className="inline-flex min-h-11 items-center rounded-full bg-white px-5 text-sm font-semibold text-[var(--red-deep)] shadow-sm transition hover:bg-[var(--cream)]"
             >
-              Teknik Ekibe Sor
+              {t("cta.freeDiscovery")}
             </Link>
           </Reveal>
         </div>
       </section>
 
-      {/* WHY */}
       <section className="section-tight border-b border-[var(--line)] bg-[var(--bg-elevated)]">
         <div className="container grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
@@ -197,40 +241,27 @@ export default function HomePage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/hero/facility-hq.jpg"
-                alt="Dayıoğlu operasyon merkezi"
+                alt="Dayıoğlu"
                 className="media-pan aspect-[4/3] w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[var(--ink)]/80 via-[var(--ink)]/20 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 text-white">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--gold)]">
-                  Stok · Teknik · Sevkiyat
+                  {t("home.opsEyebrow")}
                 </p>
-                <p className="mt-1 text-lg font-semibold text-white">Kartal merkezli operasyon</p>
+                <p className="mt-1 text-lg font-semibold text-white">{t("home.opsTitle")}</p>
               </div>
             </div>
           </Reveal>
           <Reveal delay={90}>
-            <p className="eyebrow">Neden Dayıoğlu</p>
-            <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">
-              Stok gücü, teknik dil, sahada karşılık.
-            </h2>
+            <p className="eyebrow">{t("home.whyEyebrow")}</p>
+            <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">{t("home.whyTitle")}</h2>
             <div className="mt-6 space-y-5 text-[var(--muted)]">
-              <p>
-                Müşteri siteye girdiğinde üretici broşürü değil; bölgede stok tutan, ürünü bilen ve
-                sevkiyatı yöneten bir iş ortağı görmeli.
-              </p>
-              <p>
-                {company.depot} depolama, uzman satış ekibi ve laboratuvar–mühendislik desteği ile
-                otomotivden ağır sanayiye kadar aynı standartta hizmet veriyoruz.
-              </p>
+              <p>{t("home.whyP1")}</p>
+              <p>{t("home.whyP2")}</p>
             </div>
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
-              {[
-                "Petrol Ofisi yetkili distribütör",
-                "Texol bölgesel satış gücü",
-                "Petrofer spesifik hat",
-                "Tarmond endüstriyel bakım",
-              ].map((item) => (
+              {chips.map((item) => (
                 <div
                   key={item}
                   className="rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3 text-sm transition hover:border-[var(--red)]/30"
@@ -243,50 +274,53 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTORS */}
       <section className="section">
         <div className="container">
           <Reveal>
             <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
               <div>
-                <p className="eyebrow">Sektörler</p>
+                <p className="eyebrow">{t("home.sectorsEyebrow")}</p>
                 <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">
-                  Sektör sektör net ayrım.
+                  {t("home.sectorsTitle")}
                 </h2>
               </div>
               <Link href="/sektorler" className="btn btn-ghost">
-                Tüm sektörler
+                {t("cta.allSectors")}
               </Link>
             </div>
           </Reveal>
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {sectors.slice(0, 9).map((s, i) => (
               <Reveal key={s.name} delay={(i % 3) * 50}>
-                <div className="group h-full border-l-2 border-[var(--red)]/70 bg-[var(--surface)]/70 px-5 py-5 transition hover:bg-[var(--surface)]">
+                <Link
+                  href={s.href}
+                  className="group block h-full border-l-2 border-[var(--red)]/70 bg-[var(--surface)]/70 px-5 py-5 transition hover:bg-[var(--surface)]"
+                >
                   <h3 className="text-lg font-semibold transition group-hover:text-[var(--red-deep)]">
-                    {s.name}
+                    {t(`sector.${i}.name`)}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{s.desc}</p>
-                </div>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">
+                    {t(`sector.${i}.desc`)}
+                  </p>
+                </Link>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      {/* SERVICES */}
       <section className="section-tight border-t border-[var(--line)]">
         <div className="container">
           <Reveal>
             <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
               <div>
-                <p className="eyebrow">Hizmetler</p>
+                <p className="eyebrow">{t("home.servicesEyebrow")}</p>
                 <h2 className="display mt-3 max-w-2xl text-2xl font-semibold md:text-3xl">
-                  Yağı satmak yetmez. Süreci yönetmek gerekir.
+                  {t("home.servicesTitle")}
                 </h2>
               </div>
               <Link href="/hizmetler" className="btn btn-ghost !min-h-10 !px-4 !text-sm">
-                Tüm hizmetler
+                {t("cta.allServices")}
               </Link>
             </div>
           </Reveal>
@@ -302,19 +336,19 @@ export default function HomePage() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={service.image}
-                      alt={service.title}
+                      alt={t(`service.${service.slug}.title`)}
                       className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     />
                   </div>
                   <div className="flex flex-col justify-center p-3 sm:p-3.5">
                     <h3 className="text-[0.95rem] font-semibold leading-snug text-[var(--text)] sm:text-base">
-                      {service.title}
+                      {t(`service.${service.slug}.title`)}
                     </h3>
                     <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[var(--muted)]">
-                      {service.summary}
+                      {t(`service.${service.slug}.summary`)}
                     </p>
                     <span className="mt-2 text-xs font-semibold text-[var(--red-deep)]">
-                      Detayı gör →
+                      {t("cta.seeDetail")}
                     </span>
                   </div>
                 </Link>
@@ -324,25 +358,45 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section-tight border-y border-[var(--line)] bg-white">
+        <div className="container">
+          <Reveal>
+            <p className="eyebrow">{t("home.faqEyebrow")}</p>
+            <h2 className="display mt-3 text-3xl font-semibold md:text-4xl">{t("home.faqTitle")}</h2>
+          </Reveal>
+          <div className="mt-8 grid gap-3 md:grid-cols-2">
+            {faqs.map((f, i) => (
+              <Reveal key={f.q} delay={(i % 2) * 40}>
+                <details className="group rounded-xl border border-[var(--line)] bg-[var(--cream)]/40 px-5 py-4 open:bg-white open:shadow-[var(--shadow-soft)]">
+                  <summary className="cursor-pointer list-none text-sm font-semibold text-[var(--text)] marker:content-none [&::-webkit-details-marker]:hidden">
+                    <span className="flex items-start justify-between gap-3">
+                      {t(`faq.${i}.q`)}
+                      <span className="shrink-0 text-[var(--red)] transition group-open:rotate-45">+</span>
+                    </span>
+                  </summary>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">{t(`faq.${i}.a`)}</p>
+                </details>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <HomeTrustMedia />
 
-      {/* CTA */}
       <section className="section">
         <div className="container overflow-hidden rounded-[1.75rem] border border-[var(--line)] bg-[linear-gradient(120deg,#ffffff,#faf7f2_55%,#f3ebe8)] px-6 py-12 shadow-[var(--shadow-soft)] md:px-12">
           <Reveal>
             <div className="grid items-center gap-8 lg:grid-cols-[1.2fr_0.8fr]">
               <div>
-                <p className="eyebrow">İletişim</p>
+                <p className="eyebrow">{t("home.contactEyebrow")}</p>
                 <h2 className="display mt-4 text-3xl font-semibold md:text-4xl">
-                  Doğru yağ için doğru soruyu sorun.
+                  {t("home.contactTitle")}
                 </h2>
-                <p className="mt-4 max-w-xl text-[var(--muted)]">
-                  Ürün seçimi, katalog, stok ve sevkiyat için ekibimizle hızlıca görüşün. Teknik
-                  ihtiyacı netleştirir, uygun hattı öneririz.
-                </p>
+                <p className="mt-4 max-w-xl text-[var(--muted)]">{t("home.contactLead")}</p>
                 <div className="mt-8 flex flex-wrap gap-3">
-                  <Link href="/iletisim" className="btn btn-primary">
-                    İletişime Geç
+                  <Link href="/teklif" className="btn btn-primary">
+                    {t("cta.quoteLong")}
                   </Link>
                   <a href={`tel:${company.phone.replace(/\s|\(|\)/g, "")}`} className="btn btn-ghost">
                     {company.phone}
@@ -355,18 +409,6 @@ export default function HomePage() {
                   src="/images/hero/maximus.png"
                   alt="Petrol Ofisi Maximus"
                   className="float-slow relative z-[1] mx-auto max-h-80 object-contain drop-shadow-2xl"
-                />
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/images/hero/maxigear.png"
-                  alt=""
-                  className="absolute bottom-0 left-4 hidden max-h-36 opacity-80 md:block"
-                />
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/images/hero/gravis.png"
-                  alt=""
-                  className="absolute bottom-2 right-2 hidden max-h-36 opacity-80 md:block"
                 />
               </div>
             </div>

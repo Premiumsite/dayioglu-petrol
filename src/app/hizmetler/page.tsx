@@ -6,7 +6,7 @@ import { services } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Hizmetler",
   description:
-    "Laboratuvar analizi, mühendislik, diagnostik, eğitim ve güvenli teslimat hizmetleri.",
+    "POLA yağ analizi, mühendislik, diagnostik, eğitim ve Anadolu yakasında aynı gün / güvenli teslimat. Dayıoğlu teknik saha desteği.",
 };
 
 export default function ServicesPage() {
@@ -20,8 +20,8 @@ export default function ServicesPage() {
               Ürünün yanında saha desteği.
             </h1>
             <p className="mt-4 max-w-2xl text-[0.98rem] text-[var(--muted)] md:text-base">
-              Analiz, mühendislik tavsiyesi, yerinde ölçüm, eğitim ve sevkiyat. Dayıoğlu’nda satış
-              sonrası sessizlik yoktur; süreç birlikte yönetilir.
+              Analiz, mühendislik, diagnostik, eğitim ve sevkiyat. Satış sonrası sessizlik yok;
+              süreç birlikte yönetilir — yağ analizi ve ücretsiz keşif dahil.
             </p>
           </Reveal>
         </div>
@@ -52,6 +52,9 @@ export default function ServicesPage() {
                   <p className="mt-3 text-sm leading-relaxed text-[var(--muted)] md:text-[0.98rem]">
                     {service.summary}
                   </p>
+                  {service.detail ? (
+                    <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">{service.detail}</p>
+                  ) : null}
                   <ul className="mt-6 space-y-2">
                     {service.points.map((p) => (
                       <li key={p} className="flex gap-2 text-sm text-[var(--muted)]">
@@ -67,7 +70,7 @@ export default function ServicesPage() {
         </div>
         <div className="container mt-12 flex flex-wrap gap-3">
           <Link href="/teklif" className="btn btn-primary">
-            Hizmet talebi oluştur
+            Ücretsiz keşif / hizmet talebi
           </Link>
           <Link href="/iletisim" className="btn btn-ghost">
             İletişim

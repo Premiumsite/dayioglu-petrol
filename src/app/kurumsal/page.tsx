@@ -7,7 +7,7 @@ import { company } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Kurumsal",
   description:
-    "Dayıoğlu Petrol — 1990’dan beri Petrol Ofisi yetkili distribütörü. İstanbul Anadolu yakasında stok, teknik destek ve sevkiyat.",
+    "Dayıoğlu Petrol — 1990’dan beri Petrol Ofisi yetkili distribütörü. Texaco bölge deneyimi; Texol, Petrofer, Tarmond. İstanbul Anadolu yakasında stok, teknik destek ve aynı gün teslimat.",
 };
 
 const sectorList =
@@ -54,9 +54,10 @@ export default function AboutPage() {
                       ekibiyle iş ortaklarına stok, tavsiye ve zamanında sevkiyat sunar.
                     </p>
                     <p>
-                      Gelişen sanayiye cevap vermek adına Texol, Petrofer ve Tarmond hatlarını da aynı
-                      çatı altında yönetiriz. Otuz yılı aşkın deneyim, yüksek tedarik gücü ve saha
-                      bilgisiyle bölge sanayisine hizmet etmekten gurur duyarız.
+                      Gelişen sanayiye cevap vermek adına TEXACO / CHEVRON bölge deneyimini, TEXOL,
+                      PETROFER ve TARMOND hatlarını da aynı çatı altında yönetiriz. Otuz yılı aşkın
+                      deneyim, yüksek tedarik gücü ve saha bilgisiyle bölge sanayisine hizmet
+                      etmekten gurur duyarız.
                     </p>
                   </>
                 }

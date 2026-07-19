@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Barlow } from "next/font/google";
+import { AppProviders } from "@/components/AppProviders";
 import { CookieBanner } from "@/components/CookieBanner";
 import { FloatingCTA } from "@/components/FloatingCTA";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { TopBar } from "@/components/TopBar";
+import { faqs } from "@/lib/content";
 import "./globals.css";
 
 /* Kurumsal kimlik: DIN Pro (body) → Barlow; Gilroy (display) → Fontshare */
@@ -17,22 +19,25 @@ const body = Barlow({
 export const metadata: Metadata = {
   metadataBase: new URL("https://dayioglupetrol.com.tr"),
   title: {
-    default: "Dayıoğlu Petrol | Madeni Yağ ve Endüstriyel Yağ Çözümleri",
+    default:
+      "Dayıoğlu Petrol | İstanbul Anadolu Yakası’nın En Güçlü Endüstriyel Yağ Distribütörü",
     template: "%s | Dayıoğlu Petrol",
   },
   description:
-    "1990’dan beri Petrol Ofisi yetkili distribütörü. Texol, Petrofer ve Tarmond endüstriyel yağları; teknik destek, güçlü stok ve hızlı sevkiyat.",
+    "Petrol Ofisi yetkili distribütör. 35+ yıl, 2.000+ sanayi firması, aynı gün teslimat, teknik mühendis, yağ analizi, ücretsiz keşif. Texaco bölge deneyimi · Texol · Petrofer · Tarmond · Kartal stok.",
   keywords: [
     "Dayıoğlu Petrol",
+    "Petrol Ofisi yetkili distribütör",
     "Petrol Ofisi madeni yağ",
-    "endüstriyel yağ",
-    "otomotiv yağları",
+    "endüstriyel yağ İstanbul Anadolu",
+    "aynı gün yağ teslimat Kartal",
+    "Texaco madeni yağ",
     "Texol Türkiye",
     "Petrofer",
     "Tarmond",
-    "madeni yağ distribütörü İstanbul",
+    "yağ analizi POLA",
+    "eşdeğer yağ karşılaştırma",
     "hidrolik yağ",
-    "dişli yağı",
     "metal işleme yağı",
   ],
   openGraph: {
@@ -40,12 +45,12 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     url: "/",
     siteName: "Dayıoğlu Petrol",
-    title: "Dayıoğlu Petrol | Endüstriye Güç, Sahaya Disiplin",
+    title: "Dayıoğlu Petrol | Anadolu Yakası’nın En Güçlü Endüstriyel Yağ Distribütörü",
     description:
-      "Petrol Ofisi, Texol, Petrofer ve Tarmond ürünleri; teknik destek, güçlü stok ve hızlı sevkiyat.",
+      "Petrol Ofisi yetkili · Texaco deneyimi · Texol · Petrofer. Stok, teknik mühendis, aynı gün teslimat, yağ analizi.",
     images: [
       {
-        url: "/images/hero/texol-2.png",
+        url: "/images/hero/texol-2.jpg",
         width: 1200,
         height: 630,
         alt: "Dayıoğlu Petrol endüstriyel yağ çözümleri",
@@ -56,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Dayıoğlu Petrol | Madeni Yağ Çözümleri",
     description: "1990’dan beri otomotiv ve endüstriyel yağlarda güçlü stok ve teknik destek.",
-    images: ["/images/hero/texol-2.png"],
+    images: ["/images/hero/texol-2.jpg"],
   },
   robots: {
     index: true,
@@ -67,6 +72,13 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
       "max-video-preview": -1,
+    },
+  },
+  alternates: {
+    canonical: "/",
+    languages: {
+      tr: "https://dayioglupetrol.com.tr/",
+      en: "https://dayioglupetrol.com.tr/en",
     },
   },
   icons: {
@@ -83,7 +95,7 @@ const organizationSchema = {
   legalName: "Dayıoğlu Petrol Ürünleri San. Dağ. Paz. Tic. Ltd. Şti.",
   url: "https://dayioglupetrol.com.tr",
   logo: "https://dayioglupetrol.com.tr/images/logos/dayioglu-logo-original.png",
-  image: "https://dayioglupetrol.com.tr/images/hero/texol-2.png",
+  image: "https://dayioglupetrol.com.tr/images/hero/texol-2.jpg",
   foundingDate: "1990",
   telephone: "+90 216 488 70 66",
   email: "info@dayioglupetrol.com.tr",
@@ -97,8 +109,18 @@ const organizationSchema = {
   },
   areaServed: "İstanbul Anadolu Yakası",
   description:
-    "Petrol Ofisi yetkili distribütörü; otomotiv ve endüstriyel yağlarda stok, teknik destek ve sevkiyat hizmeti.",
-  brand: ["Petrol Ofisi", "Texol", "Petrofer", "Tarmond"],
+    "İstanbul Anadolu Yakası’nın en güçlü endüstriyel yağ distribütörü. Petrol Ofisi yetkili; Texaco bölge deneyimi; stok, teknik mühendis, aynı gün teslimat. Texol, Petrofer, Tarmond.",
+  brand: ["Petrol Ofisi", "Texaco", "Texol", "Petrofer", "Tarmond"],
+  knowsAbout: [
+    "endüstriyel yağ",
+    "madeni yağ",
+    "hidrolik yağ",
+    "yağ analizi",
+    "Petrol Ofisi",
+    "Texaco",
+    "Texol",
+    "Petrofer",
+  ],
   sameAs: [
     "https://www.linkedin.com/in/dayioglu/",
     "https://www.instagram.com/dayioglupetrol/?hl=tr",
@@ -106,6 +128,28 @@ const organizationSchema = {
     "https://twitter.com/dayioglupetrol",
     "https://www.youtube.com/channel/UCIXHLFZJUkM___uxhtQJkqA/videos",
   ],
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Dayıoğlu Petrol",
+  url: "https://dayioglupetrol.com.tr",
+  inLanguage: ["tr-TR", "en", "es", "zh-CN", "ar"],
+  publisher: { "@type": "Organization", name: "Dayıoğlu Petrol" },
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: f.a,
+    },
+  })),
 };
 
 export default function RootLayout({
@@ -126,12 +170,22 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
-        <TopBar />
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
-        <FloatingCTA />
-        <CookieBanner />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+        <AppProviders>
+          <TopBar />
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+          <FloatingCTA />
+          <CookieBanner />
+        </AppProviders>
       </body>
     </html>
   );
